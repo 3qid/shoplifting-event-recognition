@@ -1,0 +1,72 @@
+{
+  "phase": 7,
+  "created_utc": "2026-11-03T03:00:03+00:00",
+  "experiment": "temporal max pooling for validation-only comparison",
+  "config": {
+    "schema_version": 1,
+    "source_features_sha256": "eae1f2cfa99b5a8276f25ff286af13a53e6269fc275095819c57ca2b7dab5753",
+    "source_feature_config_hash": "f87b4d5d2873e9c5d6a3b27eb01b9cf845eea23301476791621b7b7faa4438c6",
+    "source_features_path": "data/processed/features.npz",
+    "source_model_hash": "cb7439e81b38b237c3c25bcfcf9ff7075c2d6c7568b0159c766e810d450daeb8",
+    "model": "resnet18",
+    "weights": "IMAGENET1K_V1",
+    "frames_per_video": 8,
+    "frame_size": 224,
+    "resize_size": 256,
+    "frame_sampling": "evenly spaced over decoded frame count",
+    "pooling": "per-dimension temporal maximum over eight frame embeddings",
+    "feature_dim": 1536,
+    "selected_splits": [
+      "train",
+      "validation"
+    ],
+    "paths_sha256": "6684a08150bb38b6b2c728e50fee2d8d14260f3a1d47d7fe3130378fa4dee52f",
+    "test_rows_included": 0
+  },
+  "config_hash": "5d68bf0177dc9d3e271ad93a4ba831ce7e4264b06d8151c7539853d02b940aea",
+  "n_videos": 676,
+  "split_counts": {
+    "train": 562,
+    "validation": 114,
+    "test": 0
+  },
+  "class_counts": {
+    "train": {
+      "Normal": 257,
+      "Shoplifting": 305
+    },
+    "validation": {
+      "Normal": 52,
+      "Shoplifting": 62
+    }
+  },
+  "shape": [
+    676,
+    1536
+  ],
+  "temporal_max_shape": [
+    676,
+    512
+  ],
+  "frames_per_video": 8,
+  "extractor": {
+    "weights_enum": "IMAGENET1K_V1",
+    "weights_url": "https://download.pytorch.org/models/resnet18-f37072fd.pth",
+    "feature_layer": "global average pool after layer4 (fc replaced with Identity)",
+    "raw_feature_dim": 512,
+    "official_transforms": "ImageClassification(\n    crop_size=[224]\n    resize_size=[256]\n    mean=[0.485, 0.456, 0.406]\n    std=[0.229, 0.224, 0.225]\n    interpolation=InterpolationMode.BILINEAR\n)",
+    "probe_shape": [
+      1,
+      512
+    ],
+    "device": "cpu"
+  },
+  "extraction_seconds": 353.359,
+  "mean_max_abs_diff_vs_phase3": 0.0,
+  "std_max_abs_diff_vs_phase3": 2.384185791015625e-07,
+  "test_rows_included": 0,
+  "test_predictions_computed": false,
+  "test_metrics_computed": false,
+  "cache_path": "data/processed/phase7_temporal/temporal_features.npz",
+  "cache_sha256": "92c63ff1df8eed175ac53200b62aaa50e7a038f812331f0daceaaf07ea2d212d"
+}

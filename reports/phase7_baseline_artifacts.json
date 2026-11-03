@@ -1,0 +1,143 @@
+{
+  "phase": 7,
+  "generated_utc": "2026-11-03T02:54:09+00:00",
+  "purpose": "Freeze Phase 4/5 artifact hashes before the validation-only experiment.",
+  "model_version": "baseline-linsvc_c0p0001-20261102T062122Z",
+  "artifacts": {
+    "models/baseline_pipeline.joblib": {
+      "path": "models/baseline_pipeline.joblib",
+      "sha256": "cb7439e81b38b237c3c25bcfcf9ff7075c2d6c7568b0159c766e810d450daeb8",
+      "size_bytes": 34061
+    },
+    "models/model_metadata.json": {
+      "path": "models/model_metadata.json",
+      "sha256": "1f789b09e44734cedcdc018ed4f3a2f0a645c63da9fc1468a5bc9733ac38b0f2",
+      "size_bytes": 6008
+    },
+    "data/processed/features.npz": {
+      "path": "data/processed/features.npz",
+      "sha256": "eae1f2cfa99b5a8276f25ff286af13a53e6269fc275095819c57ca2b7dab5753",
+      "size_bytes": 2939247
+    },
+    "data/annotations/labels.csv": {
+      "path": "data/annotations/labels.csv",
+      "sha256": "e61d4f036d0ecec9c8d421030d40a0b399a0d11ad9ff6ed9b14d2565e17449b4",
+      "size_bytes": 122517
+    },
+    "data/processed/splits.json": {
+      "path": "data/processed/splits.json",
+      "sha256": "6e60d5400e0eed99a206acee90036fbc2a54790c79294986e7ffc92286cc7fbd",
+      "size_bytes": 54419
+    },
+    "reports/test_predictions.csv": {
+      "path": "reports/test_predictions.csv",
+      "sha256": "4ec02eea494526ec3e5823f3903f04855036be268c3451436fb6d0c43ab63119",
+      "size_bytes": 10841
+    },
+    "reports/test_evaluation.json": {
+      "path": "reports/test_evaluation.json",
+      "sha256": "0c70f0d9f13532f58772e8fa32adbaa6697668c7d0b097b967c850941ad04e41",
+      "size_bytes": 25310
+    },
+    "reports/test_vs_validation_metrics.csv": {
+      "path": "reports/test_vs_validation_metrics.csv",
+      "sha256": "7063c1896152a6f26dbed8219776fceb4167c1c5711ce1c98354b646f38d7663",
+      "size_bytes": 638
+    },
+    "reports/test_per_class_metrics.csv": {
+      "path": "reports/test_per_class_metrics.csv",
+      "sha256": "024bc6bf10df1cc8ab0c752f67681d878aac79c376c28aa9e6c5d66d228b9285",
+      "size_bytes": 164
+    },
+    "reports/test_evaluation_report.md": {
+      "path": "reports/test_evaluation_report.md",
+      "sha256": "238cc0e0fffa77bfeab56f1414c6e190a2d65b31e5cb4936a7d3252bb2fccfac",
+      "size_bytes": 3916
+    },
+    "reports/test_confusion_matrix.png": {
+      "path": "reports/test_confusion_matrix.png",
+      "sha256": "1526ab0a726146220172d3a1f9156b51a06d59d3d6c0068a30d74f8a3b0b042c",
+      "size_bytes": 27693
+    },
+    "reports/validation_predictions_selected.csv": {
+      "path": "reports/validation_predictions_selected.csv",
+      "sha256": "4a49b8e8f7a036b3fae8fa1c6d01a413fdf1c5a9876c00bd8eaa443dc1d702d6",
+      "size_bytes": 8885
+    }
+  },
+  "checks": [
+    {
+      "check": "model hash matches metadata",
+      "expected": "cb7439e81b38b237c3c25bcfcf9ff7075c2d6c7568b0159c766e810d450daeb8",
+      "actual": "cb7439e81b38b237c3c25bcfcf9ff7075c2d6c7568b0159c766e810d450daeb8",
+      "passed": true
+    },
+    {
+      "check": "model hash matches Phase 5 evaluation",
+      "expected": "cb7439e81b38b237c3c25bcfcf9ff7075c2d6c7568b0159c766e810d450daeb8",
+      "actual": "cb7439e81b38b237c3c25bcfcf9ff7075c2d6c7568b0159c766e810d450daeb8",
+      "passed": true
+    },
+    {
+      "check": "metadata hash matches Phase 5 evaluation",
+      "expected": "1f789b09e44734cedcdc018ed4f3a2f0a645c63da9fc1468a5bc9733ac38b0f2",
+      "actual": "1f789b09e44734cedcdc018ed4f3a2f0a645c63da9fc1468a5bc9733ac38b0f2",
+      "passed": true
+    },
+    {
+      "check": "splits hash matches Phase 5 evaluation",
+      "expected": "6e60d5400e0eed99a206acee90036fbc2a54790c79294986e7ffc92286cc7fbd",
+      "actual": "6e60d5400e0eed99a206acee90036fbc2a54790c79294986e7ffc92286cc7fbd",
+      "passed": true
+    },
+    {
+      "check": "feature manifest hash matches Phase 5 evaluation",
+      "expected": "1604bdb137469d34a0ad5359b7179a3b93dfcf0d17918017304f62c4fb75cfe3",
+      "actual": "1604bdb137469d34a0ad5359b7179a3b93dfcf0d17918017304f62c4fb75cfe3",
+      "passed": true
+    },
+    {
+      "check": "model version matches Phase 5 evaluation",
+      "expected": "baseline-linsvc_c0p0001-20261102T062122Z",
+      "actual": "baseline-linsvc_c0p0001-20261102T062122Z",
+      "passed": true
+    },
+    {
+      "check": "Phase 5 did not retrain the model",
+      "expected": false,
+      "actual": false,
+      "passed": true
+    },
+    {
+      "check": "Phase 5 did not tune on test",
+      "expected": false,
+      "actual": false,
+      "passed": true
+    },
+    {
+      "check": "Phase 5 test rows used for selection",
+      "expected": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "check": "feature hash matches model metadata",
+      "expected": "eae1f2cfa99b5a8276f25ff286af13a53e6269fc275095819c57ca2b7dab5753",
+      "actual": "eae1f2cfa99b5a8276f25ff286af13a53e6269fc275095819c57ca2b7dab5753",
+      "passed": true
+    },
+    {
+      "check": "labels hash matches model metadata",
+      "expected": "e61d4f036d0ecec9c8d421030d40a0b399a0d11ad9ff6ed9b14d2565e17449b4",
+      "actual": "e61d4f036d0ecec9c8d421030d40a0b399a0d11ad9ff6ed9b14d2565e17449b4",
+      "passed": true
+    },
+    {
+      "check": "splits hash matches model metadata",
+      "expected": "6e60d5400e0eed99a206acee90036fbc2a54790c79294986e7ffc92286cc7fbd",
+      "actual": "6e60d5400e0eed99a206acee90036fbc2a54790c79294986e7ffc92286cc7fbd",
+      "passed": true
+    }
+  ],
+  "all_passed": true
+}

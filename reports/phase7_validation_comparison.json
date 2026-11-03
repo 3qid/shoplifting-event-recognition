@@ -1,0 +1,289 @@
+{
+  "phase": 7,
+  "generated_utc": "2026-11-03T03:04:25+00:00",
+  "experiment": {
+    "name": "temporal_max",
+    "feature_dim": 1536,
+    "baseline_feature_dim": 1024,
+    "added_feature_dim": 512,
+    "pipeline": [
+      "StandardScaler",
+      "LinearSVC(C=0.0001, class_weight=None, dual=auto, tol=0.0001, max_iter=50000)"
+    ],
+    "fit_rows": 562,
+    "scaler_fit_rows": 562,
+    "validation_rows": 114,
+    "metrics": {
+      "accuracy": 0.7456140350877193,
+      "balanced_accuracy": 0.7490694789081886,
+      "precision_macro": 0.7474576271186442,
+      "recall_macro": 0.7490694789081886,
+      "f1_macro": 0.7454377454377454,
+      "precision_weighted": 0.752066607195956,
+      "recall_weighted": 0.7456140350877193,
+      "f1_weighted": 0.746025377604325,
+      "confusion_matrix": [
+        [
+          41,
+          11
+        ],
+        [
+          18,
+          44
+        ]
+      ],
+      "true_negative": 41,
+      "false_positive": 11,
+      "false_negative": 18,
+      "true_positive": 44,
+      "false_positive_rate": 0.21153846153846154,
+      "false_negative_rate": 0.2903225806451613,
+      "specificity": 0.7884615384615384,
+      "per_class": {
+        "Normal": {
+          "precision": 0.6949152542372882,
+          "recall": 0.7884615384615384,
+          "f1": 0.7387387387387387,
+          "support": 52,
+          "classification_report": {
+            "precision": 0.6949152542372882,
+            "recall": 0.7884615384615384,
+            "f1-score": 0.7387387387387387,
+            "support": 52.0
+          }
+        },
+        "Shoplifting": {
+          "precision": 0.8,
+          "recall": 0.7096774193548387,
+          "f1": 0.7521367521367521,
+          "support": 62,
+          "classification_report": {
+            "precision": 0.8,
+            "recall": 0.7096774193548387,
+            "f1-score": 0.7521367521367521,
+            "support": 62.0
+          }
+        }
+      }
+    }
+  },
+  "hypothesis": "Per-dimension temporal max pooling preserves brief high-activation evidence that mean + standard deviation pooling can dilute, potentially increasing Shoplifting recall and macro F1 at a possible FP cost.",
+  "plan_md": "reports/phase7_experiment_plan.md",
+  "baseline_artifact_snapshot": "reports/phase7_baseline_artifacts.json",
+  "data_isolation": {
+    "split_sha256": "6e60d5400e0eed99a206acee90036fbc2a54790c79294986e7ffc92286cc7fbd",
+    "features_sha256": "eae1f2cfa99b5a8276f25ff286af13a53e6269fc275095819c57ca2b7dab5753",
+    "labels_sha256": "e61d4f036d0ecec9c8d421030d40a0b399a0d11ad9ff6ed9b14d2565e17449b4",
+    "validation_videos": 114,
+    "validation_groups": 40,
+    "train_videos": 562,
+    "temporal_train_rows": 562,
+    "temporal_validation_rows": 114,
+    "temporal_rows": 676,
+    "test_rows_in_temporal_cache": 0,
+    "test_rows_used_for_training_or_selection": 0,
+    "test_predictions_computed": false,
+    "test_metrics_computed": false,
+    "test_metrics_used_for_selection": false,
+    "split_unchanged": true,
+    "phase5_model_unchanged": true
+  },
+  "baseline": {
+    "model_version": "baseline-linsvc_c0p0001-20261102T062122Z",
+    "pipeline_sha256": "cb7439e81b38b237c3c25bcfcf9ff7075c2d6c7568b0159c766e810d450daeb8",
+    "selected_candidate": "linsvc_c0.0001",
+    "metrics": {
+      "accuracy": 0.7807017543859649,
+      "balanced_accuracy": 0.7844292803970223,
+      "precision_macro": 0.7825885978428351,
+      "recall_macro": 0.7844292803970223,
+      "f1_macro": 0.7805497805497805,
+      "precision_weighted": 0.7873057064850106,
+      "recall_weighted": 0.7807017543859649,
+      "f1_weighted": 0.7810563600037284,
+      "confusion_matrix": [
+        [
+          43,
+          9
+        ],
+        [
+          16,
+          46
+        ]
+      ],
+      "true_negative": 43,
+      "false_positive": 9,
+      "false_negative": 16,
+      "true_positive": 46,
+      "false_positive_rate": 0.17307692307692307,
+      "false_negative_rate": 0.25806451612903225,
+      "specificity": 0.8269230769230769,
+      "per_class": {
+        "Normal": {
+          "precision": 0.7288135593220338,
+          "recall": 0.8269230769230769,
+          "f1": 0.7747747747747747,
+          "support": 52,
+          "classification_report": {
+            "precision": 0.7288135593220338,
+            "recall": 0.8269230769230769,
+            "f1-score": 0.7747747747747747,
+            "support": 52.0
+          }
+        },
+        "Shoplifting": {
+          "precision": 0.8363636363636363,
+          "recall": 0.7419354838709677,
+          "f1": 0.7863247863247863,
+          "support": 62,
+          "classification_report": {
+            "precision": 0.8363636363636363,
+            "recall": 0.7419354838709677,
+            "f1-score": 0.7863247863247863,
+            "support": 62.0
+          }
+        }
+      }
+    }
+  },
+  "deltas_experiment_minus_baseline": {
+    "accuracy": -0.03508771929824561,
+    "balanced_accuracy": -0.035359801488833664,
+    "precision_macro": -0.03513097072419091,
+    "recall_macro": -0.035359801488833664,
+    "f1_macro": -0.03511203511203509,
+    "precision_weighted": -0.035239099289054665,
+    "recall_weighted": -0.03508771929824561,
+    "f1_weighted": -0.03503098239940339,
+    "false_positive_rate": 0.038461538461538464,
+    "false_negative_rate": 0.03225806451612906,
+    "true_negative": -2.0,
+    "false_positive": 2.0,
+    "false_negative": 2.0,
+    "true_positive": -2.0
+  },
+  "bootstrap": {
+    "method": "paired group-clustered percentile bootstrap",
+    "unit": "recording group",
+    "n_groups": 40,
+    "requested_replicates": 2000,
+    "valid_replicates": 2000,
+    "seed": 42,
+    "metrics": {
+      "accuracy": {
+        "delta_mean": -0.03494900973468771,
+        "delta_median": -0.03389830508474578,
+        "ci_lower": -0.07751937984496127,
+        "ci_upper": 0.0,
+        "higher_is_better": true,
+        "probability_better": 0.0,
+        "ci_excludes_zero": false
+      },
+      "balanced_accuracy": {
+        "delta_mean": -0.03528009713040008,
+        "delta_median": -0.03389830508474573,
+        "ci_lower": -0.08028564853661288,
+        "ci_upper": 0.0,
+        "higher_is_better": true,
+        "probability_better": 0.0,
+        "ci_excludes_zero": false
+      },
+      "precision_macro": {
+        "delta_mean": -0.033962433121128045,
+        "delta_median": -0.03288770053475931,
+        "ci_lower": -0.07832081396224129,
+        "ci_upper": 0.0,
+        "higher_is_better": true,
+        "probability_better": 0.0,
+        "ci_excludes_zero": false
+      },
+      "recall_macro": {
+        "delta_mean": -0.03528009713040008,
+        "delta_median": -0.03389830508474573,
+        "ci_lower": -0.08028564853661288,
+        "ci_upper": 0.0,
+        "higher_is_better": true,
+        "probability_better": 0.0,
+        "ci_excludes_zero": false
+      },
+      "f1_macro": {
+        "delta_mean": -0.03574455529502928,
+        "delta_median": -0.03448771446412474,
+        "ci_lower": -0.08056999739985918,
+        "ci_upper": 0.0,
+        "higher_is_better": true,
+        "probability_better": 0.0,
+        "ci_excludes_zero": false
+      },
+      "false_positive_rate": {
+        "delta_mean": 0.03729012148088428,
+        "delta_median": 0.037037037037037035,
+        "ci_lower": 0.0,
+        "ci_upper": 0.11323450134770878,
+        "higher_is_better": false,
+        "probability_better": 0.0,
+        "ci_excludes_zero": false
+      },
+      "false_negative_rate": {
+        "delta_mean": 0.033270072779915866,
+        "delta_median": 0.03076923076923077,
+        "ci_lower": 0.0,
+        "ci_upper": 0.0892857142857143,
+        "higher_is_better": false,
+        "probability_better": 0.0,
+        "ci_excludes_zero": false
+      }
+    }
+  },
+  "error_changes": {
+    "baseline_false_positive": 9,
+    "baseline_false_negative": 16,
+    "experiment_false_positive": 11,
+    "experiment_false_negative": 18,
+    "false_positive_fixed": 0,
+    "false_positive_introduced": 2,
+    "false_negative_fixed": 0,
+    "false_negative_introduced": 2,
+    "correct_to_correct": 85,
+    "correct_to_error": 4,
+    "error_to_correct": 0,
+    "error_to_error": 25,
+    "net_correct_change": -4
+  },
+  "decision": {
+    "rule": "Do not select on accuracy alone. Require positive macro F1 and balanced accuracy deltas, inspect FP/FN changes, and treat intervals containing zero as inconclusive.",
+    "macro_f1_delta": -0.03511203511203509,
+    "balanced_accuracy_delta": -0.035359801488833664,
+    "accuracy_delta": -0.03508771929824561,
+    "macro_f1_ci": [
+      -0.08056999739985918,
+      0.0
+    ],
+    "balanced_accuracy_ci": [
+      -0.08028564853661288,
+      0.0
+    ],
+    "macro_f1_ci_excludes_zero": false,
+    "balanced_accuracy_ci_excludes_zero": false,
+    "consistent_direction": false,
+    "status": "not_supported",
+    "statement": "The experiment did not improve validation macro F1 and balanced accuracy in a consistent direction. The frozen baseline remains the reference model.",
+    "test_data_used": false
+  },
+  "temporal_cache": {
+    "cache_sha256": "92c63ff1df8eed175ac53200b62aaa50e7a038f812331f0daceaaf07ea2d212d",
+    "manifest_sha256": "2cb2df8a49aec8d1b2803cc0a7d6db9094588331621a9e24b3673185badbc565",
+    "cache_reused": true,
+    "extraction_seconds": 353.359,
+    "mean_max_abs_diff_vs_phase3": 0.0,
+    "std_max_abs_diff_vs_phase3": 2.384185791015625e-07
+  },
+  "outputs": {
+    "comparison_csv": "reports/phase7_validation_comparison.csv",
+    "comparison_json": "reports/phase7_validation_comparison.json",
+    "validation_predictions_csv": "reports/phase7_validation_predictions.csv",
+    "bootstrap_csv": "reports/phase7_bootstrap_differences.csv",
+    "confusion_png": "reports/phase7_confusion_matrices.png",
+    "report_md": "reports/phase7_experiment_report.md"
+  }
+}

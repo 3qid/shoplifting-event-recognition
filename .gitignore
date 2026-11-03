@@ -1,0 +1,100 @@
+# ---------------------------------------------------------------------------
+# Raw data: never track the original videos, extracted folders, or archives.
+# ---------------------------------------------------------------------------
+normal/
+shoplifting/
+*.zip
+*.rar
+*.7z
+
+# ---------------------------------------------------------------------------
+# Models: explicit allowlist for the frozen reference model only.
+# ---------------------------------------------------------------------------
+models/*
+!models/baseline_pipeline.joblib
+!models/model_metadata.json
+
+# ---------------------------------------------------------------------------
+# Processed data: track manifests, the compact combined feature matrix, and
+# the compact Phase 7 temporal feature file. Do not track per-video caches.
+# ---------------------------------------------------------------------------
+data/processed/*
+!data/processed/features.npz
+!data/processed/features_manifest.public.json
+!data/processed/features_index.csv
+!data/processed/splits.json
+!data/processed/splits.csv
+!data/processed/training_data_check.json
+!data/processed/phase7_temporal/
+data/processed/phase7_temporal/*
+!data/processed/phase7_temporal/temporal_features.npz
+!data/processed/phase7_temporal/temporal_features_manifest.json
+data/processed/features/
+
+# ---------------------------------------------------------------------------
+# Reports: track text/data reports and the three aggregate confusion-matrix
+# figures. Exclude all frame-derived review contact sheets.
+# ---------------------------------------------------------------------------
+reports/*
+!reports/*.md
+!reports/*.json
+!reports/*.csv
+!reports/*.txt
+!reports/test_confusion_matrix.png
+!reports/validation_confusion_matrices.png
+!reports/phase7_confusion_matrices.png
+reports/*.jpg
+reports/error_review/
+
+# ---------------------------------------------------------------------------
+# Python and test caches.
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+.coverage
+coverage.xml
+htmlcov/
+
+# ---------------------------------------------------------------------------
+# Local environments and secrets.
+# ---------------------------------------------------------------------------
+.venv/
+venv/
+env/
+.env
+.env.*
+*.env
+!.env.example
+.streamlit/
+secrets.toml
+secrets*.json
+credentials*.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# ---------------------------------------------------------------------------
+# Temporary files and local uploads.
+# ---------------------------------------------------------------------------
+tmp/
+temp/
+uploads/
+*.tmp
+*.temp
+*.log
+
+# ---------------------------------------------------------------------------
+# OS and editor noise.
+# ---------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+.vs/

@@ -1,0 +1,185 @@
+{
+  "phase": 4,
+  "model_version": "baseline-linsvc_c0p0001-20261102T062122Z",
+  "created_utc": "2026-11-02T06:21:22+00:00",
+  "selected_candidate": "linsvc_c0.0001",
+  "selection": {
+    "primary_metric": "validation macro F1",
+    "tie_breakers": [
+      "lower false-positive rate (Normal predicted as Shoplifting)",
+      "higher balanced accuracy",
+      "earlier candidate order"
+    ],
+    "selected_candidate": "linsvc_c0.0001",
+    "selected_order": 10,
+    "selected_metrics": {
+      "accuracy": 0.7807017543859649,
+      "balanced_accuracy": 0.7844292803970223,
+      "precision_macro": 0.7825885978428351,
+      "recall_macro": 0.7844292803970223,
+      "f1_macro": 0.7805497805497805,
+      "precision_weighted": 0.7873057064850106,
+      "recall_weighted": 0.7807017543859649,
+      "f1_weighted": 0.7810563600037284,
+      "confusion_matrix": [
+        [
+          43,
+          9
+        ],
+        [
+          16,
+          46
+        ]
+      ],
+      "true_negative": 43,
+      "false_positive": 9,
+      "false_negative": 16,
+      "true_positive": 46,
+      "false_positive_rate": 0.17307692307692307,
+      "false_negative_rate": 0.25806451612903225,
+      "specificity": 0.8269230769230769,
+      "per_class": {
+        "Normal": {
+          "precision": 0.7288135593220338,
+          "recall": 0.8269230769230769,
+          "f1": 0.7747747747747747,
+          "support": 52,
+          "classification_report": {
+            "precision": 0.7288135593220338,
+            "recall": 0.8269230769230769,
+            "f1-score": 0.7747747747747747,
+            "support": 52.0
+          }
+        },
+        "Shoplifting": {
+          "precision": 0.8363636363636363,
+          "recall": 0.7419354838709677,
+          "f1": 0.7863247863247863,
+          "support": 62,
+          "classification_report": {
+            "precision": 0.8363636363636363,
+            "recall": 0.7419354838709677,
+            "f1-score": 0.7863247863247863,
+            "support": 62.0
+          }
+        }
+      }
+    },
+    "test_set_used": false,
+    "rationale": "Macro F1 balances precision and recall across both classes. The false-positive rate tie-breaker reflects the operational cost of flagging normal behaviour as shoplifting. Selection used only the 114-video validation split; no test metric was computed."
+  },
+  "pipeline_file": "models/baseline_pipeline.joblib",
+  "pipeline_sha256": "cb7439e81b38b237c3c25bcfcf9ff7075c2d6c7568b0159c766e810d450daeb8",
+  "pipeline_steps": [
+    "scaler:StandardScaler",
+    "classifier:linear_svm"
+  ],
+  "pipeline_classes": [
+    "Normal",
+    "Shoplifting"
+  ],
+  "hyperparameters": {
+    "C": 0.0001,
+    "class_weight": null,
+    "max_iter": 50000,
+    "dual": "auto",
+    "tol": 0.0001
+  },
+  "score_type": "decision_function",
+  "validation_metrics": {
+    "accuracy": 0.7807017543859649,
+    "balanced_accuracy": 0.7844292803970223,
+    "precision_macro": 0.7825885978428351,
+    "recall_macro": 0.7844292803970223,
+    "f1_macro": 0.7805497805497805,
+    "precision_weighted": 0.7873057064850106,
+    "recall_weighted": 0.7807017543859649,
+    "f1_weighted": 0.7810563600037284,
+    "confusion_matrix": [
+      [
+        43,
+        9
+      ],
+      [
+        16,
+        46
+      ]
+    ],
+    "true_negative": 43,
+    "false_positive": 9,
+    "false_negative": 16,
+    "true_positive": 46,
+    "false_positive_rate": 0.17307692307692307,
+    "false_negative_rate": 0.25806451612903225,
+    "specificity": 0.8269230769230769,
+    "per_class": {
+      "Normal": {
+        "precision": 0.7288135593220338,
+        "recall": 0.8269230769230769,
+        "f1": 0.7747747747747747,
+        "support": 52,
+        "classification_report": {
+          "precision": 0.7288135593220338,
+          "recall": 0.8269230769230769,
+          "f1-score": 0.7747747747747747,
+          "support": 52.0
+        }
+      },
+      "Shoplifting": {
+        "precision": 0.8363636363636363,
+        "recall": 0.7419354838709677,
+        "f1": 0.7863247863247863,
+        "support": 62,
+        "classification_report": {
+          "precision": 0.8363636363636363,
+          "recall": 0.7419354838709677,
+          "f1-score": 0.7863247863247863,
+          "support": 62.0
+        }
+      }
+    }
+  },
+  "training": {
+    "n_train": 562,
+    "n_validation": 114,
+    "n_test_not_used": 118,
+    "train_class_counts": {
+      "Normal": 257,
+      "Shoplifting": 305
+    },
+    "validation_class_counts": {
+      "Normal": 52,
+      "Shoplifting": 62
+    }
+  },
+  "feature": {
+    "features_npz": "data/processed/features.npz",
+    "features_sha256": "eae1f2cfa99b5a8276f25ff286af13a53e6269fc275095819c57ca2b7dab5753",
+    "feature_config_hash": "f87b4d5d2873e9c5d6a3b27eb01b9cf845eea23301476791621b7b7faa4438c6",
+    "feature_dim": 1024
+  },
+  "labels_sha256": "e61d4f036d0ecec9c8d421030d40a0b399a0d11ad9ff6ed9b14d2565e17449b4",
+  "random_seed": 42,
+  "package_versions": {
+    "scikit-learn": "1.8.0",
+    "numpy": "2.4.6",
+    "pandas": "3.0.3",
+    "joblib": "1.5.3",
+    "matplotlib": "3.10.9",
+    "torch": "2.12.0",
+    "torchvision": "0.27.0",
+    "pytest": "9.2.0"
+  },
+  "test_set_locked": true,
+  "test_set_used_for_selection": false,
+  "test_metrics_computed": false,
+  "selection_used_validation_only": true,
+  "warnings": [
+    "Model selection uses the validation split only; test performance is not computed in this phase.",
+    "The validation split has only 114 videos, so small metric differences may not be stable.",
+    "Features are frame-based aggregates; motion and temporal order are not modelled explicitly.",
+    "Labels are source-folder video-level labels, not independently verified annotations.",
+    "The linear probability/margin scores are not calibrated.",
+    "Default classification thresholds are used (0.5 for Logistic Regression, 0 for LinearSVC)."
+  ]
+}

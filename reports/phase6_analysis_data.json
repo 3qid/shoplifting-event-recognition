@@ -1,0 +1,513 @@
+{
+  "phase": 6,
+  "created_utc": "2026-11-02T12:50:33+00:00",
+  "model_version": "baseline-linsvc_c0p0001-20261102T062122Z",
+  "selected_candidate": "linsvc_c0.0001",
+  "verification": {
+    "phase4_validation_metrics_match": true,
+    "phase5_test_metrics_match": true,
+    "phase5_model_hash_match": true,
+    "model_pipeline": "models/baseline_pipeline.joblib",
+    "features_npz": "data/processed/features.npz"
+  },
+  "counts": {
+    "validation": {
+      "n_videos": 114,
+      "errors": 25,
+      "false_positives": 9,
+      "false_negatives": 16
+    },
+    "test": {
+      "n_videos": 118,
+      "errors": 31,
+      "false_positives": 17,
+      "false_negatives": 14
+    }
+  },
+  "metric_summary": [
+    {
+      "split": "validation",
+      "error_type": "correct",
+      "n": 89,
+      "median_abs_decision_score": 0.2894856884000895,
+      "median_duration_s": 3.8666666666666663,
+      "median_brightness_mean": 113.67603870738637,
+      "median_contrast_std": 56.12614027024085,
+      "median_blur_laplacian_var": 1647.7892703554305,
+      "median_edge_density": 0.15963523171164773,
+      "median_colorfulness": 45.33690761353256,
+      "median_motion_mean": 0.10940857454092749,
+      "median_motion_max": 0.14333469498910675
+    },
+    {
+      "split": "validation",
+      "error_type": "false_positive",
+      "n": 9,
+      "median_abs_decision_score": 0.0790741927528112,
+      "median_duration_s": 3.4,
+      "median_brightness_mean": 112.97220403497869,
+      "median_contrast_std": 58.99686984070074,
+      "median_blur_laplacian_var": 1577.5139804297023,
+      "median_edge_density": 0.14569036310369318,
+      "median_colorfulness": 49.3309955052956,
+      "median_motion_mean": 0.09444868502956738,
+      "median_motion_max": 0.13556971677559912
+    },
+    {
+      "split": "validation",
+      "error_type": "false_negative",
+      "n": 16,
+      "median_abs_decision_score": 0.15441998834310086,
+      "median_duration_s": 3.933333333333333,
+      "median_brightness_mean": 113.71102211692116,
+      "median_contrast_std": 55.63932812371617,
+      "median_blur_laplacian_var": 1871.36059964603,
+      "median_edge_density": 0.1737548828125,
+      "median_colorfulness": 38.85991828204287,
+      "median_motion_mean": 0.09357259570494864,
+      "median_motion_max": 0.14059204793028324
+    },
+    {
+      "split": "test",
+      "error_type": "correct",
+      "n": 87,
+      "median_abs_decision_score": 0.3306225269047844,
+      "median_duration_s": 3.8666666666666663,
+      "median_brightness_mean": 106.47095725319602,
+      "median_contrast_std": 56.516290726212006,
+      "median_blur_laplacian_var": 1750.2978793130678,
+      "median_edge_density": 0.1662015047940341,
+      "median_colorfulness": 41.31722378713364,
+      "median_motion_mean": 0.12261585745409276,
+      "median_motion_max": 0.15593055555555557
+    },
+    {
+      "split": "test",
+      "error_type": "false_positive",
+      "n": 17,
+      "median_abs_decision_score": 0.1312906004812691,
+      "median_duration_s": 3.8333333333333335,
+      "median_brightness_mean": 105.72657803622158,
+      "median_contrast_std": 58.020596735571004,
+      "median_blur_laplacian_var": 2101.064789976411,
+      "median_edge_density": 0.18428289240056817,
+      "median_colorfulness": 41.57491287273803,
+      "median_motion_mean": 0.10626357765328354,
+      "median_motion_max": 0.13976797385620915
+    },
+    {
+      "split": "test",
+      "error_type": "false_negative",
+      "n": 14,
+      "median_abs_decision_score": 0.12326813220870819,
+      "median_duration_s": 3.933333333333333,
+      "median_brightness_mean": 100.04100064364347,
+      "median_contrast_std": 56.894729932586095,
+      "median_blur_laplacian_var": 1844.1991254943252,
+      "median_edge_density": 0.16014848188920455,
+      "median_colorfulness": 33.39144761385645,
+      "median_motion_mean": 0.08791042250233427,
+      "median_motion_max": 0.12651143790849673
+    }
+  ],
+  "score_summary": [
+    {
+      "split": "validation",
+      "error_type": "correct",
+      "n": 89,
+      "median_abs_score": 0.2894856884000895,
+      "min_abs_score": 0.0043508652828335,
+      "max_abs_score": 1.0222526778875656,
+      "at_or_below_0_10": 14,
+      "at_or_below_0_20": 32
+    },
+    {
+      "split": "validation",
+      "error_type": "false_positive",
+      "n": 9,
+      "median_abs_score": 0.0790741927528112,
+      "min_abs_score": 0.0265904129248211,
+      "max_abs_score": 0.3307414876331537,
+      "at_or_below_0_10": 5,
+      "at_or_below_0_20": 8
+    },
+    {
+      "split": "validation",
+      "error_type": "false_negative",
+      "n": 16,
+      "median_abs_score": 0.15441998834310086,
+      "min_abs_score": 0.0004770948968315,
+      "max_abs_score": 0.3635718184444212,
+      "at_or_below_0_10": 7,
+      "at_or_below_0_20": 9
+    },
+    {
+      "split": "test",
+      "error_type": "correct",
+      "n": 87,
+      "median_abs_score": 0.3306225269047844,
+      "min_abs_score": 0.0036156895161078,
+      "max_abs_score": 1.2200629560699632,
+      "at_or_below_0_10": 19,
+      "at_or_below_0_20": 31
+    },
+    {
+      "split": "test",
+      "error_type": "false_positive",
+      "n": 17,
+      "median_abs_score": 0.1312906004812691,
+      "min_abs_score": 0.0002607346971364,
+      "max_abs_score": 0.4914141839844834,
+      "at_or_below_0_10": 8,
+      "at_or_below_0_20": 11
+    },
+    {
+      "split": "test",
+      "error_type": "false_negative",
+      "n": 14,
+      "median_abs_score": 0.12326813220870819,
+      "min_abs_score": 0.0125873072163319,
+      "max_abs_score": 0.296119465752753,
+      "at_or_below_0_10": 7,
+      "at_or_below_0_20": 11
+    }
+  ],
+  "feature_summary": [
+    {
+      "split": "validation",
+      "error_type": "false_positive",
+      "n": 9,
+      "nearest_train_matches_true": 3,
+      "nearest_train_matches_predicted": 6,
+      "median_nearest_train_similarity": 0.957095205783844,
+      "median_centroid_margin": 0.0020470023155212402,
+      "centroid_points_to_true_class": 4
+    },
+    {
+      "split": "validation",
+      "error_type": "false_negative",
+      "n": 16,
+      "nearest_train_matches_true": 8,
+      "nearest_train_matches_predicted": 8,
+      "median_nearest_train_similarity": 0.9603905081748962,
+      "median_centroid_margin": -0.009295254945755005,
+      "centroid_points_to_true_class": 1
+    },
+    {
+      "split": "test",
+      "error_type": "false_positive",
+      "n": 17,
+      "nearest_train_matches_true": 8,
+      "nearest_train_matches_predicted": 9,
+      "median_nearest_train_similarity": 0.9218133687973022,
+      "median_centroid_margin": 0.00439453125,
+      "centroid_points_to_true_class": 5
+    },
+    {
+      "split": "test",
+      "error_type": "false_negative",
+      "n": 14,
+      "nearest_train_matches_true": 7,
+      "nearest_train_matches_predicted": 7,
+      "median_nearest_train_similarity": 0.9406657814979553,
+      "median_centroid_margin": -0.006738603115081787,
+      "centroid_points_to_true_class": 4
+    }
+  ],
+  "group_summary_top": {
+    "validation": [
+      {
+        "split": "validation",
+        "source_group": "main99",
+        "n_videos": 2,
+        "normal_count": 0,
+        "shoplifting_count": 2,
+        "mixed_label_group": false,
+        "errors": 2,
+        "false_positives": 0,
+        "false_negatives": 2,
+        "error_rate": 1.0,
+        "error_videos": "shoplifting/shoplifting/main99_Trim1.mp4;shoplifting/shoplifting/main99_Trim2.mp4"
+      },
+      {
+        "split": "validation",
+        "source_group": "main157",
+        "n_videos": 1,
+        "normal_count": 0,
+        "shoplifting_count": 1,
+        "mixed_label_group": false,
+        "errors": 1,
+        "false_positives": 0,
+        "false_negatives": 1,
+        "error_rate": 1.0,
+        "error_videos": "shoplifting/shoplifting/main157_Trim1.mp4"
+      },
+      {
+        "split": "validation",
+        "source_group": "main220",
+        "n_videos": 6,
+        "normal_count": 1,
+        "shoplifting_count": 5,
+        "mixed_label_group": true,
+        "errors": 4,
+        "false_positives": 0,
+        "false_negatives": 4,
+        "error_rate": 0.6666666666666666,
+        "error_videos": "shoplifting/shoplifting/main220_Trim1.mp4;shoplifting/shoplifting/main220_Trim3.mp4;shoplifting/shoplifting/main220_Trim4.mp4;shoplifting/shoplifting/main220_Trim5.mp4"
+      },
+      {
+        "split": "validation",
+        "source_group": "main111",
+        "n_videos": 5,
+        "normal_count": 2,
+        "shoplifting_count": 3,
+        "mixed_label_group": true,
+        "errors": 3,
+        "false_positives": 1,
+        "false_negatives": 2,
+        "error_rate": 0.6,
+        "error_videos": "normal/normal/main111_Trim4.mp4;shoplifting/shoplifting/main111_Trim2.mp4;shoplifting/shoplifting/main111_Trim3.mp4"
+      },
+      {
+        "split": "validation",
+        "source_group": "main129",
+        "n_videos": 2,
+        "normal_count": 1,
+        "shoplifting_count": 1,
+        "mixed_label_group": true,
+        "errors": 1,
+        "false_positives": 1,
+        "false_negatives": 0,
+        "error_rate": 0.5,
+        "error_videos": "normal/normal/main129_Trim1.mp4"
+      },
+      {
+        "split": "validation",
+        "source_group": "main156",
+        "n_videos": 2,
+        "normal_count": 1,
+        "shoplifting_count": 1,
+        "mixed_label_group": true,
+        "errors": 1,
+        "false_positives": 0,
+        "false_negatives": 1,
+        "error_rate": 0.5,
+        "error_videos": "shoplifting/shoplifting/main156_Trim2.mp4"
+      },
+      {
+        "split": "validation",
+        "source_group": "main162",
+        "n_videos": 2,
+        "normal_count": 2,
+        "shoplifting_count": 0,
+        "mixed_label_group": false,
+        "errors": 1,
+        "false_positives": 1,
+        "false_negatives": 0,
+        "error_rate": 0.5,
+        "error_videos": "normal/normal/main162_Trim1.mp4"
+      },
+      {
+        "split": "validation",
+        "source_group": "main182",
+        "n_videos": 2,
+        "normal_count": 1,
+        "shoplifting_count": 1,
+        "mixed_label_group": true,
+        "errors": 1,
+        "false_positives": 0,
+        "false_negatives": 1,
+        "error_rate": 0.5,
+        "error_videos": "shoplifting/shoplifting/main182_Trim2.mp4"
+      },
+      {
+        "split": "validation",
+        "source_group": "main231",
+        "n_videos": 2,
+        "normal_count": 1,
+        "shoplifting_count": 1,
+        "mixed_label_group": true,
+        "errors": 1,
+        "false_positives": 1,
+        "false_negatives": 0,
+        "error_rate": 0.5,
+        "error_videos": "normal/normal/main231_Trim1.mp4"
+      },
+      {
+        "split": "validation",
+        "source_group": "main237",
+        "n_videos": 2,
+        "normal_count": 0,
+        "shoplifting_count": 2,
+        "mixed_label_group": false,
+        "errors": 1,
+        "false_positives": 0,
+        "false_negatives": 1,
+        "error_rate": 0.5,
+        "error_videos": "shoplifting/shoplifting/main237_Trim2.mp4"
+      }
+    ],
+    "test": [
+      {
+        "split": "test",
+        "source_group": "main116",
+        "n_videos": 1,
+        "normal_count": 0,
+        "shoplifting_count": 1,
+        "mixed_label_group": false,
+        "errors": 1,
+        "false_positives": 0,
+        "false_negatives": 1,
+        "error_rate": 1.0,
+        "error_videos": "shoplifting/shoplifting/main116_Trim1.mp4"
+      },
+      {
+        "split": "test",
+        "source_group": "main158",
+        "n_videos": 1,
+        "normal_count": 0,
+        "shoplifting_count": 1,
+        "mixed_label_group": false,
+        "errors": 1,
+        "false_positives": 0,
+        "false_negatives": 1,
+        "error_rate": 1.0,
+        "error_videos": "shoplifting/shoplifting/main158_Trim1.mp4"
+      },
+      {
+        "split": "test",
+        "source_group": "main92",
+        "n_videos": 1,
+        "normal_count": 0,
+        "shoplifting_count": 1,
+        "mixed_label_group": false,
+        "errors": 1,
+        "false_positives": 0,
+        "false_negatives": 1,
+        "error_rate": 1.0,
+        "error_videos": "shoplifting/shoplifting/main92_Trim1.mp4"
+      },
+      {
+        "split": "test",
+        "source_group": "main272",
+        "n_videos": 5,
+        "normal_count": 3,
+        "shoplifting_count": 2,
+        "mixed_label_group": true,
+        "errors": 3,
+        "false_positives": 3,
+        "false_negatives": 0,
+        "error_rate": 0.6,
+        "error_videos": "normal/normal/main272_Trim1.mp4;normal/normal/main272_Trim3.mp4;normal/normal/main272_Trim5.mp4"
+      },
+      {
+        "split": "test",
+        "source_group": "main194",
+        "n_videos": 8,
+        "normal_count": 6,
+        "shoplifting_count": 2,
+        "mixed_label_group": true,
+        "errors": 4,
+        "false_positives": 4,
+        "false_negatives": 0,
+        "error_rate": 0.5,
+        "error_videos": "normal/normal/main194_Trim3.mp4;normal/normal/main194_Trim4.mp4;normal/normal/main194_Trim6.mp4;normal/normal/main194_Trim7.mp4"
+      },
+      {
+        "split": "test",
+        "source_group": "main112",
+        "n_videos": 4,
+        "normal_count": 1,
+        "shoplifting_count": 3,
+        "mixed_label_group": true,
+        "errors": 2,
+        "false_positives": 0,
+        "false_negatives": 2,
+        "error_rate": 0.5,
+        "error_videos": "shoplifting/shoplifting/main112_Trim1.mp4;shoplifting/shoplifting/main112_Trim3.mp4"
+      },
+      {
+        "split": "test",
+        "source_group": "main130",
+        "n_videos": 2,
+        "normal_count": 1,
+        "shoplifting_count": 1,
+        "mixed_label_group": true,
+        "errors": 1,
+        "false_positives": 0,
+        "false_negatives": 1,
+        "error_rate": 0.5,
+        "error_videos": "shoplifting/shoplifting/main130_Trim2.mp4"
+      },
+      {
+        "split": "test",
+        "source_group": "main152",
+        "n_videos": 2,
+        "normal_count": 2,
+        "shoplifting_count": 0,
+        "mixed_label_group": false,
+        "errors": 1,
+        "false_positives": 1,
+        "false_negatives": 0,
+        "error_rate": 0.5,
+        "error_videos": "normal/normal/main152_Trim1.mp4"
+      },
+      {
+        "split": "test",
+        "source_group": "main304",
+        "n_videos": 2,
+        "normal_count": 0,
+        "shoplifting_count": 2,
+        "mixed_label_group": false,
+        "errors": 1,
+        "false_positives": 0,
+        "false_negatives": 1,
+        "error_rate": 0.5,
+        "error_videos": "shoplifting/shoplifting/main304_Trim1.mp4"
+      },
+      {
+        "split": "test",
+        "source_group": "main282",
+        "n_videos": 11,
+        "normal_count": 5,
+        "shoplifting_count": 6,
+        "mixed_label_group": true,
+        "errors": 5,
+        "false_positives": 5,
+        "false_negatives": 0,
+        "error_rate": 0.45454545454545453,
+        "error_videos": "normal/normal/main282_Trim1.mp4;normal/normal/main282_Trim2.mp4;normal/normal/main282_Trim3.mp4;normal/normal/main282_Trim5.mp4;normal/normal/main282_Trim8.mp4"
+      }
+    ]
+  },
+  "group_counts": {
+    "validation": {
+      "groups": 40,
+      "groups_with_errors": 15,
+      "mixed_label_groups": 13,
+      "error_groups_mixed_label": 10
+    },
+    "test": {
+      "groups": 35,
+      "groups_with_errors": 16,
+      "mixed_label_groups": 12,
+      "error_groups_mixed_label": 11
+    }
+  },
+  "outputs": {
+    "report": "reports/phase6_error_analysis.md",
+    "validation_errors_csv": "reports/validation_error_analysis.csv",
+    "test_errors_csv": "reports/test_error_analysis.csv",
+    "video_metrics_csv": "reports/phase6_video_metrics.csv",
+    "group_summary_csv": "reports/phase6_group_summary.csv",
+    "review_dir": "reports/error_review"
+  },
+  "guardrails": {
+    "model_retrained": false,
+    "model_artifacts_modified": false,
+    "threshold_changed": false,
+    "phase5_reports_overwritten": false,
+    "test_split_changed": false,
+    "next_model_selection_uses_test": false
+  }
+}

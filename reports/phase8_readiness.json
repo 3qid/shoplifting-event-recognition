@@ -1,0 +1,580 @@
+{
+  "phase": 8,
+  "generated_utc": "2026-11-03T12:15:12+00:00",
+  "status": "ready",
+  "official_model": {
+    "model_version": "baseline-linsvc_c0p0001-20261102T062122Z",
+    "selected_candidate": "linsvc_c0.0001",
+    "pipeline_sha256": "cb7439e81b38b237c3c25bcfcf9ff7075c2d6c7568b0159c766e810d450daeb8",
+    "score_type": "decision_function",
+    "hyperparameters": {
+      "C": 0.0001,
+      "class_weight": null,
+      "max_iter": 50000,
+      "dual": "auto",
+      "tol": 0.0001
+    },
+    "validation_metrics": {
+      "accuracy": 0.7807017543859649,
+      "balanced_accuracy": 0.7844292803970223,
+      "precision_macro": 0.7825885978428351,
+      "recall_macro": 0.7844292803970223,
+      "f1_macro": 0.7805497805497805,
+      "precision_weighted": 0.7873057064850106,
+      "recall_weighted": 0.7807017543859649,
+      "f1_weighted": 0.7810563600037284,
+      "confusion_matrix": [
+        [
+          43,
+          9
+        ],
+        [
+          16,
+          46
+        ]
+      ],
+      "true_negative": 43,
+      "false_positive": 9,
+      "false_negative": 16,
+      "true_positive": 46,
+      "false_positive_rate": 0.17307692307692307,
+      "false_negative_rate": 0.25806451612903225,
+      "specificity": 0.8269230769230769,
+      "per_class": {
+        "Normal": {
+          "precision": 0.7288135593220338,
+          "recall": 0.8269230769230769,
+          "f1": 0.7747747747747747,
+          "support": 52,
+          "classification_report": {
+            "precision": 0.7288135593220338,
+            "recall": 0.8269230769230769,
+            "f1-score": 0.7747747747747747,
+            "support": 52.0
+          }
+        },
+        "Shoplifting": {
+          "precision": 0.8363636363636363,
+          "recall": 0.7419354838709677,
+          "f1": 0.7863247863247863,
+          "support": 62,
+          "classification_report": {
+            "precision": 0.8363636363636363,
+            "recall": 0.7419354838709677,
+            "f1-score": 0.7863247863247863,
+            "support": 62.0
+          }
+        }
+      }
+    },
+    "test_metrics_frozen": {
+      "accuracy": 0.7372881355932204,
+      "balanced_accuracy": 0.7332175925925926,
+      "precision_macro": 0.7358794263974247,
+      "recall_macro": 0.7332175925925926,
+      "f1_macro": 0.7340603416939295,
+      "precision_weighted": 0.736759869644797,
+      "recall_weighted": 0.7372881355932204,
+      "f1_weighted": 0.7365432600779994,
+      "confusion_matrix": [
+        [
+          37,
+          17
+        ],
+        [
+          14,
+          50
+        ]
+      ],
+      "true_negative": 37,
+      "false_positive": 17,
+      "false_negative": 14,
+      "true_positive": 50,
+      "false_positive_rate": 0.3148148148148148,
+      "false_negative_rate": 0.21875,
+      "specificity": 0.6851851851851852,
+      "per_class": {
+        "Normal": {
+          "precision": 0.7254901960784313,
+          "recall": 0.6851851851851852,
+          "f1": 0.7047619047619048,
+          "support": 54,
+          "classification_report": {
+            "precision": 0.7254901960784313,
+            "recall": 0.6851851851851852,
+            "f1-score": 0.7047619047619048,
+            "support": 54.0
+          }
+        },
+        "Shoplifting": {
+          "precision": 0.746268656716418,
+          "recall": 0.78125,
+          "f1": 0.7633587786259542,
+          "support": 64,
+          "classification_report": {
+            "precision": 0.746268656716418,
+            "recall": 0.78125,
+            "f1-score": 0.7633587786259542,
+            "support": 64.0
+          }
+        }
+      }
+    },
+    "test_evaluated_once": true,
+    "test_set_locked": true
+  },
+  "checks": [
+    {
+      "check": "Phase 4/5 integrity checks",
+      "expected": 48,
+      "actual": 48,
+      "passed": true
+    },
+    {
+      "check": "Phase 4/5 integrity all passed",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "check": "official model",
+      "expected": "linsvc_c0.0001",
+      "actual": "linsvc_c0.0001",
+      "passed": true
+    },
+    {
+      "check": "saved model loaded",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "check": "loaded metadata model version",
+      "expected": "baseline-linsvc_c0p0001-20261102T062122Z",
+      "actual": "baseline-linsvc_c0p0001-20261102T062122Z",
+      "passed": true
+    },
+    {
+      "check": "model hash",
+      "expected": "cb7439e81b38b237c3c25bcfcf9ff7075c2d6c7568b0159c766e810d450daeb8",
+      "actual": "cb7439e81b38b237c3c25bcfcf9ff7075c2d6c7568b0159c766e810d450daeb8",
+      "passed": true
+    },
+    {
+      "check": "Phase 5 model hash",
+      "expected": "cb7439e81b38b237c3c25bcfcf9ff7075c2d6c7568b0159c766e810d450daeb8",
+      "actual": "cb7439e81b38b237c3c25bcfcf9ff7075c2d6c7568b0159c766e810d450daeb8",
+      "passed": true
+    },
+    {
+      "check": "model steps",
+      "expected": [
+        "scaler",
+        "classifier"
+      ],
+      "actual": [
+        "scaler",
+        "classifier"
+      ],
+      "passed": true
+    },
+    {
+      "check": "model classes",
+      "expected": [
+        "Normal",
+        "Shoplifting"
+      ],
+      "actual": [
+        "Normal",
+        "Shoplifting"
+      ],
+      "passed": true
+    },
+    {
+      "check": "scaler fitted rows",
+      "expected": 562,
+      "actual": 562,
+      "passed": true
+    },
+    {
+      "check": "scaler feature dimension",
+      "expected": 1024,
+      "actual": 1024,
+      "passed": true
+    },
+    {
+      "check": "classifier C",
+      "expected": 0.0001,
+      "actual": 0.0001,
+      "passed": true
+    },
+    {
+      "check": "classifier class weight",
+      "expected": null,
+      "actual": null,
+      "passed": true
+    },
+    {
+      "check": "score type",
+      "expected": "decision_function",
+      "actual": "decision_function",
+      "passed": true
+    },
+    {
+      "check": "test set locked",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "check": "test used for selection",
+      "expected": false,
+      "actual": false,
+      "passed": true
+    },
+    {
+      "check": "test metrics computed in Phase 4",
+      "expected": false,
+      "actual": false,
+      "passed": true
+    },
+    {
+      "check": "Phase 5 did not retrain",
+      "expected": false,
+      "actual": false,
+      "passed": true
+    },
+    {
+      "check": "Phase 5 did not tune on test",
+      "expected": false,
+      "actual": false,
+      "passed": true
+    },
+    {
+      "check": "Phase 5 test rows used",
+      "expected": 0,
+      "actual": false,
+      "passed": true
+    },
+    {
+      "check": "feature manifest config hash",
+      "expected": "f87b4d5d2873e9c5d6a3b27eb01b9cf845eea23301476791621b7b7faa4438c6",
+      "actual": "f87b4d5d2873e9c5d6a3b27eb01b9cf845eea23301476791621b7b7faa4438c6",
+      "passed": true
+    },
+    {
+      "check": "preprocessing config hash current",
+      "expected": "f87b4d5d2873e9c5d6a3b27eb01b9cf845eea23301476791621b7b7faa4438c6",
+      "actual": "f87b4d5d2873e9c5d6a3b27eb01b9cf845eea23301476791621b7b7faa4438c6",
+      "passed": true
+    },
+    {
+      "check": "feature dimension",
+      "expected": 1024,
+      "actual": 1024,
+      "passed": true
+    },
+    {
+      "check": "feature shape",
+      "expected": [
+        794,
+        1024
+      ],
+      "actual": [
+        794,
+        1024
+      ],
+      "passed": true
+    },
+    {
+      "check": "feature test lock",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "check": "features hash",
+      "expected": "eae1f2cfa99b5a8276f25ff286af13a53e6269fc275095819c57ca2b7dab5753",
+      "actual": "eae1f2cfa99b5a8276f25ff286af13a53e6269fc275095819c57ca2b7dab5753",
+      "passed": true
+    },
+    {
+      "check": "labels hash",
+      "expected": "e61d4f036d0ecec9c8d421030d40a0b399a0d11ad9ff6ed9b14d2565e17449b4",
+      "actual": "e61d4f036d0ecec9c8d421030d40a0b399a0d11ad9ff6ed9b14d2565e17449b4",
+      "passed": true
+    },
+    {
+      "check": "splits hash",
+      "expected": "6e60d5400e0eed99a206acee90036fbc2a54790c79294986e7ffc92286cc7fbd",
+      "actual": "6e60d5400e0eed99a206acee90036fbc2a54790c79294986e7ffc92286cc7fbd",
+      "passed": true
+    },
+    {
+      "check": "labels hash in feature manifest",
+      "expected": "e61d4f036d0ecec9c8d421030d40a0b399a0d11ad9ff6ed9b14d2565e17449b4",
+      "actual": "e61d4f036d0ecec9c8d421030d40a0b399a0d11ad9ff6ed9b14d2565e17449b4",
+      "passed": true
+    },
+    {
+      "check": "splits test lock",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "check": "split counts",
+      "expected": {
+        "train": 562,
+        "validation": 114,
+        "test": 118
+      },
+      "actual": {
+        "train": 562,
+        "validation": 114,
+        "test": 118
+      },
+      "passed": true
+    },
+    {
+      "check": "unchanged Phase 4/5 artifact: models/baseline_pipeline.joblib",
+      "expected": "cb7439e81b38b237c3c25bcfcf9ff7075c2d6c7568b0159c766e810d450daeb8",
+      "actual": "cb7439e81b38b237c3c25bcfcf9ff7075c2d6c7568b0159c766e810d450daeb8",
+      "passed": true
+    },
+    {
+      "check": "unchanged Phase 4/5 artifact: models/model_metadata.json",
+      "expected": "1f789b09e44734cedcdc018ed4f3a2f0a645c63da9fc1468a5bc9733ac38b0f2",
+      "actual": "1f789b09e44734cedcdc018ed4f3a2f0a645c63da9fc1468a5bc9733ac38b0f2",
+      "passed": true
+    },
+    {
+      "check": "unchanged Phase 4/5 artifact: data/processed/features.npz",
+      "expected": "eae1f2cfa99b5a8276f25ff286af13a53e6269fc275095819c57ca2b7dab5753",
+      "actual": "eae1f2cfa99b5a8276f25ff286af13a53e6269fc275095819c57ca2b7dab5753",
+      "passed": true
+    },
+    {
+      "check": "unchanged Phase 4/5 artifact: data/annotations/labels.csv",
+      "expected": "e61d4f036d0ecec9c8d421030d40a0b399a0d11ad9ff6ed9b14d2565e17449b4",
+      "actual": "e61d4f036d0ecec9c8d421030d40a0b399a0d11ad9ff6ed9b14d2565e17449b4",
+      "passed": true
+    },
+    {
+      "check": "unchanged Phase 4/5 artifact: data/processed/splits.json",
+      "expected": "6e60d5400e0eed99a206acee90036fbc2a54790c79294986e7ffc92286cc7fbd",
+      "actual": "6e60d5400e0eed99a206acee90036fbc2a54790c79294986e7ffc92286cc7fbd",
+      "passed": true
+    },
+    {
+      "check": "unchanged Phase 4/5 artifact: reports/test_predictions.csv",
+      "expected": "4ec02eea494526ec3e5823f3903f04855036be268c3451436fb6d0c43ab63119",
+      "actual": "4ec02eea494526ec3e5823f3903f04855036be268c3451436fb6d0c43ab63119",
+      "passed": true
+    },
+    {
+      "check": "unchanged Phase 4/5 artifact: reports/test_evaluation.json",
+      "expected": "0c70f0d9f13532f58772e8fa32adbaa6697668c7d0b097b967c850941ad04e41",
+      "actual": "0c70f0d9f13532f58772e8fa32adbaa6697668c7d0b097b967c850941ad04e41",
+      "passed": true
+    },
+    {
+      "check": "unchanged Phase 4/5 artifact: reports/test_vs_validation_metrics.csv",
+      "expected": "7063c1896152a6f26dbed8219776fceb4167c1c5711ce1c98354b646f38d7663",
+      "actual": "7063c1896152a6f26dbed8219776fceb4167c1c5711ce1c98354b646f38d7663",
+      "passed": true
+    },
+    {
+      "check": "unchanged Phase 4/5 artifact: reports/test_per_class_metrics.csv",
+      "expected": "024bc6bf10df1cc8ab0c752f67681d878aac79c376c28aa9e6c5d66d228b9285",
+      "actual": "024bc6bf10df1cc8ab0c752f67681d878aac79c376c28aa9e6c5d66d228b9285",
+      "passed": true
+    },
+    {
+      "check": "unchanged Phase 4/5 artifact: reports/test_evaluation_report.md",
+      "expected": "238cc0e0fffa77bfeab56f1414c6e190a2d65b31e5cb4936a7d3252bb2fccfac",
+      "actual": "238cc0e0fffa77bfeab56f1414c6e190a2d65b31e5cb4936a7d3252bb2fccfac",
+      "passed": true
+    },
+    {
+      "check": "unchanged Phase 4/5 artifact: reports/test_confusion_matrix.png",
+      "expected": "1526ab0a726146220172d3a1f9156b51a06d59d3d6c0068a30d74f8a3b0b042c",
+      "actual": "1526ab0a726146220172d3a1f9156b51a06d59d3d6c0068a30d74f8a3b0b042c",
+      "passed": true
+    },
+    {
+      "check": "unchanged Phase 4/5 artifact: reports/validation_predictions_selected.csv",
+      "expected": "4a49b8e8f7a036b3fae8fa1c6d01a413fdf1c5a9876c00bd8eaa443dc1d702d6",
+      "actual": "4a49b8e8f7a036b3fae8fa1c6d01a413fdf1c5a9876c00bd8eaa443dc1d702d6",
+      "passed": true
+    },
+    {
+      "check": "Phase 7 decision",
+      "expected": "not_supported",
+      "actual": "not_supported",
+      "passed": true
+    },
+    {
+      "check": "Phase 7 used test data",
+      "expected": false,
+      "actual": false,
+      "passed": true
+    },
+    {
+      "check": "Phase 7 accuracy was lower",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "check": "Phase 7 balanced accuracy was lower",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "check": "Phase 7 macro F1 was lower",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "check": "Phase 7 fixed no false positives",
+      "expected": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "check": "Phase 7 fixed no false negatives",
+      "expected": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "check": "Phase 7 introduced two false positives",
+      "expected": 2,
+      "actual": 2,
+      "passed": true
+    },
+    {
+      "check": "Phase 7 introduced two false negatives",
+      "expected": 2,
+      "actual": 2,
+      "passed": true
+    },
+    {
+      "check": "Phase 7 net correct-video change",
+      "expected": -4,
+      "actual": -4,
+      "passed": true
+    },
+    {
+      "check": "streamlit available",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "check": "demo_app exists",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "check": "smoke prediction label valid",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "check": "smoke score finite",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "check": "smoke score is not probability",
+      "expected": false,
+      "actual": false,
+      "passed": true
+    },
+    {
+      "check": "smoke labels used for prediction",
+      "expected": false,
+      "actual": false,
+      "passed": true
+    },
+    {
+      "check": "smoke did not retrain",
+      "expected": false,
+      "actual": false,
+      "passed": true
+    },
+    {
+      "check": "smoke split not modified",
+      "expected": false,
+      "actual": false,
+      "passed": true
+    }
+  ],
+  "n_checks": 61,
+  "all_passed": true,
+  "artifact_hashes": {
+    "models/baseline_pipeline.joblib": "cb7439e81b38b237c3c25bcfcf9ff7075c2d6c7568b0159c766e810d450daeb8",
+    "models/model_metadata.json": "1f789b09e44734cedcdc018ed4f3a2f0a645c63da9fc1468a5bc9733ac38b0f2",
+    "data/processed/features.npz": "eae1f2cfa99b5a8276f25ff286af13a53e6269fc275095819c57ca2b7dab5753",
+    "data/annotations/labels.csv": "e61d4f036d0ecec9c8d421030d40a0b399a0d11ad9ff6ed9b14d2565e17449b4",
+    "data/processed/splits.json": "6e60d5400e0eed99a206acee90036fbc2a54790c79294986e7ffc92286cc7fbd",
+    "reports/test_predictions.csv": "4ec02eea494526ec3e5823f3903f04855036be268c3451436fb6d0c43ab63119",
+    "reports/test_evaluation.json": "0c70f0d9f13532f58772e8fa32adbaa6697668c7d0b097b967c850941ad04e41",
+    "reports/test_vs_validation_metrics.csv": "7063c1896152a6f26dbed8219776fceb4167c1c5711ce1c98354b646f38d7663",
+    "reports/test_per_class_metrics.csv": "024bc6bf10df1cc8ab0c752f67681d878aac79c376c28aa9e6c5d66d228b9285",
+    "reports/test_evaluation_report.md": "238cc0e0fffa77bfeab56f1414c6e190a2d65b31e5cb4936a7d3252bb2fccfac",
+    "reports/test_confusion_matrix.png": "1526ab0a726146220172d3a1f9156b51a06d59d3d6c0068a30d74f8a3b0b042c",
+    "reports/validation_predictions_selected.csv": "4a49b8e8f7a036b3fae8fa1c6d01a413fdf1c5a9876c00bd8eaa443dc1d702d6"
+  },
+  "phase7": {
+    "status": "not_supported",
+    "baseline_accuracy": 0.7807017543859649,
+    "baseline_balanced_accuracy": 0.7844292803970223,
+    "baseline_macro_f1": 0.7805497805497805,
+    "experiment_accuracy": 0.7456140350877193,
+    "experiment_balanced_accuracy": 0.7490694789081886,
+    "experiment_macro_f1": 0.7454377454377454,
+    "false_positive_fixed": 0,
+    "false_positive_introduced": 2,
+    "false_negative_fixed": 0,
+    "false_negative_introduced": 2,
+    "net_correct_change": -4,
+    "adopted": false,
+    "test_data_used": false,
+    "report": "reports/phase7_experiment_report.md"
+  },
+  "package_versions": {
+    "scikit-learn": "1.8.0",
+    "numpy": "2.4.6",
+    "pandas": "3.0.3",
+    "joblib": "1.5.3",
+    "matplotlib": "3.10.9",
+    "torch": "2.12.0",
+    "torchvision": "0.27.0",
+    "streamlit": "1.66.1",
+    "pytest": "9.2.0"
+  },
+  "package_version_mismatches": {},
+  "demo": {
+    "warning": "EXPERIMENTAL CLASSIFICATION ONLY. This output is not proof of theft, criminal intent, or any other wrongdoing. It is a research baseline on a small dataset and must not be used to accuse, monitor, or make decisions about people.",
+    "score_explanation": "The model score is the raw LinearSVC decision-function margin. Positive values favour Shoplifting and negative values favour Normal. Its magnitude is distance from the model's decision boundary, not a calibrated probability, confidence estimate, or evidence of intent.",
+    "smoke_video": "normal/normal/main111_Trim1.mp4",
+    "smoke_predicted_label": "Normal",
+    "smoke_decision_score": -0.33669438135483537,
+    "smoke_frames_used": 8,
+    "smoke_is_probability": false,
+    "smoke_labels_used": false
+  },
+  "pytest_summary": "52 passed, 1 warning in 32.10s",
+  "outputs": {
+    "readiness_report": "reports/phase8_readiness_report.md",
+    "readiness_json": "reports/phase8_readiness.json"
+  }
+}
