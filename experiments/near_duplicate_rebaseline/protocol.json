@@ -1,0 +1,391 @@
+{
+  "baseline": {
+    "description": "frozen authoritative StandardScaler + LinearSVC baseline",
+    "params": {
+      "C": 0.0001,
+      "class_weight": null,
+      "dual": "auto",
+      "fit_intercept": true,
+      "intercept_scaling": 1,
+      "loss": "squared_hinge",
+      "max_iter": 50000,
+      "multi_class": "ovr",
+      "penalty": "l2",
+      "random_state": 42,
+      "tol": 0.0001,
+      "verbose": 0
+    },
+    "selection": "none",
+    "tuning": "none"
+  },
+  "checks": {
+    "expected_clean_validation_matched": true,
+    "expected_corrected_train_groups_matched": true,
+    "expected_cross_group_pairs_matched": true,
+    "expected_cross_split_pairs_matched": true,
+    "expected_pair_count_matched": true,
+    "no_component_overlap_train_clean_validation": true,
+    "no_detected_pair_crossing_train_clean_validation": true
+  },
+  "clean_validation": {
+    "clean_validation_sha256": "7632e6f96bdfca71ed3f719d1b2ed0f57b0888f85ade06eeea95fdee2087b5ed",
+    "excluded": [
+      {
+        "component_id": "main134",
+        "label": "Normal",
+        "reason": "excluded: component contains training video",
+        "source_group": "main182",
+        "video_path": "normal/normal/main182_Trim.mp4"
+      },
+      {
+        "component_id": "main141",
+        "label": "Shoplifting",
+        "reason": "excluded: component contains training video",
+        "source_group": "main176",
+        "video_path": "shoplifting/shoplifting/main176_Trim1.mp4"
+      },
+      {
+        "component_id": "main134",
+        "label": "Shoplifting",
+        "reason": "excluded: component contains training video",
+        "source_group": "main182",
+        "video_path": "shoplifting/shoplifting/main182_Trim2.mp4"
+      }
+    ],
+    "n_excluded": 3,
+    "n_groups": 38,
+    "n_normal": 51,
+    "n_shoplifting": 60,
+    "n_videos": 111,
+    "rule": "exclude validation videos whose corrected component contains a training video"
+  },
+  "components": {
+    "component_rule": "connected components over source_group near-duplicate graph; component id is lexicographic minimum source_group",
+    "group_components_sha256": "7313d74f22160d3882f53511dc147d6659bedd9ac5882434875d51a2d1a8be27",
+    "merged_component_count": 6,
+    "merged_components": [
+      {
+        "component_id": "main134",
+        "cross_split": true,
+        "labels": [
+          "Normal",
+          "Shoplifting"
+        ],
+        "n_train": 2,
+        "n_validation": 2,
+        "n_videos": 4,
+        "source_groups": [
+          "main134",
+          "main182"
+        ]
+      },
+      {
+        "component_id": "main137",
+        "cross_split": false,
+        "labels": [
+          "Shoplifting"
+        ],
+        "n_train": 2,
+        "n_validation": 0,
+        "n_videos": 2,
+        "source_groups": [
+          "main137",
+          "main173"
+        ]
+      },
+      {
+        "component_id": "main139",
+        "cross_split": false,
+        "labels": [
+          "Normal"
+        ],
+        "n_train": 2,
+        "n_validation": 0,
+        "n_videos": 2,
+        "source_groups": [
+          "main139",
+          "main174"
+        ]
+      },
+      {
+        "component_id": "main141",
+        "cross_split": true,
+        "labels": [
+          "Shoplifting"
+        ],
+        "n_train": 1,
+        "n_validation": 1,
+        "n_videos": 2,
+        "source_groups": [
+          "main141",
+          "main176"
+        ]
+      },
+      {
+        "component_id": "main143",
+        "cross_split": false,
+        "labels": [
+          "Normal"
+        ],
+        "n_train": 6,
+        "n_validation": 0,
+        "n_videos": 6,
+        "source_groups": [
+          "main143",
+          "main179"
+        ]
+      },
+      {
+        "component_id": "main71",
+        "cross_split": false,
+        "labels": [
+          "Shoplifting"
+        ],
+        "n_train": 2,
+        "n_validation": 0,
+        "n_videos": 2,
+        "source_groups": [
+          "main71",
+          "main79"
+        ]
+      }
+    ],
+    "n_components": 227,
+    "n_source_groups": 233
+  },
+  "created_utc": "2026-11-04T07:52:52+00:00",
+  "experiment": "near_duplicate_rebaseline",
+  "folds": {
+    "algorithm": "StratifiedGroupKFold",
+    "corrected_folds_sha256": "1368ee517b7d8c1c3c91dcc97a88feb6be742d95ee037b7fc2d1f0b56db3af13",
+    "fold_summary": [
+      {
+        "fold": 0,
+        "n_groups": 35,
+        "n_normal": 52,
+        "n_shoplifting": 60,
+        "n_videos": 112
+      },
+      {
+        "fold": 1,
+        "n_groups": 37,
+        "n_normal": 52,
+        "n_shoplifting": 63,
+        "n_videos": 115
+      },
+      {
+        "fold": 2,
+        "n_groups": 37,
+        "n_normal": 51,
+        "n_shoplifting": 63,
+        "n_videos": 114
+      },
+      {
+        "fold": 3,
+        "n_groups": 41,
+        "n_normal": 51,
+        "n_shoplifting": 60,
+        "n_videos": 111
+      },
+      {
+        "fold": 4,
+        "n_groups": 39,
+        "n_normal": 51,
+        "n_shoplifting": 59,
+        "n_videos": 110
+      }
+    ],
+    "n_groups": 189,
+    "n_splits": 5,
+    "n_videos": 562,
+    "random_state": 42,
+    "shuffle": true
+  },
+  "near_duplicate_rule": {
+    "all_pairs": "aedbb5f53638241aa4f5e13e9ec39658461da2fcdb16e618a8b26a55c844223f",
+    "comparison": "greater_than_or_equal",
+    "cross_group_pair_count": 9,
+    "cross_split_pair_count": 3,
+    "feature": "frozen 1024-d pooled ResNet18 mean+std cache",
+    "pair_count": 15,
+    "similarity": "cosine",
+    "threshold": 0.99
+  },
+  "protocol_sha256": "82f09a06ef7cf81388b3dfd60a1114d24ba0a4038982377fcd5aa09a1fe7754d",
+  "protocol_version": 1,
+  "scope": {
+    "splits_used": [
+      "train",
+      "validation"
+    ],
+    "stage_1_started": false,
+    "test_access": "paths listed only for exclusion; no test video/cache/prediction/metric/error access",
+    "validation_scored_in_stage_0": false
+  },
+  "source_hashes": {
+    "data/annotations/labels.csv": {
+      "kind": "file",
+      "sha256": "e61d4f036d0ecec9c8d421030d40a0b399a0d11ad9ff6ed9b14d2565e17449b4",
+      "size_bytes": 122517
+    },
+    "data/processed/features.npz": {
+      "kind": "file",
+      "sha256": "eae1f2cfa99b5a8276f25ff286af13a53e6269fc275095819c57ca2b7dab5753",
+      "size_bytes": 2939247
+    },
+    "data/processed/features/train_validation_caches": {
+      "files": 676,
+      "kind": "allowed_caches",
+      "sha256": "97d9f1d6768864083ad071dc0f134d6f15450e2aad9b21d134e79bda782b8612"
+    },
+    "data/processed/features_index.csv": {
+      "kind": "file",
+      "sha256": "49632d021a2323bc2b5b6b5acc9425f784b2f017b9c3c65c995b795ebb4aa565",
+      "size_bytes": 123601
+    },
+    "data/processed/features_manifest.json": {
+      "kind": "file",
+      "sha256": "1604bdb137469d34a0ad5359b7179a3b93dfcf0d17918017304f62c4fb75cfe3",
+      "size_bytes": 3692
+    },
+    "data/processed/features_manifest.public.json": {
+      "kind": "file",
+      "sha256": "6a37e984882afac8a6757b3305c72f8b1c07e3509bd52f4de83d3c2ae39b6151",
+      "size_bytes": 3249
+    },
+    "data/processed/splits.json": {
+      "kind": "file",
+      "sha256": "6e60d5400e0eed99a206acee90036fbc2a54790c79294986e7ffc92286cc7fbd",
+      "size_bytes": 54419
+    },
+    "experiments/classifier_comparison": {
+      "bytes": 42685,
+      "files": 4,
+      "kind": "tree",
+      "sha256": "0f0a759bcbc4465174c4a293bdd4aa6307fc36e719500feb3987eed8dc3a34bc"
+    },
+    "experiments/field_of_view": {
+      "bytes": 6728557,
+      "files": 583,
+      "kind": "tree",
+      "sha256": "92aba4628fc24b36e1d5e9733f2d730c54677833e601ad10a472dbd7074efcd6"
+    },
+    "experiments/group_offset_validation": {
+      "bytes": 697090,
+      "files": 10,
+      "kind": "tree",
+      "sha256": "d2ae7a7d8d787b9d430dce94bdaa6a5adb973bb584e5e93716dac0506f4a9260"
+    },
+    "experiments/sampling_16f": {
+      "bytes": 3439147,
+      "files": 683,
+      "kind": "tree",
+      "sha256": "fda7aa3debebc58c71dee2e83a344f3aeaff6ea3d1f330005d2a5e094a8d72df"
+    },
+    "experiments/source_identity_diagnostic": {
+      "bytes": 424222,
+      "files": 7,
+      "kind": "tree",
+      "sha256": "e34b59cb1b1bc0ef38ee38bee555f6ac50278f41ed155934c790b983cf973b9f"
+    },
+    "experiments/source_variance_projection": {
+      "bytes": 1680170,
+      "files": 11,
+      "kind": "tree",
+      "sha256": "01b5774f51ac93aab6fead260cfb3feb7fbef9068b23b3b945bdb29d7e074530"
+    },
+    "models/baseline_pipeline.joblib": {
+      "kind": "file",
+      "sha256": "cb7439e81b38b237c3c25bcfcf9ff7075c2d6c7568b0159c766e810d450daeb8",
+      "size_bytes": 34061
+    },
+    "models/model_metadata.json": {
+      "kind": "file",
+      "sha256": "1f789b09e44734cedcdc018ed4f3a2f0a645c63da9fc1468a5bc9733ac38b0f2",
+      "size_bytes": 6008
+    },
+    "reports/final_evaluation": {
+      "entries": [
+        {
+          "mtime_ns": 1793776153326960300,
+          "path": "__pycache__/run_final_evaluation.cpython-313.pyc",
+          "size_bytes": 50345
+        },
+        {
+          "mtime_ns": 1793776212648109000,
+          "path": "console_output.txt",
+          "size_bytes": 618
+        },
+        {
+          "mtime_ns": 1793776212404729800,
+          "path": "final_test_confusion_matrix.csv",
+          "size_bytes": 84
+        },
+        {
+          "mtime_ns": 1793776212642226800,
+          "path": "final_test_confusion_matrix.png",
+          "size_bytes": 29709
+        },
+        {
+          "mtime_ns": 1793776212643206800,
+          "path": "final_test_metrics.json",
+          "size_bytes": 5772
+        },
+        {
+          "mtime_ns": 1793776212402228300,
+          "path": "final_test_per_class.csv",
+          "size_bytes": 164
+        },
+        {
+          "mtime_ns": 1793776212399233000,
+          "path": "final_test_predictions.csv",
+          "size_bytes": 10841
+        },
+        {
+          "mtime_ns": 1793776212403226300,
+          "path": "final_test_vs_validation.csv",
+          "size_bytes": 642
+        },
+        {
+          "mtime_ns": 1793776212646185800,
+          "path": "integrity_checks.json",
+          "size_bytes": 38782
+        },
+        {
+          "mtime_ns": 1793776212644095700,
+          "path": "provenance.json",
+          "size_bytes": 5128
+        },
+        {
+          "mtime_ns": 1793776212647099900,
+          "path": "report.md",
+          "size_bytes": 4664
+        },
+        {
+          "mtime_ns": 1793776206545601000,
+          "path": "run_final_evaluation.py",
+          "size_bytes": 51253
+        }
+      ],
+      "files": 12,
+      "kind": "metadata",
+      "sha256": "5526105b36d8173ba7aea9678f2105ebb66ef3f1e167c638518c446205955eb1"
+    },
+    "reports/validation_predictions_selected.csv": {
+      "kind": "file",
+      "sha256": "4a49b8e8f7a036b3fae8fa1c6d01a413fdf1c5a9876c00bd8eaa443dc1d702d6",
+      "size_bytes": 8885
+    },
+    "reports/validation_report.md": {
+      "kind": "file",
+      "sha256": "0ec4f8764454cf156e5220208fae3f1abf68f300885af34be189f1baaac835ed",
+      "size_bytes": 9456
+    },
+    "reports/validation_results.json": {
+      "kind": "file",
+      "sha256": "a4377d4a8d8d4808478dacfea83a50d714a0fa95349ff59913582fe866a8f3f9",
+      "size_bytes": 37538
+    }
+  },
+  "stage": "stage_0"
+}

@@ -1,0 +1,378 @@
+{
+  "experiment": "leave-one-out group-offset validation diagnostic",
+  "method": {
+    "offset": "median decision score of the other validation videos in the same source_group",
+    "eligibility": "source_group has at least two validation videos",
+    "adjusted_prediction_rule": "Shoplifting if adjusted_score >= 0.0 else Normal",
+    "labels_used_for_offset": false,
+    "training_or_test_scores_used_for_offset": false,
+    "retrained": false,
+    "threshold_tuned": false,
+    "test_used": false
+  },
+  "data_isolation": {
+    "selected_split": "validation",
+    "validation_videos": 114,
+    "validation_groups": 40,
+    "paired_eligible_videos": 109,
+    "paired_eligible_groups": 35,
+    "excluded_singleton_videos": 5,
+    "excluded_singleton_groups": 5,
+    "test_videos_selected": 0,
+    "test_videos_scored": 0,
+    "test_predictions_written": 0,
+    "test_metrics_computed": false
+  },
+  "integrity": {
+    "frozen_model_sha256_before": "cb7439e81b38b237c3c25bcfcf9ff7075c2d6c7568b0159c766e810d450daeb8",
+    "frozen_model_sha256_after": "cb7439e81b38b237c3c25bcfcf9ff7075c2d6c7568b0159c766e810d450daeb8",
+    "model_unchanged": true,
+    "reproduced_scores_match_saved_predictions": true,
+    "reproduced_predictions_match_saved_predictions": true,
+    "baseline_metrics_match_model_metadata": true
+  },
+  "full_validation_baseline": {
+    "n_videos": 114,
+    "accuracy": 0.7807017543859649,
+    "balanced_accuracy": 0.7844292803970223,
+    "precision_macro": 0.7825885978428351,
+    "recall_macro": 0.7844292803970223,
+    "f1_macro": 0.7805497805497805,
+    "precision_weighted": 0.7873057064850106,
+    "recall_weighted": 0.7807017543859649,
+    "f1_weighted": 0.7810563600037284,
+    "confusion_matrix": [
+      [
+        43,
+        9
+      ],
+      [
+        16,
+        46
+      ]
+    ],
+    "true_negative": 43,
+    "false_positive": 9,
+    "false_negative": 16,
+    "true_positive": 46,
+    "false_positive_rate": 0.17307692307692307,
+    "false_negative_rate": 0.25806451612903225,
+    "specificity": 0.8269230769230769,
+    "n_errors": 25
+  },
+  "paired_eligible_baseline": {
+    "n_videos": 109,
+    "accuracy": 0.7798165137614679,
+    "balanced_accuracy": 0.7818825910931173,
+    "precision_macro": 0.7824543610547667,
+    "recall_macro": 0.7818825910931173,
+    "f1_macro": 0.7797979797979798,
+    "precision_weighted": 0.7843385376928375,
+    "recall_weighted": 0.7798165137614679,
+    "f1_weighted": 0.7797053099805394,
+    "confusion_matrix": [
+      [
+        43,
+        9
+      ],
+      [
+        15,
+        42
+      ]
+    ],
+    "true_negative": 43,
+    "false_positive": 9,
+    "false_negative": 15,
+    "true_positive": 42,
+    "false_positive_rate": 0.17307692307692307,
+    "false_negative_rate": 0.2631578947368421,
+    "specificity": 0.8269230769230769,
+    "n_errors": 24
+  },
+  "paired_eligible_adjusted": {
+    "n_videos": 109,
+    "accuracy": 0.5596330275229358,
+    "balanced_accuracy": 0.560391363022942,
+    "precision_macro": 0.5603099730458221,
+    "recall_macro": 0.560391363022942,
+    "f1_macro": 0.5595959595959596,
+    "precision_weighted": 0.561438215583966,
+    "recall_weighted": 0.5596330275229358,
+    "f1_weighted": 0.5597812992308404,
+    "confusion_matrix": [
+      [
+        30,
+        22
+      ],
+      [
+        26,
+        31
+      ]
+    ],
+    "true_negative": 30,
+    "false_positive": 22,
+    "false_negative": 26,
+    "true_positive": 31,
+    "false_positive_rate": 0.4230769230769231,
+    "false_negative_rate": 0.45614035087719296,
+    "specificity": 0.5769230769230769,
+    "n_errors": 48
+  },
+  "by_group_type": {
+    "full_validation_baseline_mixed": {
+      "n_videos": 44,
+      "accuracy": 0.5909090909090909,
+      "balanced_accuracy": 0.6,
+      "precision_macro": 0.6025641025641025,
+      "recall_macro": 0.6,
+      "f1_macro": 0.5900621118012422,
+      "precision_weighted": 0.6083916083916083,
+      "recall_weighted": 0.5909090909090909,
+      "f1_weighted": 0.5883681535855448,
+      "confusion_matrix": [
+        [
+          14,
+          6
+        ],
+        [
+          12,
+          12
+        ]
+      ],
+      "true_negative": 14,
+      "false_positive": 6,
+      "false_negative": 12,
+      "true_positive": 12,
+      "false_positive_rate": 0.3,
+      "false_negative_rate": 0.5,
+      "specificity": 0.7,
+      "n_errors": 18
+    },
+    "full_validation_baseline_pure": {
+      "n_videos": 70,
+      "accuracy": 0.9,
+      "balanced_accuracy": 0.9004934210526316,
+      "precision_macro": 0.8988533988533989,
+      "recall_macro": 0.9004934210526316,
+      "f1_macro": 0.8994871794871795,
+      "precision_weighted": 0.9005733005733007,
+      "recall_weighted": 0.9,
+      "f1_weighted": 0.9001025641025641,
+      "confusion_matrix": [
+        [
+          29,
+          3
+        ],
+        [
+          4,
+          34
+        ]
+      ],
+      "true_negative": 29,
+      "false_positive": 3,
+      "false_negative": 4,
+      "true_positive": 34,
+      "false_positive_rate": 0.09375,
+      "false_negative_rate": 0.10526315789473684,
+      "specificity": 0.90625,
+      "n_errors": 7
+    },
+    "paired_eligible_baseline_mixed": {
+      "n_videos": 44,
+      "accuracy": 0.5909090909090909,
+      "balanced_accuracy": 0.6,
+      "precision_macro": 0.6025641025641025,
+      "recall_macro": 0.6,
+      "f1_macro": 0.5900621118012422,
+      "precision_weighted": 0.6083916083916083,
+      "recall_weighted": 0.5909090909090909,
+      "f1_weighted": 0.5883681535855448,
+      "confusion_matrix": [
+        [
+          14,
+          6
+        ],
+        [
+          12,
+          12
+        ]
+      ],
+      "true_negative": 14,
+      "false_positive": 6,
+      "false_negative": 12,
+      "true_positive": 12,
+      "false_positive_rate": 0.3,
+      "false_negative_rate": 0.5,
+      "specificity": 0.7,
+      "n_errors": 18
+    },
+    "paired_eligible_adjusted_mixed": {
+      "n_videos": 44,
+      "accuracy": 0.6818181818181818,
+      "balanced_accuracy": 0.6833333333333333,
+      "precision_macro": 0.6818181818181819,
+      "recall_macro": 0.6833333333333333,
+      "f1_macro": 0.681159420289855,
+      "precision_weighted": 0.6859504132231404,
+      "recall_weighted": 0.6818181818181818,
+      "f1_weighted": 0.6824769433465085,
+      "confusion_matrix": [
+        [
+          14,
+          6
+        ],
+        [
+          8,
+          16
+        ]
+      ],
+      "true_negative": 14,
+      "false_positive": 6,
+      "false_negative": 8,
+      "true_positive": 16,
+      "false_positive_rate": 0.3,
+      "false_negative_rate": 0.3333333333333333,
+      "specificity": 0.7,
+      "n_errors": 14
+    },
+    "paired_eligible_baseline_pure": {
+      "n_videos": 65,
+      "accuracy": 0.9076923076923077,
+      "balanced_accuracy": 0.9076704545454546,
+      "precision_macro": 0.9076704545454546,
+      "recall_macro": 0.9076704545454546,
+      "f1_macro": 0.9076704545454546,
+      "precision_weighted": 0.9076923076923077,
+      "recall_weighted": 0.9076923076923077,
+      "f1_weighted": 0.9076923076923077,
+      "confusion_matrix": [
+        [
+          29,
+          3
+        ],
+        [
+          3,
+          30
+        ]
+      ],
+      "true_negative": 29,
+      "false_positive": 3,
+      "false_negative": 3,
+      "true_positive": 30,
+      "false_positive_rate": 0.09375,
+      "false_negative_rate": 0.09090909090909091,
+      "specificity": 0.90625,
+      "n_errors": 6
+    },
+    "paired_eligible_adjusted_pure": {
+      "n_videos": 65,
+      "accuracy": 0.47692307692307695,
+      "balanced_accuracy": 0.4772727272727273,
+      "precision_macro": 0.47722960151802657,
+      "recall_macro": 0.4772727272727273,
+      "f1_macro": 0.47679924242424243,
+      "precision_weighted": 0.4773317763830098,
+      "recall_weighted": 0.47692307692307695,
+      "f1_weighted": 0.4766754079254079,
+      "confusion_matrix": [
+        [
+          16,
+          16
+        ],
+        [
+          18,
+          15
+        ]
+      ],
+      "true_negative": 16,
+      "false_positive": 16,
+      "false_negative": 18,
+      "true_positive": 15,
+      "false_positive_rate": 0.5,
+      "false_negative_rate": 0.5454545454545454,
+      "specificity": 0.5,
+      "n_errors": 34
+    }
+  },
+  "transitions": {
+    "baseline_errors": 24,
+    "adjusted_errors": 48,
+    "corrected": 9,
+    "new_errors_introduced": 33,
+    "net_error_change": 24,
+    "still_errors": 15,
+    "still_correct": 52
+  },
+  "mixed_vs_pure_error_delta": {
+    "mixed_adjusted_minus_baseline": -4,
+    "pure_adjusted_minus_baseline": 28
+  },
+  "bootstrap": {
+    "method": "paired group-clustered percentile bootstrap",
+    "unit": "source_group",
+    "n_groups": 35,
+    "n_resamples_requested": 2000,
+    "n_resamples_valid": 2000,
+    "n_resamples_invalid_single_class": 0,
+    "seed": 42,
+    "note": "Fixed adjusted scores were resampled by whole source_group. Offsets were not recomputed inside each resample.",
+    "delta_f1_macro": {
+      "mean": -0.217592563563679,
+      "median": -0.21794752717174704,
+      "ci95_low": -0.34245956299866037,
+      "ci95_high": -0.09519234755988462
+    },
+    "delta_balanced_accuracy": {
+      "mean": -0.2176070773978215,
+      "median": -0.21757379930322257,
+      "ci95_low": -0.3420954017888015,
+      "ci95_high": -0.09151336251494709
+    },
+    "delta_errors": {
+      "mean": 23.8105,
+      "median": 24.0,
+      "ci95_low": 11.0,
+      "ci95_high": 37.0
+    }
+  },
+  "bootstrap_mixed_groups": {
+    "method": "paired group-clustered percentile bootstrap",
+    "unit": "source_group",
+    "n_groups": 13,
+    "n_resamples_requested": 2000,
+    "n_resamples_valid": 2000,
+    "n_resamples_invalid_single_class": 0,
+    "seed": 42,
+    "note": "Fixed adjusted scores were resampled by whole source_group. Offsets were not recomputed inside each resample.",
+    "delta_f1_macro": {
+      "mean": 0.09635200616154854,
+      "median": 0.0961401640582738,
+      "ci95_low": -0.038663880812693,
+      "ci95_high": 0.23783154110808355
+    },
+    "delta_balanced_accuracy": {
+      "mean": 0.08290006962822022,
+      "median": 0.08333333333333337,
+      "ci95_low": -0.04721320346320344,
+      "ci95_high": 0.2039246323529412
+    },
+    "delta_errors": {
+      "mean": -4.08,
+      "median": -4.0,
+      "ci95_low": -10.0,
+      "ci95_high": 2.0
+    }
+  },
+  "interpretation": {
+    "verdict": "not_supported_overall",
+    "rule": "supported only if eligible total errors decrease, mixed-group errors decrease, and the paired group-bootstrap 95% interval for delta_errors is entirely below zero. Clearly worse overall performance is reported as not_supported_overall even if the mixed-only error count falls.",
+    "note": "This is a transductive diagnostic requiring multiple clips from the same source group. It is not a real-time or general deployment result."
+  },
+  "limitations": [
+    "Validation has only 109 paired-eligible videos in 35 groups.",
+    "The five excluded singleton videos are all Shoplifting.",
+    "Leave-one-out group centering removes group-level offsets but can also remove genuine group class priors.",
+    "The method uses other clips from the same source group at inference.",
+    "This experiment cannot establish causality or guarantee generalization to new groups or one-clip inference."
+  ]
+}

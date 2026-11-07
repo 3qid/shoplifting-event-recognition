@@ -1,0 +1,241 @@
+{
+  "experiment": "validation-only source identity diagnostic",
+  "created_utc": "2026-11-04T06:12:51+00:00",
+  "elapsed_seconds": 114.87,
+  "method": {
+    "feature_normalization": "L2 per video",
+    "similarity": "cosine",
+    "group_centroid": "mean of L2-normalized features",
+    "own_group_centroid": "leave-one-out",
+    "candidate_groups": "all groups in the split",
+    "group_balanced_accuracy": true,
+    "top_k": 5,
+    "top5_rule": "computed only when at least five candidate groups exist",
+    "null": "group labels permuted across videos within split, preserving the group-size multiset",
+    "pairwise_bootstrap": "Group-clustered bootstrap. Source groups are resampled with replacement; within-group cross-label pairs are weighted by the sampled frequency of their group, and different-group same-label pairs are weighted by the product of the sampled frequencies of their two distinct original groups.",
+    "n_permutations": 2000,
+    "n_bootstrap_resamples": 2000,
+    "null_seeds": {
+      "train": 42,
+      "validation": 43
+    },
+    "bootstrap_seeds": {
+      "train": 43,
+      "validation": 44
+    }
+  },
+  "data_isolation": {
+    "splits_analyzed": [
+      "train",
+      "validation"
+    ],
+    "feature_dim": 1024,
+    "test_videos_selected": 0,
+    "test_videos_scored": 0,
+    "test_predictions_written": 0,
+    "test_metrics_computed": false,
+    "model_retrained": false,
+    "existing_outputs_modified": false
+  },
+  "observed": {
+    "train": {
+      "videos": 562,
+      "groups": 193,
+      "evaluated_videos": 508,
+      "evaluated_groups": 139,
+      "excluded_singleton_videos": 54,
+      "excluded_singleton_groups": 54,
+      "group_balanced_top1": 0.6909448818897638,
+      "group_balanced_top5": 0.9015748031496063,
+      "uniform_chance_top1": 0.0051813471502590676,
+      "uniform_chance_top5": 0.025906735751295335,
+      "top1_correct_videos": 351,
+      "top5_correct_videos": 458
+    },
+    "validation": {
+      "videos": 114,
+      "groups": 40,
+      "evaluated_videos": 109,
+      "evaluated_groups": 35,
+      "excluded_singleton_videos": 5,
+      "excluded_singleton_groups": 5,
+      "group_balanced_top1": 0.8532110091743119,
+      "group_balanced_top5": 0.9724770642201835,
+      "uniform_chance_top1": 0.025,
+      "uniform_chance_top5": 0.125,
+      "top1_correct_videos": 93,
+      "top5_correct_videos": 106
+    }
+  },
+  "null": {
+    "train": {
+      "n_permutations": 2000,
+      "top1_mean": 0.004973187164554071,
+      "top1_median": 0.0038540596094552926,
+      "top1_sd": 0.004191006513678427,
+      "top1_ci95_low": 0.0,
+      "top1_ci95_high": 0.01498972250770811,
+      "top1_percentile95": 0.013189448441247,
+      "top1_max": 0.02685851318944844,
+      "top1_empirical_p": 0.0004997501249375312,
+      "top5_mean": 0.023791422576224734,
+      "top5_median": 0.023222850291195613,
+      "top5_percentile95": 0.037864137261619274
+    },
+    "validation": {
+      "n_permutations": 2000,
+      "top1_mean": 0.021006626984126982,
+      "top1_median": 0.017142857142857144,
+      "top1_sd": 0.017910880589986806,
+      "top1_ci95_low": 0.0,
+      "top1_ci95_high": 0.06666666666666665,
+      "top1_percentile95": 0.05493650793650792,
+      "top1_max": 0.1019047619047619,
+      "top1_empirical_p": 0.0004997501249375312,
+      "top5_mean": 0.08968857142857144,
+      "top5_median": 0.08654761904761904,
+      "top5_percentile95": 0.14723015873015874
+    }
+  },
+  "pairwise": {
+    "train": {
+      "same_group_cross_label_mean": 0.9327760788901099,
+      "different_group_same_label_mean": 0.8407946269752653,
+      "difference": 0.09198145191484464,
+      "difference_bootstrap_mean": 0.09201728086642418,
+      "difference_ci95_low": 0.0821025841064283,
+      "difference_ci95_high": 0.10112861029438396,
+      "n_resamples_requested": 2000,
+      "n_resamples_valid": 2000,
+      "n_groups": 193,
+      "n_within_pairs": 290,
+      "n_cross_group_pairs": 78651,
+      "within_pairs_groups": 66,
+      "method": "Group-clustered bootstrap. Source groups are resampled with replacement; within-group cross-label pairs are weighted by the sampled frequency of their group, and different-group same-label pairs are weighted by the product of the sampled frequencies of their two distinct original groups."
+    },
+    "validation": {
+      "same_group_cross_label_mean": 0.9424797537478995,
+      "different_group_same_label_mean": 0.83973657507305,
+      "difference": 0.1027431786748495,
+      "difference_bootstrap_mean": 0.10320842963580114,
+      "difference_ci95_low": 0.09169996825369928,
+      "difference_ci95_high": 0.1158283140876449,
+      "n_resamples_requested": 2000,
+      "n_resamples_valid": 2000,
+      "n_groups": 40,
+      "n_within_pairs": 47,
+      "n_cross_group_pairs": 3096,
+      "within_pairs_groups": 13,
+      "method": "Group-clustered bootstrap. Source groups are resampled with replacement; within-group cross-label pairs are weighted by the sampled frequency of their group, and different-group same-label pairs are weighted by the product of the sampled frequencies of their two distinct original groups."
+    }
+  },
+  "pairwise_frame": [
+    {
+      "split": "train",
+      "comparison": "same_group_cross_label",
+      "n_pairs": 290,
+      "n_groups": 66,
+      "mean_cosine": 0.9327760788901099,
+      "median_cosine": 0.9417900145053864,
+      "bootstrap_mean": 0.9328934469430514,
+      "bootstrap_ci95_low": 0.9246845717734469,
+      "bootstrap_ci95_high": 0.9406018075397881
+    },
+    {
+      "split": "train",
+      "comparison": "different_group_same_label",
+      "n_pairs": 78651,
+      "n_groups": 193,
+      "mean_cosine": 0.8407946269752653,
+      "median_cosine": 0.8447045087814331,
+      "bootstrap_mean": 0.8408761660766273,
+      "bootstrap_ci95_low": 0.835186306135079,
+      "bootstrap_ci95_high": 0.846813137581254
+    },
+    {
+      "split": "train",
+      "comparison": "difference",
+      "n_pairs": 78941,
+      "n_groups": 193,
+      "mean_cosine": 0.09198145191484464,
+      "median_cosine": NaN,
+      "bootstrap_mean": 0.09201728086642418,
+      "bootstrap_ci95_low": 0.0821025841064283,
+      "bootstrap_ci95_high": 0.10112861029438396
+    },
+    {
+      "split": "validation",
+      "comparison": "same_group_cross_label",
+      "n_pairs": 47,
+      "n_groups": 13,
+      "mean_cosine": 0.9424797537478995,
+      "median_cosine": 0.9519491195678711,
+      "bootstrap_mean": 0.9429461023794167,
+      "bootstrap_ci95_low": 0.9354906908028267,
+      "bootstrap_ci95_high": 0.9532831005394049
+    },
+    {
+      "split": "validation",
+      "comparison": "different_group_same_label",
+      "n_pairs": 3096,
+      "n_groups": 40,
+      "mean_cosine": 0.83973657507305,
+      "median_cosine": 0.8413373529911041,
+      "bootstrap_mean": 0.8397376727436154,
+      "bootstrap_ci95_low": 0.8297466440195913,
+      "bootstrap_ci95_high": 0.849945144982351
+    },
+    {
+      "split": "validation",
+      "comparison": "difference",
+      "n_pairs": 3143,
+      "n_groups": 40,
+      "mean_cosine": 0.1027431786748495,
+      "median_cosine": NaN,
+      "bootstrap_mean": 0.10320842963580114,
+      "bootstrap_ci95_low": 0.09169996825369928,
+      "bootstrap_ci95_high": 0.1158283140876449
+    }
+  ],
+  "pairwise_comparison_keys": {
+    "same_group_cross_label_mean": "same_group_cross_label",
+    "different_group_same_label_mean": "different_group_same_label"
+  },
+  "acceptance": {
+    "criteria": {
+      "validation_top1_excess_over_null95_pp": 10.0,
+      "pairwise_difference_ci95_low_above_zero": true
+    },
+    "top1_excess": 0.798274501237804,
+    "top1_excess_pp": 79.8274501237804,
+    "pairwise_difference_ci95_low": 0.09169996825369928,
+    "accepted": true,
+    "verdict": "supported",
+    "note": "Acceptance means source-group identity is strongly represented in this known-group diagnostic. It does not establish causality or guarantee that source-invariance methods improve classification."
+  },
+  "integrity": {
+    "frozen_model_sha256_before": "cb7439e81b38b237c3c25bcfcf9ff7075c2d6c7568b0159c766e810d450daeb8",
+    "frozen_model_sha256_after": "cb7439e81b38b237c3c25bcfcf9ff7075c2d6c7568b0159c766e810d450daeb8",
+    "model_unchanged": true,
+    "selected_paths_match_splits_json": true,
+    "train_validation_test_groups_disjoint": true,
+    "features_finite": true,
+    "selected_test_rows": 0
+  },
+  "limitations": [
+    "Source groups are filename-derived recording IDs.",
+    "Known-group identification is not unseen-group generalization.",
+    "Singleton groups cannot be leave-one-out evaluated.",
+    "The diagnostic is transductive and requires multiple clips per group.",
+    "Feature similarity is descriptive and does not prove causality.",
+    "Labels are dataset-provided video-level labels."
+  ],
+  "outputs": {
+    "metrics_json": "experiments/source_identity_diagnostic/source_identity_metrics.json",
+    "per_video_csv": "experiments/source_identity_diagnostic/source_identity_per_video.csv",
+    "group_summary_csv": "experiments/source_identity_diagnostic/source_identity_group_summary.csv",
+    "pairwise_similarity_csv": "experiments/source_identity_diagnostic/pairwise_similarity_summary.csv",
+    "shuffled_null_csv": "experiments/source_identity_diagnostic/shuffled_null_distribution.csv",
+    "report_md": "experiments/source_identity_diagnostic/report.md"
+  }
+}

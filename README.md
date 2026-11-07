@@ -103,6 +103,34 @@ The Phase 8 full-suite record is stored at `reports/phase8_pytest.txt`. After
 running the suite, rerun `python src/phase8_readiness.py` so the readiness
 report records the latest summary.
 
+## VideoMAE experiment
+
+The isolated VideoMAE experiment uses the same corrected grouped OOF folds as
+the ResNet-18 baseline. It extracts frozen
+`MCG-NJU/videomae-base-finetuned-kinetics` clip features, trains linear
+classifiers, and writes `results/videomae_report.md` only after the OOF gate is
+evaluated. Clean validation is used at most once after that gate passes; the
+test split stays locked.
+
+In the completed `K=4` run, the OOF gate passed, but clean validation did not
+confirm the improvement, so the frozen ResNet-18 baseline remains the reference
+model. See `results/videomae_report.md`.
+
+```powershell
+python -B run_videomae_experiment.py --config configs/videomae.yaml --stage extract --k 4
+python -B run_videomae_experiment.py --config configs/videomae.yaml --stage oof
+# Run validation only once, and only after the OOF gate passes:
+python -B run_videomae_experiment.py --config configs/videomae.yaml --stage validation
+python -B run_videomae_experiment.py --config configs/videomae.yaml --stage report
+```
+
+Do not rerun validation after it has been accessed; use a fresh experiment
+directory for a new confirmation study. CPU extraction is slow: about **4-5
+seconds per clip**. `K=4` training features take roughly **1-2 hours** on this
+machine; exact `K=1,2,4,6` ablations take several hours longer. Intermediate
+caches and reports are under `experiments/videomae_experiment/`. The optional
+YOLO person-crop variant requires a GPU and is not run by default.
+
 ## Important boundaries
 
 - Do not retrain, retune, or re-evaluate the locked test set for the demo or

@@ -1,0 +1,39 @@
+model:
+  name: MCG-NJU/videomae-base-finetuned-kinetics
+  revision: main
+  frames_per_clip: 16
+  default_clips: 4
+  ablation_clips: [1, 2, 4, 6]
+  batch_size: 2
+  device: auto
+  use_float16: false
+  torch_threads: 12
+  cache_schema_version: 1
+  cache_dir: experiments/videomae_experiment/cache
+
+paths:
+  corrected_folds: experiments/near_duplicate_rebaseline/corrected_folds.csv
+  baseline_oof_predictions: experiments/near_duplicate_rebaseline/corrected_oof_predictions.csv
+  baseline_oof_summary: experiments/near_duplicate_rebaseline/corrected_oof_summary.json
+  clean_validation: experiments/near_duplicate_rebaseline/clean_validation.csv
+  resnet_feature_dir: data/processed/features
+  output_dir: experiments/videomae_experiment
+  report: results/videomae_report.md
+
+evaluation:
+  random_seed: 42
+  inner_folds: 4
+  logistic_c_values: [0.01, 0.1, 1.0, 10.0]
+  linear_svc_c: 0.0001
+  linear_svc_max_iter: 50000
+  linear_svc_tol: 0.0001
+  bootstrap_resamples: 2000
+  high_recall_target: 0.90
+  threshold_values: [0.10, 0.20, 0.30, 0.40, 0.50, 0.60, 0.70, 0.80, 0.90]
+
+acceptance:
+  min_macro_f1_gain: 0.005
+  max_group_balanced_error_gain: 0.005
+  clean_validation_baseline:
+    macro_f1: 0.783626
+    group_balanced_error: 0.199561

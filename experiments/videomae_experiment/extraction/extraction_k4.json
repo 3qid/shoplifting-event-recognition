@@ -1,0 +1,4512 @@
+{
+  "config_hash": "eb1f763620f604bf097320639d7c426f9cf1647f0dafa17e23c25c2492a4a4e8",
+  "created_utc": "2026-11-05T13:03:04Z",
+  "device": "cpu",
+  "elapsed_seconds_new_extractions": 0,
+  "frames_per_clip": 16,
+  "k_clips": 4,
+  "model": "MCG-NJU/videomae-base-finetuned-kinetics",
+  "n_cache_hits": 562,
+  "n_extracted": 0,
+  "n_videos": 562,
+  "patched_qkv_bias_layers": 12,
+  "records": [
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 115,
+      "elapsed_seconds": 20.771456241607666,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main100_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 96,
+      "elapsed_seconds": 21.571815729141235,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main100_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 21.784576416015625,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main103_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 23.113289833068848,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main103_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 100,
+      "elapsed_seconds": 24.1125910282135,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main103_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 25.22902226448059,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main103_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 120,
+      "elapsed_seconds": 23.065113306045532,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main103_Trim5.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 21.239174604415894,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main104_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 21.565428495407104,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main106_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 105,
+      "elapsed_seconds": 21.57306218147278,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main109_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 93,
+      "elapsed_seconds": 21.648754596710205,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main114_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 21.518423080444336,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main115_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 21.436049461364746,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main118_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 21.803882598876953,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main119_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 113,
+      "elapsed_seconds": 21.323986053466797,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main119_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 96,
+      "elapsed_seconds": 21.68377184867859,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main119_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 21.39083957672119,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main119_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 11.17066240310669,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main119_Trim5.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 115,
+      "elapsed_seconds": 5.628236532211304,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main119_Trim6.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 114,
+      "elapsed_seconds": 17.728010177612305,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main119_Trim7.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 115,
+      "elapsed_seconds": 19.576363801956177,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main122_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 11.59669280052185,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main122_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 114,
+      "elapsed_seconds": 14.650985956192017,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main123_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 113,
+      "elapsed_seconds": 6.047593832015991,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main123_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 114,
+      "elapsed_seconds": 5.978571891784668,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main123_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 113,
+      "elapsed_seconds": 5.911256313323975,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main123_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 5.834170341491699,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main123_Trim5.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 120,
+      "elapsed_seconds": 6.065140724182129,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main124_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.943902492523193,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main124_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.9115259647369385,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main126_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 6.062533378601074,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main127_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 120,
+      "elapsed_seconds": 6.0954201221466064,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main127_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 6.123104095458984,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main131_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 110,
+      "elapsed_seconds": 5.915259122848511,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main131_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.827297687530518,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main131_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 120,
+      "elapsed_seconds": 5.856838941574097,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main131_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.894809722900391,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main131_Trim5.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 114,
+      "elapsed_seconds": 5.8834311962127686,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main131_Trim6.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 6.020725727081299,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main131_Trim7.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 109,
+      "elapsed_seconds": 5.884821176528931,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main132_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 113,
+      "elapsed_seconds": 5.942645072937012,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main132_Trim5.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 120,
+      "elapsed_seconds": 5.963282108306885,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main134_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 5.915177583694458,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main135_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 112,
+      "elapsed_seconds": 6.110940933227539,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main135_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 6.128660202026367,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main139_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 113,
+      "elapsed_seconds": 6.049078941345215,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main140_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 93,
+      "elapsed_seconds": 6.165867805480957,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main143_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 120,
+      "elapsed_seconds": 6.121909141540527,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main143_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 111,
+      "elapsed_seconds": 5.9800331592559814,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main143_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 116,
+      "elapsed_seconds": 6.111820459365845,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main144_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 105,
+      "elapsed_seconds": 6.18555212020874,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main144_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.98215126991272,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main144_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 6.311979055404663,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main144_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 115,
+      "elapsed_seconds": 6.396111011505127,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main145_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 115,
+      "elapsed_seconds": 6.272562742233276,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main145_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 6.034214496612549,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main145_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 98,
+      "elapsed_seconds": 5.942023038864136,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main145_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 6.238382816314697,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main145_Trim6.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 105,
+      "elapsed_seconds": 6.257057189941406,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main146_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 6.204163312911987,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main146_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 114,
+      "elapsed_seconds": 6.05991792678833,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main146_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 112,
+      "elapsed_seconds": 6.192798137664795,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main146_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 110,
+      "elapsed_seconds": 6.5303428173065186,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main146_Trim5.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 6.349154472351074,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main148_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 6.441072225570679,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main150_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 110,
+      "elapsed_seconds": 6.229751110076904,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main150_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 6.12294340133667,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main153_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 6.374728441238403,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main153_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 6.414520740509033,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main153_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 92,
+      "elapsed_seconds": 6.675576448440552,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main154_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 96,
+      "elapsed_seconds": 6.429376602172852,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main155_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 95,
+      "elapsed_seconds": 6.2284767627716064,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main164_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 116,
+      "elapsed_seconds": 6.294906139373779,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main166_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 106,
+      "elapsed_seconds": 6.1920342445373535,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main167_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 105,
+      "elapsed_seconds": 6.030393123626709,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main167_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 6.177287817001343,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main167_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 105,
+      "elapsed_seconds": 6.49445366859436,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main167_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 110,
+      "elapsed_seconds": 6.632692575454712,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main167_Trim5.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 121,
+      "elapsed_seconds": 6.392087459564209,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main167_Trim6.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 6.264358282089233,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main167_Trim7.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 7.646913290023804,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main169_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 115,
+      "elapsed_seconds": 12.355249643325806,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main169_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 115,
+      "elapsed_seconds": 10.434130668640137,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main170_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 120,
+      "elapsed_seconds": 6.278623580932617,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main170_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 6.687665224075317,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main170_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 6.119625568389893,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main170_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 113,
+      "elapsed_seconds": 6.2183332443237305,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main171_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 5.9576568603515625,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main171_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 96,
+      "elapsed_seconds": 5.768511772155762,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main172_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 113,
+      "elapsed_seconds": 5.842103004455566,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main172_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 115,
+      "elapsed_seconds": 6.011590242385864,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main172_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 114,
+      "elapsed_seconds": 6.143257141113281,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main172_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.807299613952637,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main174_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 114,
+      "elapsed_seconds": 5.8392229080200195,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main175_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 95,
+      "elapsed_seconds": 6.022057771682739,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main179_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 115,
+      "elapsed_seconds": 5.883431673049927,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main179_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 110,
+      "elapsed_seconds": 5.906521797180176,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main179_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 106,
+      "elapsed_seconds": 5.9259724617004395,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main180_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 113,
+      "elapsed_seconds": 5.9505696296691895,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main180_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 113,
+      "elapsed_seconds": 5.928649425506592,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main183_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.825349569320679,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main183_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 5.787717580795288,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main183_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 5.860708236694336,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main183_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.896348237991333,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main183_Trim5.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 5.854486703872681,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main183_Trim8.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 115,
+      "elapsed_seconds": 6.074831485748291,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main184_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 120,
+      "elapsed_seconds": 5.865652561187744,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main184_Trim10.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 120,
+      "elapsed_seconds": 5.94731879234314,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main184_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 113,
+      "elapsed_seconds": 5.914204120635986,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main184_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 115,
+      "elapsed_seconds": 5.795947790145874,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main184_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 109,
+      "elapsed_seconds": 5.90083646774292,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main184_Trim6.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 113,
+      "elapsed_seconds": 5.8798253536224365,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main184_Trim7.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 115,
+      "elapsed_seconds": 5.980295658111572,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main184_Trim8.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.879358768463135,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main184_Trim9.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.800497055053711,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main185_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.817357540130615,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main185_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 109,
+      "elapsed_seconds": 5.853198289871216,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main186_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 101,
+      "elapsed_seconds": 5.897433519363403,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main186_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 101,
+      "elapsed_seconds": 5.86777925491333,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main186_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.904437065124512,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main186_Trim5.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 90,
+      "elapsed_seconds": 5.79865026473999,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main187_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 116,
+      "elapsed_seconds": 5.943897485733032,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main188_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 116,
+      "elapsed_seconds": 5.906714677810669,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main188_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.865196943283081,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main188_Trim5.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 99,
+      "elapsed_seconds": 5.808716773986816,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main189_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.817435026168823,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main189_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 113,
+      "elapsed_seconds": 5.8707170486450195,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main189_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 120,
+      "elapsed_seconds": 6.194277048110962,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main189_Trim5.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.809053897857666,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main191_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.874817609786987,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main191_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.950238227844238,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main191_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 5.883941411972046,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main191_Trim5.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 110,
+      "elapsed_seconds": 5.919902324676514,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main192_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 100,
+      "elapsed_seconds": 5.9328155517578125,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main192_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 108,
+      "elapsed_seconds": 5.969033479690552,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main192_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 6.25572395324707,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main192_Trim5.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.973925828933716,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main195_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 6.1544270515441895,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main195_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 94,
+      "elapsed_seconds": 5.954202175140381,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main195_Trim6.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 6.152340650558472,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main196_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 115,
+      "elapsed_seconds": 5.9288554191589355,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main196_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 116,
+      "elapsed_seconds": 6.0729804039001465,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main196_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 102,
+      "elapsed_seconds": 5.817396640777588,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main196_Trim5.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 5.7832255363464355,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main196_Trim7.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 113,
+      "elapsed_seconds": 5.916597127914429,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main196_Trim9.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 5.991817474365234,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main197_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 115,
+      "elapsed_seconds": 6.0755836963653564,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main197_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 111,
+      "elapsed_seconds": 6.0356285572052,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main197_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 105,
+      "elapsed_seconds": 6.009426116943359,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main197_Trim7.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 111,
+      "elapsed_seconds": 5.90352463722229,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main197_Trim9.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.876180171966553,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main198_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.927846193313599,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main198_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 106,
+      "elapsed_seconds": 5.910105466842651,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main198_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 115,
+      "elapsed_seconds": 5.897996664047241,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main199_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 116,
+      "elapsed_seconds": 6.0137715339660645,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main199_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 104,
+      "elapsed_seconds": 5.934670925140381,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main199_Trim5.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 111,
+      "elapsed_seconds": 5.879563808441162,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main201_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 113,
+      "elapsed_seconds": 5.935914039611816,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main202_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.886353254318237,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main202_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 120,
+      "elapsed_seconds": 5.865820646286011,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main202_Trim5.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 5.930083990097046,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main202_Trim6.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 95,
+      "elapsed_seconds": 6.0032429695129395,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main204_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 5.967393636703491,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main204_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 94,
+      "elapsed_seconds": 5.921197175979614,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main204_Trim5.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 113,
+      "elapsed_seconds": 5.9691479206085205,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main205_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 5.887644290924072,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main205_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 115,
+      "elapsed_seconds": 5.806739568710327,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main205_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 99,
+      "elapsed_seconds": 5.841344118118286,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main207_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 115,
+      "elapsed_seconds": 5.8289783000946045,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main208_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.912322521209717,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main208_Trim5.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 113,
+      "elapsed_seconds": 5.948461532592773,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main208_Trim7.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 116,
+      "elapsed_seconds": 5.904176712036133,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main210_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 116,
+      "elapsed_seconds": 5.846311807632446,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main210_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 116,
+      "elapsed_seconds": 6.019208908081055,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main210_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.914044380187988,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main210_Trim5.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.82721734046936,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main210_Trim6.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.951159477233887,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main210_Trim7.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 113,
+      "elapsed_seconds": 5.889786720275879,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main210_Trim8.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 5.866107940673828,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main216_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.9156060218811035,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main216_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 6.0140299797058105,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main216_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.916943311691284,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main216_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.819936037063599,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main216_Trim5.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.889180898666382,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main217_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 103,
+      "elapsed_seconds": 5.864349842071533,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main217_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 6.56716251373291,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main217_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 114,
+      "elapsed_seconds": 6.035102367401123,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main219_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 111,
+      "elapsed_seconds": 5.8876564502716064,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main219_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 5.968181848526001,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main219_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 104,
+      "elapsed_seconds": 5.9084954261779785,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main222_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.882554769515991,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main223_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.833643674850464,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main223_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 116,
+      "elapsed_seconds": 5.83885645866394,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main223_Trim5.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 120,
+      "elapsed_seconds": 5.887465953826904,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main224_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 93,
+      "elapsed_seconds": 5.865453481674194,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main224_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 95,
+      "elapsed_seconds": 5.91254448890686,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main226_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 6.037269592285156,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main226_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 120,
+      "elapsed_seconds": 5.863823890686035,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main229_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.91424036026001,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main232_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.974987745285034,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main233_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.934566974639893,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main234_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.912958860397339,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main236_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.870804309844971,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main238_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.886116027832031,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main238_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.8177196979522705,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main240_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.940662860870361,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main241_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 6.092059850692749,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main245_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 109,
+      "elapsed_seconds": 5.8239030838012695,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main246_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 120,
+      "elapsed_seconds": 5.916832208633423,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main246_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.883245229721069,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main246_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 116,
+      "elapsed_seconds": 5.941824436187744,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main249_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.949976444244385,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main249_Trim5.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 92,
+      "elapsed_seconds": 6.3504393100738525,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main254_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.785017490386963,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main257_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 111,
+      "elapsed_seconds": 5.780494213104248,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main258_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 115,
+      "elapsed_seconds": 6.012323617935181,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main258_Trim5.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 109,
+      "elapsed_seconds": 5.956209182739258,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main261_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.736821413040161,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main262_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 110,
+      "elapsed_seconds": 5.85832953453064,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main263_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.92117166519165,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main264_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.810946702957153,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main264_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 5.8236823081970215,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main265_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 5.785559177398682,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main265_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.809540510177612,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main265_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 113,
+      "elapsed_seconds": 5.935274362564087,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main265_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 116,
+      "elapsed_seconds": 5.845071792602539,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main265_Trim5.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 101,
+      "elapsed_seconds": 5.731626033782959,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main265_Trim6.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 116,
+      "elapsed_seconds": 5.872097730636597,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main265_Trim7.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.810406446456909,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main270_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 5.805579662322998,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main273_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 113,
+      "elapsed_seconds": 5.901800155639648,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main273_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 6.128692150115967,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main273_Trim6.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 116,
+      "elapsed_seconds": 5.8465576171875,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main276_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.781430959701538,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main276_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 5.850961446762085,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main283_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.973161220550537,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main283_Trim6.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 98,
+      "elapsed_seconds": 5.9932098388671875,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main283_Trim7.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.785195589065552,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main285_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 115,
+      "elapsed_seconds": 5.848809719085693,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main286_Trim6.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.837331533432007,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main286_Trim9.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 115,
+      "elapsed_seconds": 5.831802129745483,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main287_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 110,
+      "elapsed_seconds": 5.838625907897949,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main287_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.913865327835083,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main73_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 120,
+      "elapsed_seconds": 5.855278730392456,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main73_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 6.002294540405273,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main76_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.869859218597412,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main76_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 116,
+      "elapsed_seconds": 6.00916600227356,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main76_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.887069225311279,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main85_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 632,
+      "elapsed_seconds": 6.183524131774902,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main87repeat.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.814366102218628,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main90_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.825363397598267,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main91_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.8112733364105225,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main91_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.9120025634765625,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main91_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 111,
+      "elapsed_seconds": 5.830133676528931,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main93_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.856774806976318,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main94_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 6.020534992218018,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main94_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 109,
+      "elapsed_seconds": 5.898999452590942,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "normal/normal/main96_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.862419366836548,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main100_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.9039695262908936,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main100_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.743658065795898,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main101_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 116,
+      "elapsed_seconds": 5.877916574478149,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main101_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 120,
+      "elapsed_seconds": 5.9191734790802,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main106_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 116,
+      "elapsed_seconds": 5.968617916107178,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main106_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.907179832458496,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main109_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.88588809967041,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main110_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.849500894546509,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main114_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 5.875034332275391,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main115_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.918228626251221,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main115_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.885397672653198,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main120_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.76204776763916,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main121_Trim1d.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 116,
+      "elapsed_seconds": 5.957300424575806,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main121_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 115,
+      "elapsed_seconds": 5.844159126281738,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main125_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.936542272567749,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main125_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.806725978851318,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main126_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.800045013427734,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main126_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 5.81232213973999,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main126_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 120,
+      "elapsed_seconds": 5.782710552215576,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main127_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.94398045539856,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main128_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.89622163772583,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main132_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.875909090042114,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main132_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 114,
+      "elapsed_seconds": 5.927448987960815,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main132_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 5.9157280921936035,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main133_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 120,
+      "elapsed_seconds": 5.8960182666778564,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main133_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.861029386520386,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main133_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 5.863326072692871,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main134_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 120,
+      "elapsed_seconds": 5.869693040847778,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main137_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 6.373018503189087,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main141_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 120,
+      "elapsed_seconds": 5.872985601425171,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main144_Trim6.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 6.056268930435181,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main145_Trim5.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.854403257369995,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main145_Trim7.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 106,
+      "elapsed_seconds": 5.840954780578613,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main148_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 6.1414477825164795,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main150_Trim3d.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 120,
+      "elapsed_seconds": 6.028980016708374,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main151_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 121,
+      "elapsed_seconds": 5.824811220169067,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main154_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 120,
+      "elapsed_seconds": 5.898813962936401,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main155_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 120,
+      "elapsed_seconds": 5.906863212585449,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main160_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 5.979319334030151,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main163_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.9048426151275635,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main166_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 120,
+      "elapsed_seconds": 5.898268461227417,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main169_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 120,
+      "elapsed_seconds": 5.95712947845459,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main173_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 116,
+      "elapsed_seconds": 5.830810070037842,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main183_Trim6.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 6.314416885375977,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main183_Trim7.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 106,
+      "elapsed_seconds": 5.979233264923096,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main184_Trim5.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 112,
+      "elapsed_seconds": 5.960306644439697,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main185_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.875235080718994,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main185_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 115,
+      "elapsed_seconds": 6.050861835479736,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main186_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 120,
+      "elapsed_seconds": 6.019453048706055,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main187_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.868715763092041,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main188_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.941365003585815,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main188_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 116,
+      "elapsed_seconds": 5.803792715072632,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main189_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 5.76920747756958,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main191_Trim6.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 6.036134719848633,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main192_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 5.893086910247803,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main192_Trim6.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.990471601486206,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main195_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.865481376647949,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main195_Trim5.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 113,
+      "elapsed_seconds": 5.881630182266235,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main195_Trim7.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 5.866952180862427,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main196_Trim6.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 5.790960788726807,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main196_Trim8.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 116,
+      "elapsed_seconds": 5.943621635437012,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main197_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 108,
+      "elapsed_seconds": 5.92603325843811,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main197_Trim6.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.825992584228516,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main197_Trim8.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.858567476272583,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main198_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.935747385025024,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main198_Trim5.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 107,
+      "elapsed_seconds": 5.803416967391968,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main199_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.862181186676025,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main199_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 120,
+      "elapsed_seconds": 5.855372190475464,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main201_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 120,
+      "elapsed_seconds": 5.904862642288208,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main201_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 98,
+      "elapsed_seconds": 5.833319187164307,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main201_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.908653020858765,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main202_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 5.741282939910889,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main202_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 5.817254304885864,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main202_Trim7.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.955263137817383,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main204_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 120,
+      "elapsed_seconds": 5.9180591106414795,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main204_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.903403282165527,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main207_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 114,
+      "elapsed_seconds": 5.886619567871094,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main207_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 116,
+      "elapsed_seconds": 5.8951756954193115,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main208_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 5.853570938110352,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main208_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 5.9955668449401855,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main208_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.803300857543945,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main219_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 98,
+      "elapsed_seconds": 5.841696739196777,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main219_Trim5.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.881594657897949,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main219_Trim6.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.837704658508301,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main222_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.839893102645874,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main222_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 98,
+      "elapsed_seconds": 5.928740739822388,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main222_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 120,
+      "elapsed_seconds": 5.877625465393066,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main223_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.870232343673706,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main226_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.876131057739258,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main226_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.776695728302002,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main227_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 120,
+      "elapsed_seconds": 5.881655693054199,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main229_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 120,
+      "elapsed_seconds": 5.850476980209351,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main230_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.872948169708252,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main230_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.870478391647339,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main233_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.851776361465454,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main235_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 116,
+      "elapsed_seconds": 5.8275697231292725,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main236_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 113,
+      "elapsed_seconds": 5.820269584655762,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main236_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 115,
+      "elapsed_seconds": 5.84063196182251,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main238_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.8955652713775635,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main238_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 6.018484354019165,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main239_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.80496621131897,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main239_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 115,
+      "elapsed_seconds": 5.802220344543457,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main240_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.891802072525024,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main240_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 122,
+      "elapsed_seconds": 5.780372142791748,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main240_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.849018335342407,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main241_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.855129241943359,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main241_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.995165586471558,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main241_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 5.79556941986084,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main245_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 120,
+      "elapsed_seconds": 6.016685247421265,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main245_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.9149322509765625,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main245_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 5.966903448104858,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main245_Trim5.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 113,
+      "elapsed_seconds": 5.873083114624023,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main246_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 6.087384462356567,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main247_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.946069002151489,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main248_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 5.951268434524536,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main249_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 113,
+      "elapsed_seconds": 5.781957387924194,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main249_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 107,
+      "elapsed_seconds": 5.838194370269775,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main249_Trim3d.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 109,
+      "elapsed_seconds": 5.831225872039795,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main249_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 120,
+      "elapsed_seconds": 5.919449090957642,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main251_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 5.94595742225647,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main253_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 6.027413845062256,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main254_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.868359088897705,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main255_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 110,
+      "elapsed_seconds": 5.932889938354492,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main255_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.919379472732544,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main256_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 120,
+      "elapsed_seconds": 5.94301962852478,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main257_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 114,
+      "elapsed_seconds": 6.107520341873169,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main258_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.830016374588013,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main258_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.932961940765381,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main258_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.931145191192627,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main260_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 115,
+      "elapsed_seconds": 6.40181565284729,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main261_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 114,
+      "elapsed_seconds": 6.059117794036865,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main262_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 5.932260513305664,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main263_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.837572336196899,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main264_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.914854288101196,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main266_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.893718719482422,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main267_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 116,
+      "elapsed_seconds": 5.971564054489136,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main268_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 116,
+      "elapsed_seconds": 5.902716398239136,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main268_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.794462442398071,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main269_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 5.979540824890137,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main269_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 107,
+      "elapsed_seconds": 5.902443885803223,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main270_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 115,
+      "elapsed_seconds": 6.043604135513306,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main270_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 6.0702595710754395,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main273_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 110,
+      "elapsed_seconds": 5.9752209186553955,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main273_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 109,
+      "elapsed_seconds": 5.868358373641968,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main273_Trim5.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 116,
+      "elapsed_seconds": 5.955489158630371,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main274_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.945394277572632,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main275_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.870868921279907,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main276_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.81876015663147,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main277_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 116,
+      "elapsed_seconds": 5.78180456161499,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main280_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 6.048056602478027,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main283_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 114,
+      "elapsed_seconds": 5.842820405960083,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main283_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 113,
+      "elapsed_seconds": 5.966408014297485,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main283_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.86472225189209,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main283_Trim5.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 6.0118629932403564,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main285_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.921900272369385,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main285_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 5.944631099700928,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main286_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 116,
+      "elapsed_seconds": 5.941998481750488,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main286_Trim10.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.913823843002319,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main286_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 116,
+      "elapsed_seconds": 5.950190544128418,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main286_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.828808069229126,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main286_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 120,
+      "elapsed_seconds": 5.884537220001221,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main286_Trim5.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 114,
+      "elapsed_seconds": 5.88227391242981,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main286_Trim7.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 107,
+      "elapsed_seconds": 5.857100009918213,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main287_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 113,
+      "elapsed_seconds": 5.872867584228516,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main287_Trim10.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.837171792984009,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main287_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 6.01883602142334,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main288_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.8381593227386475,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main289_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 5.819468259811401,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main289_Trim5.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 5.911299467086792,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main289_Trim7.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.894246578216553,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main290_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.982985734939575,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main290_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 115,
+      "elapsed_seconds": 5.837701320648193,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main290_Trim6.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 114,
+      "elapsed_seconds": 5.815004110336304,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main291_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 113,
+      "elapsed_seconds": 5.869772672653198,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main291_Trim10.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.900214910507202,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main291_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.9057393074035645,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main291_Trim9.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.910273790359497,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main294_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 6.044026851654053,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main294_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 5.826573133468628,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main295_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.8720293045043945,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main295_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.940063953399658,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main296_Trim12.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.936541557312012,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main296_Trim13.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 115,
+      "elapsed_seconds": 5.8047590255737305,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main296_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 113,
+      "elapsed_seconds": 5.8868608474731445,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main296_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 5.81774640083313,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main296_Trim7.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 6.002344369888306,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main297_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 115,
+      "elapsed_seconds": 5.961071491241455,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main297_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.758822441101074,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main299_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 6.138546943664551,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main299_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 112,
+      "elapsed_seconds": 5.870677947998047,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main300_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 115,
+      "elapsed_seconds": 5.881450176239014,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main300_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 5.810040712356567,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main300_Trim6.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.925595283508301,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main301_Trim.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.9139931201934814,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main301_Trim5.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.81092095375061,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main302_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.853405475616455,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main303_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.909012079238892,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main306_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 116,
+      "elapsed_seconds": 5.8245556354522705,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main306_Trim6.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 120,
+      "elapsed_seconds": 5.924832105636597,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main307_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 115,
+      "elapsed_seconds": 5.906315326690674,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main307_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 114,
+      "elapsed_seconds": 5.974725008010864,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main308_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.961875677108765,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main308_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 114,
+      "elapsed_seconds": 5.845924615859985,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main309_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 112,
+      "elapsed_seconds": 5.870092391967773,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main309_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 5.898086786270142,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main311_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.904399394989014,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main311_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 115,
+      "elapsed_seconds": 5.929917812347412,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main313_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 6.0877602100372314,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main313_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 104,
+      "elapsed_seconds": 5.870332956314087,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main313_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.83945631980896,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main313_Trim6.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 120,
+      "elapsed_seconds": 5.975527048110962,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main315_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 116,
+      "elapsed_seconds": 5.9126808643341064,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main316_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.95137095451355,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main316_Trim7.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 115,
+      "elapsed_seconds": 5.89792799949646,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main317_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 115,
+      "elapsed_seconds": 5.881556034088135,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main317_Trim7.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.9776036739349365,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main318_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.774367809295654,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main318_Trim5.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.951835632324219,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main318_Trim7.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.855928182601929,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main321_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.928133487701416,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main321_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 6.549024343490601,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main324_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 112,
+      "elapsed_seconds": 5.86738920211792,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main326_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 5.902998208999634,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main326_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.955946683883667,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main327_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.9573774337768555,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main328_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 116,
+      "elapsed_seconds": 5.937250375747681,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main329_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 115,
+      "elapsed_seconds": 5.898375034332275,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main329_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 113,
+      "elapsed_seconds": 5.80278205871582,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main329_Trim6.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.850364685058594,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main330_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 113,
+      "elapsed_seconds": 5.892709255218506,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main330_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 116,
+      "elapsed_seconds": 5.9520909786224365,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main332_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 111,
+      "elapsed_seconds": 6.468514680862427,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main333_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.9781575202941895,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main336_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 5.937507629394531,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main336_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.908360958099365,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main336_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.962141275405884,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main336_Trim5.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 5.816033601760864,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main336_Trim6.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 114,
+      "elapsed_seconds": 5.887463808059692,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main338_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.858754634857178,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main338_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 5.832749366760254,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main338_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.956710577011108,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main338_Trim5.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 5.984057664871216,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main338_Trim6.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 5.82365608215332,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main339_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.888767242431641,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main339_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 5.914360761642456,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main339_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.871039152145386,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main340_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 112,
+      "elapsed_seconds": 5.82251238822937,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main340_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.841334342956543,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main340_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.9043333530426025,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main340_Trim6.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 116,
+      "elapsed_seconds": 5.8504273891448975,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main340_Trim7.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 6.077793121337891,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main345_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 5.9611876010894775,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main345_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 113,
+      "elapsed_seconds": 5.913705825805664,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main345_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 113,
+      "elapsed_seconds": 6.045810222625732,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main345_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 116,
+      "elapsed_seconds": 5.850754261016846,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main345_Trim5.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.827314376831055,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main358_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 112,
+      "elapsed_seconds": 5.8405210971832275,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main358_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 112,
+      "elapsed_seconds": 6.006213903427124,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main358_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 5.873977422714233,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main358_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.951087236404419,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main358_Trim5.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.837238788604736,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main362_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 116,
+      "elapsed_seconds": 5.794165849685669,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main362_Trim5.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 5.833800792694092,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main362_Trim7.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 106,
+      "elapsed_seconds": 5.868422746658325,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main362_Trim8.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 110,
+      "elapsed_seconds": 5.896396160125732,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main366_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 5.903807163238525,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main367_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 104,
+      "elapsed_seconds": 5.862489223480225,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main368_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 105,
+      "elapsed_seconds": 17.82284379005432,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main368_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 22.710145950317383,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main368_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 110,
+      "elapsed_seconds": 20.20841097831726,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main368_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 20.397517442703247,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main370_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 115,
+      "elapsed_seconds": 20.783485651016235,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main370_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 116,
+      "elapsed_seconds": 20.29887866973877,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main370_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 110,
+      "elapsed_seconds": 20.09758687019348,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main370_Trim5.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 20.641379356384277,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main373_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 116,
+      "elapsed_seconds": 20.725289821624756,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main377_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 20.246053457260132,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main377_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 120,
+      "elapsed_seconds": 20.858564376831055,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main377_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 110,
+      "elapsed_seconds": 20.331833600997925,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main377_Trim6.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 113,
+      "elapsed_seconds": 20.03956127166748,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main404_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 19.874722003936768,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main404_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 19.803187608718872,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main408_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 19.708451509475708,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main408_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 20.288289546966553,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main409_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 19.906651258468628,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main71_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 115,
+      "elapsed_seconds": 20.090855836868286,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main74_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 120,
+      "elapsed_seconds": 23.1870436668396,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main78_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 120,
+      "elapsed_seconds": 20.85946297645569,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main79_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 20.436213493347168,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main81_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 20.60453724861145,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main82_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 20.836498260498047,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main84_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 118,
+      "elapsed_seconds": 20.73276925086975,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main85_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 20.176233291625977,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main85_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 20.245331287384033,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main88_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 120,
+      "elapsed_seconds": 20.04647946357727,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main88_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 121,
+      "elapsed_seconds": 19.825090646743774,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main93_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 117,
+      "elapsed_seconds": 20.50521945953369,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main95_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 20.1770601272583,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main95_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 113,
+      "elapsed_seconds": 20.015238046646118,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main95_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 20.090563774108887,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main96_Trim2.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 20.253416299819946,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main96_Trim3.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 19.874369382858276,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main96_Trim4.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 120,
+      "elapsed_seconds": 19.889637231826782,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main98_Trim1.mp4"
+    },
+    {
+      "cache_hit": true,
+      "decoded_frame_count": 119,
+      "elapsed_seconds": 20.09275984764099,
+      "feature_dim": 768,
+      "status": "ok",
+      "video_path": "shoplifting/shoplifting/main98_Trim2.mp4"
+    }
+  ],
+  "revision": "main"
+}

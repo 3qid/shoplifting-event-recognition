@@ -1,0 +1,6 @@
+video_path,source_group,true_label,baseline_score,baseline_prediction,group_n,paired_eligible,mixed_label_group,group_offset,n_other_group_scores,adjusted_score,adjusted_prediction,baseline_error,adjusted_error
+shoplifting/shoplifting/main136_Trim1.mp4,main136,Shoplifting,0.23729782382815065,Shoplifting,1,False,False,,0,,,False,
+shoplifting/shoplifting/main157_Trim1.mp4,main157,Shoplifting,-0.012426316838202734,Normal,1,False,False,,0,,,True,
+shoplifting/shoplifting/main176_Trim1.mp4,main176,Shoplifting,0.016623899122672203,Shoplifting,1,False,False,,0,,,False,
+shoplifting/shoplifting/main250_Trim1.mp4,main250,Shoplifting,0.009846936201177369,Shoplifting,1,False,False,,0,,,False,
+shoplifting/shoplifting/main314_Trim2.mp4,main314,Shoplifting,0.7269406283368982,Shoplifting,1,False,False,,0,,,False,

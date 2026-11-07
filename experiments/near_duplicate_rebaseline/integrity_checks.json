@@ -1,0 +1,309 @@
+{
+  "all_passed": true,
+  "artifact_checks": [
+    {
+      "actual": "e61d4f036d0ecec9c8d421030d40a0b399a0d11ad9ff6ed9b14d2565e17449b4",
+      "check": "authoritative artifact unchanged: data/annotations/labels.csv",
+      "expected": "e61d4f036d0ecec9c8d421030d40a0b399a0d11ad9ff6ed9b14d2565e17449b4",
+      "passed": true
+    },
+    {
+      "actual": "eae1f2cfa99b5a8276f25ff286af13a53e6269fc275095819c57ca2b7dab5753",
+      "check": "authoritative artifact unchanged: data/processed/features.npz",
+      "expected": "eae1f2cfa99b5a8276f25ff286af13a53e6269fc275095819c57ca2b7dab5753",
+      "passed": true
+    },
+    {
+      "actual": "97d9f1d6768864083ad071dc0f134d6f15450e2aad9b21d134e79bda782b8612",
+      "check": "authoritative artifact unchanged: data/processed/features/train_validation_caches",
+      "expected": "97d9f1d6768864083ad071dc0f134d6f15450e2aad9b21d134e79bda782b8612",
+      "passed": true
+    },
+    {
+      "actual": "49632d021a2323bc2b5b6b5acc9425f784b2f017b9c3c65c995b795ebb4aa565",
+      "check": "authoritative artifact unchanged: data/processed/features_index.csv",
+      "expected": "49632d021a2323bc2b5b6b5acc9425f784b2f017b9c3c65c995b795ebb4aa565",
+      "passed": true
+    },
+    {
+      "actual": "1604bdb137469d34a0ad5359b7179a3b93dfcf0d17918017304f62c4fb75cfe3",
+      "check": "authoritative artifact unchanged: data/processed/features_manifest.json",
+      "expected": "1604bdb137469d34a0ad5359b7179a3b93dfcf0d17918017304f62c4fb75cfe3",
+      "passed": true
+    },
+    {
+      "actual": "6a37e984882afac8a6757b3305c72f8b1c07e3509bd52f4de83d3c2ae39b6151",
+      "check": "authoritative artifact unchanged: data/processed/features_manifest.public.json",
+      "expected": "6a37e984882afac8a6757b3305c72f8b1c07e3509bd52f4de83d3c2ae39b6151",
+      "passed": true
+    },
+    {
+      "actual": "6e60d5400e0eed99a206acee90036fbc2a54790c79294986e7ffc92286cc7fbd",
+      "check": "authoritative artifact unchanged: data/processed/splits.json",
+      "expected": "6e60d5400e0eed99a206acee90036fbc2a54790c79294986e7ffc92286cc7fbd",
+      "passed": true
+    },
+    {
+      "actual": "0f0a759bcbc4465174c4a293bdd4aa6307fc36e719500feb3987eed8dc3a34bc",
+      "check": "authoritative artifact unchanged: experiments/classifier_comparison",
+      "expected": "0f0a759bcbc4465174c4a293bdd4aa6307fc36e719500feb3987eed8dc3a34bc",
+      "passed": true
+    },
+    {
+      "actual": "92aba4628fc24b36e1d5e9733f2d730c54677833e601ad10a472dbd7074efcd6",
+      "check": "authoritative artifact unchanged: experiments/field_of_view",
+      "expected": "92aba4628fc24b36e1d5e9733f2d730c54677833e601ad10a472dbd7074efcd6",
+      "passed": true
+    },
+    {
+      "actual": "d2ae7a7d8d787b9d430dce94bdaa6a5adb973bb584e5e93716dac0506f4a9260",
+      "check": "authoritative artifact unchanged: experiments/group_offset_validation",
+      "expected": "d2ae7a7d8d787b9d430dce94bdaa6a5adb973bb584e5e93716dac0506f4a9260",
+      "passed": true
+    },
+    {
+      "actual": "fda7aa3debebc58c71dee2e83a344f3aeaff6ea3d1f330005d2a5e094a8d72df",
+      "check": "authoritative artifact unchanged: experiments/sampling_16f",
+      "expected": "fda7aa3debebc58c71dee2e83a344f3aeaff6ea3d1f330005d2a5e094a8d72df",
+      "passed": true
+    },
+    {
+      "actual": "e34b59cb1b1bc0ef38ee38bee555f6ac50278f41ed155934c790b983cf973b9f",
+      "check": "authoritative artifact unchanged: experiments/source_identity_diagnostic",
+      "expected": "e34b59cb1b1bc0ef38ee38bee555f6ac50278f41ed155934c790b983cf973b9f",
+      "passed": true
+    },
+    {
+      "actual": "01b5774f51ac93aab6fead260cfb3feb7fbef9068b23b3b945bdb29d7e074530",
+      "check": "authoritative artifact unchanged: experiments/source_variance_projection",
+      "expected": "01b5774f51ac93aab6fead260cfb3feb7fbef9068b23b3b945bdb29d7e074530",
+      "passed": true
+    },
+    {
+      "actual": "cb7439e81b38b237c3c25bcfcf9ff7075c2d6c7568b0159c766e810d450daeb8",
+      "check": "authoritative artifact unchanged: models/baseline_pipeline.joblib",
+      "expected": "cb7439e81b38b237c3c25bcfcf9ff7075c2d6c7568b0159c766e810d450daeb8",
+      "passed": true
+    },
+    {
+      "actual": "1f789b09e44734cedcdc018ed4f3a2f0a645c63da9fc1468a5bc9733ac38b0f2",
+      "check": "authoritative artifact unchanged: models/model_metadata.json",
+      "expected": "1f789b09e44734cedcdc018ed4f3a2f0a645c63da9fc1468a5bc9733ac38b0f2",
+      "passed": true
+    },
+    {
+      "actual": "5526105b36d8173ba7aea9678f2105ebb66ef3f1e167c638518c446205955eb1",
+      "check": "authoritative artifact unchanged: reports/final_evaluation",
+      "expected": "5526105b36d8173ba7aea9678f2105ebb66ef3f1e167c638518c446205955eb1",
+      "passed": true
+    },
+    {
+      "actual": "4a49b8e8f7a036b3fae8fa1c6d01a413fdf1c5a9876c00bd8eaa443dc1d702d6",
+      "check": "authoritative artifact unchanged: reports/validation_predictions_selected.csv",
+      "expected": "4a49b8e8f7a036b3fae8fa1c6d01a413fdf1c5a9876c00bd8eaa443dc1d702d6",
+      "passed": true
+    },
+    {
+      "actual": "0ec4f8764454cf156e5220208fae3f1abf68f300885af34be189f1baaac835ed",
+      "check": "authoritative artifact unchanged: reports/validation_report.md",
+      "expected": "0ec4f8764454cf156e5220208fae3f1abf68f300885af34be189f1baaac835ed",
+      "passed": true
+    },
+    {
+      "actual": "a4377d4a8d8d4808478dacfea83a50d714a0fa95349ff59913582fe866a8f3f9",
+      "check": "authoritative artifact unchanged: reports/validation_results.json",
+      "expected": "a4377d4a8d8d4808478dacfea83a50d714a0fa95349ff59913582fe866a8f3f9",
+      "passed": true
+    }
+  ],
+  "checks": [
+    {
+      "actual": "e61d4f036d0ecec9c8d421030d40a0b399a0d11ad9ff6ed9b14d2565e17449b4",
+      "check": "authoritative artifact unchanged: data/annotations/labels.csv",
+      "expected": "e61d4f036d0ecec9c8d421030d40a0b399a0d11ad9ff6ed9b14d2565e17449b4",
+      "passed": true
+    },
+    {
+      "actual": "eae1f2cfa99b5a8276f25ff286af13a53e6269fc275095819c57ca2b7dab5753",
+      "check": "authoritative artifact unchanged: data/processed/features.npz",
+      "expected": "eae1f2cfa99b5a8276f25ff286af13a53e6269fc275095819c57ca2b7dab5753",
+      "passed": true
+    },
+    {
+      "actual": "97d9f1d6768864083ad071dc0f134d6f15450e2aad9b21d134e79bda782b8612",
+      "check": "authoritative artifact unchanged: data/processed/features/train_validation_caches",
+      "expected": "97d9f1d6768864083ad071dc0f134d6f15450e2aad9b21d134e79bda782b8612",
+      "passed": true
+    },
+    {
+      "actual": "49632d021a2323bc2b5b6b5acc9425f784b2f017b9c3c65c995b795ebb4aa565",
+      "check": "authoritative artifact unchanged: data/processed/features_index.csv",
+      "expected": "49632d021a2323bc2b5b6b5acc9425f784b2f017b9c3c65c995b795ebb4aa565",
+      "passed": true
+    },
+    {
+      "actual": "1604bdb137469d34a0ad5359b7179a3b93dfcf0d17918017304f62c4fb75cfe3",
+      "check": "authoritative artifact unchanged: data/processed/features_manifest.json",
+      "expected": "1604bdb137469d34a0ad5359b7179a3b93dfcf0d17918017304f62c4fb75cfe3",
+      "passed": true
+    },
+    {
+      "actual": "6a37e984882afac8a6757b3305c72f8b1c07e3509bd52f4de83d3c2ae39b6151",
+      "check": "authoritative artifact unchanged: data/processed/features_manifest.public.json",
+      "expected": "6a37e984882afac8a6757b3305c72f8b1c07e3509bd52f4de83d3c2ae39b6151",
+      "passed": true
+    },
+    {
+      "actual": "6e60d5400e0eed99a206acee90036fbc2a54790c79294986e7ffc92286cc7fbd",
+      "check": "authoritative artifact unchanged: data/processed/splits.json",
+      "expected": "6e60d5400e0eed99a206acee90036fbc2a54790c79294986e7ffc92286cc7fbd",
+      "passed": true
+    },
+    {
+      "actual": "0f0a759bcbc4465174c4a293bdd4aa6307fc36e719500feb3987eed8dc3a34bc",
+      "check": "authoritative artifact unchanged: experiments/classifier_comparison",
+      "expected": "0f0a759bcbc4465174c4a293bdd4aa6307fc36e719500feb3987eed8dc3a34bc",
+      "passed": true
+    },
+    {
+      "actual": "92aba4628fc24b36e1d5e9733f2d730c54677833e601ad10a472dbd7074efcd6",
+      "check": "authoritative artifact unchanged: experiments/field_of_view",
+      "expected": "92aba4628fc24b36e1d5e9733f2d730c54677833e601ad10a472dbd7074efcd6",
+      "passed": true
+    },
+    {
+      "actual": "d2ae7a7d8d787b9d430dce94bdaa6a5adb973bb584e5e93716dac0506f4a9260",
+      "check": "authoritative artifact unchanged: experiments/group_offset_validation",
+      "expected": "d2ae7a7d8d787b9d430dce94bdaa6a5adb973bb584e5e93716dac0506f4a9260",
+      "passed": true
+    },
+    {
+      "actual": "fda7aa3debebc58c71dee2e83a344f3aeaff6ea3d1f330005d2a5e094a8d72df",
+      "check": "authoritative artifact unchanged: experiments/sampling_16f",
+      "expected": "fda7aa3debebc58c71dee2e83a344f3aeaff6ea3d1f330005d2a5e094a8d72df",
+      "passed": true
+    },
+    {
+      "actual": "e34b59cb1b1bc0ef38ee38bee555f6ac50278f41ed155934c790b983cf973b9f",
+      "check": "authoritative artifact unchanged: experiments/source_identity_diagnostic",
+      "expected": "e34b59cb1b1bc0ef38ee38bee555f6ac50278f41ed155934c790b983cf973b9f",
+      "passed": true
+    },
+    {
+      "actual": "01b5774f51ac93aab6fead260cfb3feb7fbef9068b23b3b945bdb29d7e074530",
+      "check": "authoritative artifact unchanged: experiments/source_variance_projection",
+      "expected": "01b5774f51ac93aab6fead260cfb3feb7fbef9068b23b3b945bdb29d7e074530",
+      "passed": true
+    },
+    {
+      "actual": "cb7439e81b38b237c3c25bcfcf9ff7075c2d6c7568b0159c766e810d450daeb8",
+      "check": "authoritative artifact unchanged: models/baseline_pipeline.joblib",
+      "expected": "cb7439e81b38b237c3c25bcfcf9ff7075c2d6c7568b0159c766e810d450daeb8",
+      "passed": true
+    },
+    {
+      "actual": "1f789b09e44734cedcdc018ed4f3a2f0a645c63da9fc1468a5bc9733ac38b0f2",
+      "check": "authoritative artifact unchanged: models/model_metadata.json",
+      "expected": "1f789b09e44734cedcdc018ed4f3a2f0a645c63da9fc1468a5bc9733ac38b0f2",
+      "passed": true
+    },
+    {
+      "actual": "5526105b36d8173ba7aea9678f2105ebb66ef3f1e167c638518c446205955eb1",
+      "check": "authoritative artifact unchanged: reports/final_evaluation",
+      "expected": "5526105b36d8173ba7aea9678f2105ebb66ef3f1e167c638518c446205955eb1",
+      "passed": true
+    },
+    {
+      "actual": "4a49b8e8f7a036b3fae8fa1c6d01a413fdf1c5a9876c00bd8eaa443dc1d702d6",
+      "check": "authoritative artifact unchanged: reports/validation_predictions_selected.csv",
+      "expected": "4a49b8e8f7a036b3fae8fa1c6d01a413fdf1c5a9876c00bd8eaa443dc1d702d6",
+      "passed": true
+    },
+    {
+      "actual": "0ec4f8764454cf156e5220208fae3f1abf68f300885af34be189f1baaac835ed",
+      "check": "authoritative artifact unchanged: reports/validation_report.md",
+      "expected": "0ec4f8764454cf156e5220208fae3f1abf68f300885af34be189f1baaac835ed",
+      "passed": true
+    },
+    {
+      "actual": "a4377d4a8d8d4808478dacfea83a50d714a0fa95349ff59913582fe866a8f3f9",
+      "check": "authoritative artifact unchanged: reports/validation_results.json",
+      "expected": "a4377d4a8d8d4808478dacfea83a50d714a0fa95349ff59913582fe866a8f3f9",
+      "passed": true
+    },
+    {
+      "actual": 562,
+      "check": "corrected training videos == 562",
+      "expected": 562,
+      "passed": true
+    },
+    {
+      "actual": 189,
+      "check": "corrected training groups == 189",
+      "expected": 189,
+      "passed": true
+    },
+    {
+      "actual": 111,
+      "check": "clean validation videos == 111",
+      "expected": 111,
+      "passed": true
+    },
+    {
+      "actual": 38,
+      "check": "clean validation groups == 38",
+      "expected": 38,
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "check": "no component overlaps train and clean validation",
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "check": "no detected pair crosses train and clean validation",
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "check": "validation scored in Stage 0",
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "check": "test videos opened",
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "check": "test cache files loaded",
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "check": "test predictions read",
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "check": "test metrics read",
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "check": "test error tables read",
+      "expected": 0,
+      "passed": true
+    }
+  ],
+  "created_utc": "2026-11-04T07:59:44+00:00",
+  "protocol_sha256": "82f09a06ef7cf81388b3dfd60a1114d24ba0a4038982377fcd5aa09a1fe7754d"
+}

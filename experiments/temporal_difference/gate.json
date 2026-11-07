@@ -1,0 +1,24 @@
+{
+  "action": "stop; do not extract or evaluate validation",
+  "baseline_group_balanced_error_rate": 0.30026035105400184,
+  "baseline_macro_f1": 0.7012569907977706,
+  "candidate_group_balanced_error_rate": 0.3036113210716386,
+  "candidate_macro_f1": 0.7029673968415691,
+  "delta_group_balanced_error_rate": 0.003350970017636734,
+  "delta_macro_f1": 0.0017104060437984625,
+  "group_error_not_worse_passed": true,
+  "group_error_worsening_threshold": 0.005,
+  "macro_f1_gain_passed": false,
+  "macro_f1_gain_threshold": 0.005,
+  "passed": false,
+  "rule": {
+    "delta_definition": "candidate minus baseline on identical corrected OOF folds",
+    "maximum_group_balanced_error_worsening": 0.005,
+    "minimum_pooled_oof_macro_f1_gain": 0.005,
+    "on_failure": "stop; do not extract or evaluate validation features",
+    "on_pass": "report OOF results and stop; do not evaluate validation features",
+    "pass_condition": "delta_macro_f1 >= 0.005 and delta_group_balanced_error <= 0.005"
+  },
+  "validation_evaluated": false,
+  "validation_features_extracted": false
+}
