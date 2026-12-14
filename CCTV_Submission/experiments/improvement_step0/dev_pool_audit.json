@@ -1,0 +1,272 @@
+{
+  "created_utc": "2026-11-05T13:26:57.664665+00:00",
+  "development_pool": {
+    "n_videos": 673,
+    "n_components": 227,
+    "n_source_groups": 231,
+    "n_train_old": 562,
+    "n_clean_validation_old": 111,
+    "class_counts": {
+      "Shoplifting": 365,
+      "Normal": 308
+    },
+    "n_components_with_normal": 122,
+    "n_components_with_shoplifting": 183,
+    "n_pure_normal_components": 44,
+    "n_pure_shoplifting_components": 105,
+    "n_mixed_components": 78,
+    "videos_in_pure_normal": 143,
+    "videos_in_pure_shoplifting": 212,
+    "videos_in_mixed": 318,
+    "group_size_distribution": {
+      "1": 52,
+      "2": 72,
+      "3": 33,
+      "4": 21,
+      "5": 26,
+      "6": 8,
+      "7": 8,
+      "8": 4,
+      "9": 2,
+      "10": 1
+    },
+    "singleton_components": 52
+  },
+  "metadata": {
+    "resolution_counts": {
+      "640x352": 673
+    },
+    "fps_counts": {
+      "30.0": 672,
+      "30.022": 1
+    },
+    "duration_s": {
+      "min": 2.533333333333333,
+      "median": 3.9,
+      "mean": 3.8520325345695805,
+      "max": 21.051229098660983
+    },
+    "size_bytes": {
+      "min": 616163,
+      "median": 1176832,
+      "max": 4993151
+    },
+    "readable_all": true,
+    "last_frame_readable_all": true,
+    "univariate": {
+      "duration_s": {
+        "normal_median": 3.883333333333333,
+        "shoplifting_median": 3.933333333333333,
+        "normal_mean": 3.8249498780259548,
+        "shoplifting_mean": 3.8748858447488588,
+        "auc": 0.6266589574808753,
+        "mannwhitney_p": 1.0790613896947235e-08
+      },
+      "size_bytes": {
+        "normal_median": 1153302.0,
+        "shoplifting_median": 1185000.0,
+        "normal_mean": 1161004.3181818181,
+        "shoplifting_mean": 1191140.8164383562,
+        "auc": 0.5700097847358121,
+        "mannwhitney_p": 0.0017365456068136969
+      },
+      "fps": {
+        "normal_median": 30.0,
+        "shoplifting_median": 30.0,
+        "normal_mean": 30.00007142857143,
+        "shoplifting_mean": 30.0,
+        "auc": 0.49837662337662336,
+        "mannwhitney_p": 0.27764520300334994
+      },
+      "frame_count": {
+        "normal_median": 116.5,
+        "shoplifting_median": 118.0,
+        "normal_mean": 114.75,
+        "shoplifting_mean": 116.24657534246575,
+        "auc": 0.6266589574808753,
+        "mannwhitney_p": 1.0790613896947235e-08
+      }
+    }
+  },
+  "shortcuts": {
+    "group_majority_loo_accuracy": 0.7057949479940565,
+    "metadata_grouped_cv": {
+      "features": [
+        "duration_s",
+        "log_duration",
+        "size_bytes",
+        "log_size",
+        "fps",
+        "frame_count"
+      ],
+      "cv": "StratifiedGroupKFold 5-fold, groups=component_id, seed=42",
+      "accuracy": 0.5913818722139673,
+      "macro_f1": 0.5681800682698971,
+      "roc_auc": 0.6052748621241772
+    },
+    "sample_hash_duplicate_videos_in_dev": 0,
+    "near_duplicate_pairs_both_in_dev": 12,
+    "near_duplicate_cross_label_both_in_dev": 5,
+    "near_duplicate_cross_component_both_in_dev": 0
+  },
+  "near_duplicate_pairs_dev": [
+    {
+      "video_a": "normal/normal/main143_Trim3.mp4",
+      "video_b": "normal/normal/main179_Trim3.mp4",
+      "label_a": "Normal",
+      "label_b": "Normal",
+      "source_group_a": "main143",
+      "source_group_b": "main179",
+      "component_a": "main143",
+      "component_b": "main143",
+      "cosine": 0.9986154977384238,
+      "same_label": true,
+      "cross_component": false
+    },
+    {
+      "video_a": "normal/normal/main139_Trim1.mp4",
+      "video_b": "normal/normal/main174_Trim1.mp4",
+      "label_a": "Normal",
+      "label_b": "Normal",
+      "source_group_a": "main139",
+      "source_group_b": "main174",
+      "component_a": "main139",
+      "component_b": "main139",
+      "cosine": 0.9985949628231378,
+      "same_label": true,
+      "cross_component": false
+    },
+    {
+      "video_a": "normal/normal/main143_Trim2.mp4",
+      "video_b": "normal/normal/main179_Trim2.mp4",
+      "label_a": "Normal",
+      "label_b": "Normal",
+      "source_group_a": "main143",
+      "source_group_b": "main179",
+      "component_a": "main143",
+      "component_b": "main143",
+      "cosine": 0.997996715103004,
+      "same_label": true,
+      "cross_component": false
+    },
+    {
+      "video_a": "shoplifting/shoplifting/main137_Trim1.mp4",
+      "video_b": "shoplifting/shoplifting/main173_Trim1.mp4",
+      "label_a": "Shoplifting",
+      "label_b": "Shoplifting",
+      "source_group_a": "main137",
+      "source_group_b": "main173",
+      "component_a": "main137",
+      "component_b": "main137",
+      "cosine": 0.9974929238526384,
+      "same_label": true,
+      "cross_component": false
+    },
+    {
+      "video_a": "normal/normal/main143_Trim1.mp4",
+      "video_b": "normal/normal/main179_Trim1.mp4",
+      "label_a": "Normal",
+      "label_b": "Normal",
+      "source_group_a": "main143",
+      "source_group_b": "main179",
+      "component_a": "main143",
+      "component_b": "main143",
+      "cosine": 0.9969905825871984,
+      "same_label": true,
+      "cross_component": false
+    },
+    {
+      "video_a": "shoplifting/shoplifting/main71_Trim1.mp4",
+      "video_b": "shoplifting/shoplifting/main79_Trim1.mp4",
+      "label_a": "Shoplifting",
+      "label_b": "Shoplifting",
+      "source_group_a": "main71",
+      "source_group_b": "main79",
+      "component_a": "main71",
+      "component_b": "main71",
+      "cosine": 0.9961464390794694,
+      "same_label": true,
+      "cross_component": false
+    },
+    {
+      "video_a": "normal/normal/main189_Trim1.mp4",
+      "video_b": "shoplifting/shoplifting/main189_Trim2.mp4",
+      "label_a": "Normal",
+      "label_b": "Shoplifting",
+      "source_group_a": "main189",
+      "source_group_b": "main189",
+      "component_a": "main189",
+      "component_b": "main189",
+      "cosine": 0.9940982559682638,
+      "same_label": false,
+      "cross_component": false
+    },
+    {
+      "video_a": "normal/normal/main184_Trim2.mp4",
+      "video_b": "normal/normal/main184_Trim4.mp4",
+      "label_a": "Normal",
+      "label_b": "Normal",
+      "source_group_a": "main184",
+      "source_group_b": "main184",
+      "component_a": "main184",
+      "component_b": "main184",
+      "cosine": 0.992395283779643,
+      "same_label": true,
+      "cross_component": false
+    },
+    {
+      "video_a": "normal/normal/main83_Trim2.mp4",
+      "video_b": "shoplifting/shoplifting/main83_Trim1.mp4",
+      "label_a": "Normal",
+      "label_b": "Shoplifting",
+      "source_group_a": "main83",
+      "source_group_b": "main83",
+      "component_a": "main83",
+      "component_b": "main83",
+      "cosine": 0.9917367317723982,
+      "same_label": false,
+      "cross_component": false
+    },
+    {
+      "video_a": "normal/normal/main203_Trim3.mp4",
+      "video_b": "shoplifting/shoplifting/main203_Trim2.mp4",
+      "label_a": "Normal",
+      "label_b": "Shoplifting",
+      "source_group_a": "main203",
+      "source_group_b": "main203",
+      "component_a": "main203",
+      "component_b": "main203",
+      "cosine": 0.9915525144465336,
+      "same_label": false,
+      "cross_component": false
+    },
+    {
+      "video_a": "normal/normal/main111_Trim1.mp4",
+      "video_b": "shoplifting/shoplifting/main111_Trim2.mp4",
+      "label_a": "Normal",
+      "label_b": "Shoplifting",
+      "source_group_a": "main111",
+      "source_group_b": "main111",
+      "component_a": "main111",
+      "component_b": "main111",
+      "cosine": 0.9914274590062426,
+      "same_label": false,
+      "cross_component": false
+    },
+    {
+      "video_a": "normal/normal/main220_Trim2.mp4",
+      "video_b": "shoplifting/shoplifting/main220_Trim3.mp4",
+      "label_a": "Normal",
+      "label_b": "Shoplifting",
+      "source_group_a": "main220",
+      "source_group_b": "main220",
+      "component_a": "main220",
+      "component_b": "main220",
+      "cosine": 0.9900752684908656,
+      "same_label": false,
+      "cross_component": false
+    }
+  ],
+  "sample_hash_duplicates_dev": [],
+  "test_policy": "Old test split and any data/new_test were not accessed for this audit."
+}

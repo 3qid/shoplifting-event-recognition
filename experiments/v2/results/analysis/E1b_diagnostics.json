@@ -1,0 +1,97 @@
+{
+  "experiment": "E1b",
+  "n_predictions": 2382,
+  "n_videos": 794,
+  "errors": 716,
+  "error_rate": 0.30058774139378674,
+  "false_positives": 419,
+  "false_negatives": 297,
+  "high_confidence_errors": 104,
+  "high_confidence_error_fraction": 0.1452513966480447,
+  "mixed_group_error_rate": 0.3836805555555556,
+  "single_group_error_rate": 0.22276422764227644,
+  "mixed_group_count": 91,
+  "single_group_count": 177,
+  "worst_groups": [
+    {
+      "group": "main91",
+      "n_videos": 9,
+      "errors": 9,
+      "error_rate": 1.0,
+      "n_labels": 1,
+      "label_mix": "single"
+    },
+    {
+      "group": "main138",
+      "n_videos": 6,
+      "errors": 6,
+      "error_rate": 1.0,
+      "n_labels": 1,
+      "label_mix": "single"
+    },
+    {
+      "group": "main297",
+      "n_videos": 6,
+      "errors": 6,
+      "error_rate": 1.0,
+      "n_labels": 1,
+      "label_mix": "single"
+    },
+    {
+      "group": "main110",
+      "n_videos": 3,
+      "errors": 3,
+      "error_rate": 1.0,
+      "n_labels": 1,
+      "label_mix": "single"
+    },
+    {
+      "group": "main173",
+      "n_videos": 3,
+      "errors": 3,
+      "error_rate": 1.0,
+      "n_labels": 1,
+      "label_mix": "single"
+    },
+    {
+      "group": "main232",
+      "n_videos": 3,
+      "errors": 3,
+      "error_rate": 1.0,
+      "n_labels": 1,
+      "label_mix": "single"
+    },
+    {
+      "group": "main84",
+      "n_videos": 3,
+      "errors": 3,
+      "error_rate": 1.0,
+      "n_labels": 1,
+      "label_mix": "single"
+    },
+    {
+      "group": "main92",
+      "n_videos": 3,
+      "errors": 3,
+      "error_rate": 1.0,
+      "n_labels": 1,
+      "label_mix": "single"
+    },
+    {
+      "group": "main170",
+      "n_videos": 12,
+      "errors": 11,
+      "error_rate": 0.9166666666666666,
+      "n_labels": 1,
+      "label_mix": "single"
+    },
+    {
+      "group": "main109",
+      "n_videos": 6,
+      "errors": 5,
+      "error_rate": 0.8333333333333334,
+      "n_labels": 2,
+      "label_mix": "mixed"
+    }
+  ]
+}

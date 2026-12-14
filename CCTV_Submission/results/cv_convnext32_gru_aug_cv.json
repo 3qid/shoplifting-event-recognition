@@ -1,0 +1,48 @@
+{
+  "features": "results/features/convnext_tiny_32f_b129ea0310a191a9.npz",
+  "architecture": "gru",
+  "folds": [
+    {
+      "fold": 1,
+      "accuracy": 0.725925925925926,
+      "f1_macro": 0.7184487909362494,
+      "balanced_accuracy": 0.7174105170128149,
+      "n": 135
+    },
+    {
+      "fold": 2,
+      "accuracy": 0.7647058823529411,
+      "f1_macro": 0.7628596338273758,
+      "balanced_accuracy": 0.7628596338273758,
+      "n": 136
+    },
+    {
+      "fold": 3,
+      "accuracy": 0.7164179104477612,
+      "f1_macro": 0.7112068965517242,
+      "balanced_accuracy": 0.7100830900516506,
+      "n": 134
+    },
+    {
+      "fold": 4,
+      "accuracy": 0.7007299270072993,
+      "f1_macro": 0.6965915842921191,
+      "balanced_accuracy": 0.6958386958386958,
+      "n": 137
+    },
+    {
+      "fold": 5,
+      "accuracy": 0.753731343283582,
+      "f1_macro": 0.7530574635617356,
+      "balanced_accuracy": 0.7551089153379744,
+      "n": 134
+    }
+  ],
+  "summary": {
+    "fold": "mean\u00b1std",
+    "accuracy": "0.7323\u00b10.0237",
+    "f1_macro": "0.7284\u00b10.0253",
+    "balanced_accuracy": "0.7283\u00b10.0261",
+    "n": 676
+  }
+}

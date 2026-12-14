@@ -1,0 +1,18 @@
+# Recorded from the verified Phase 2 environment (Python 3.13, Windows).
+# torchvision 0.27.0 requires torch==2.12.0 exactly.
+torch==2.12.0+cu130
+torchvision==0.27.0+cu130
+opencv-python-headless==4.14.0.94
+numpy==2.4.6
+pandas==3.0.3
+scikit-learn==1.8.0
+scipy==1.17.1
+joblib==1.5.3
+Pillow==12.2.0
+matplotlib==3.10.9
+streamlit==1.66.1
+pytest==9.2.0
+PyYAML==6.0.3
+tqdm==4.67.3
+transformers==5.10.2
+ultralytics==8.4.218

@@ -137,6 +137,32 @@ PHASE8_PYTEST_TXT = REPORTS_DIR / "phase8_pytest.txt"
 
 SPLIT_ALGORITHM = "StratifiedGroupKFold + exhaustive val/test fold-pair search"
 
+# Phase 9 per-frame temporal features and group-aware neural classifier.
+TEMPORAL_FRAMES_PER_VIDEO = 24
+TEMPORAL_MIN_FRAMES = 16
+TEMPORAL_MAX_FRAMES = 32
+TEMPORAL_FRAME_DIM = 512
+TEMPORAL_FEATURE_CACHE_VERSION = 1
+TEMPORAL_CACHE_SCHEMA_VERSION = 1
+TEMPORAL_DIR = FEATURES_DIR / "temporal"
+TEMPORAL_CACHE_DIR = TEMPORAL_DIR / "cache"
+TEMPORAL_FEATURES_NPZ = TEMPORAL_DIR / "temporal_features.npz"
+TEMPORAL_MANIFEST = TEMPORAL_DIR / "temporal_features_manifest.json"
+TEMPORAL_INDEX_CSV = TEMPORAL_DIR / "temporal_features_index.csv"
+TEMPORAL_FAILURES_CSV = TEMPORAL_DIR / "temporal_features_failures.csv"
+TEMPORAL_FEATURE_REPORT_MD = REPORTS_DIR / "temporal_feature_extraction_report.md"
+TEMPORAL_GROUP_FOLDS_CSV = TEMPORAL_DIR / "temporal_group_folds.csv"
+
+TEMPORAL_MODEL_DIR = MODELS_DIR / "temporal"
+TEMPORAL_MODEL_PATH = TEMPORAL_MODEL_DIR / "temporal_classifier.pt"
+TEMPORAL_SCALER_PATH = TEMPORAL_MODEL_DIR / "temporal_scaler.joblib"
+TEMPORAL_MODEL_METADATA = TEMPORAL_MODEL_DIR / "temporal_model_metadata.json"
+TEMPORAL_VALIDATION_RESULTS_JSON = REPORTS_DIR / "temporal_validation_results.json"
+TEMPORAL_VALIDATION_RESULTS_CSV = REPORTS_DIR / "temporal_validation_results.csv"
+TEMPORAL_VALIDATION_PREDICTIONS_CSV = REPORTS_DIR / "temporal_validation_predictions.csv"
+TEMPORAL_OOF_PREDICTIONS_CSV = REPORTS_DIR / "temporal_oof_predictions.csv"
+TEMPORAL_TRAINING_REPORT_MD = REPORTS_DIR / "temporal_training_report.md"
+
 
 def source_group_from_filename(filename: str) -> str:
     """Derive the original recording ID from a clip filename.
@@ -152,5 +178,9 @@ def source_group_from_filename(filename: str) -> str:
 
 
 def relative_posix(path: Path) -> str:
-    """Return a stable, OS-independent path relative to the project root."""
-    return path.resolve().relative_to(PROJECT_ROOT.resolve()).as_posix()
+    """Return a stable, OS-independent path relative to the project root.
+
+    Directory compatibility links must not be resolved to their external
+    targets, otherwise the returned path would leave the project tree.
+    """
+    return path.absolute().relative_to(PROJECT_ROOT.absolute()).as_posix()

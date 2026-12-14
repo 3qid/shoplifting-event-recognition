@@ -7,6 +7,16 @@ shoplifting/
 *.rar
 *.7z
 
+# External UCF-Crime videos: keep extracted MP4s out of Git; keep the
+# inventory and balanced manifest trackable.
+data/external/ucf_crime/shoplifting/
+data/external/ucf_crime/normal/
+
+# Raw assignment dataset is stored outside the project at
+# C:\Users\Hamda\recognition_dataset. These project-side names are only
+# compatibility junctions and must never be submitted.
+data/raw_new_mnnit/
+
 # ---------------------------------------------------------------------------
 # Models: explicit allowlist for the frozen reference model only.
 # ---------------------------------------------------------------------------
@@ -45,6 +55,24 @@ reports/*
 !reports/phase7_confusion_matrices.png
 reports/*.jpg
 reports/error_review/
+
+# ---------------------------------------------------------------------------
+# v2 repeated-CV experiment outputs: track only tables, specs, JSON metrics,
+# Markdown reports, and the frozen fold assignments. Exclude heavy features,
+# checkpoints, caches, logs, and generated figures.
+# ---------------------------------------------------------------------------
+yolov8n.pt
+experiments/v2/features/*
+experiments/v2/results/models/*
+experiments/v2/results/figures/*
+experiments/v2/results/logs/*
+!experiments/v2/results/*.csv
+!experiments/v2/results/*.json
+!experiments/v2/results/*.md
+!experiments/v2/results/specs/
+!experiments/v2/results/specs/*.json
+!experiments/v2/reports/
+!experiments/v2/reports/*.md
 
 # ---------------------------------------------------------------------------
 # Python and test caches.
@@ -88,6 +116,16 @@ uploads/
 *.tmp
 *.temp
 *.log
+
+# ---------------------------------------------------------------------------
+# Heavy generated artifacts (too large for GitHub; regenerate or back up
+# separately). Code, configs, reports and CSV/JSON metrics stay tracked.
+# ---------------------------------------------------------------------------
+experiments/finetune_accuracy/
+experiments/resnet50_partial_finetune/outputs/
+results/features/
+results/models/
+results/predictions/
 
 # ---------------------------------------------------------------------------
 # OS and editor noise.

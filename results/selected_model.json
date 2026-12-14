@@ -1,0 +1,15 @@
+{
+  "kind": "single",
+  "names": [
+    "r50_32_gru_aug"
+  ],
+  "threshold": 0.735,
+  "validation_metrics": {
+    "accuracy": 0.850877,
+    "f1_macro": 0.849942,
+    "balanced_accuracy": 0.850496,
+    "roc_auc": 0.87562,
+    "group_balanced_error": 0.125069
+  },
+  "created_utc": "2026-11-24T13:14:37+00:00"
+}

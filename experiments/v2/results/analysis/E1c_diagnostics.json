@@ -1,0 +1,97 @@
+{
+  "experiment": "E1c",
+  "n_predictions": 2382,
+  "n_videos": 794,
+  "errors": 775,
+  "error_rate": 0.3253568429890848,
+  "false_positives": 434,
+  "false_negatives": 341,
+  "high_confidence_errors": 147,
+  "high_confidence_error_fraction": 0.1896774193548387,
+  "mixed_group_error_rate": 0.4175347222222222,
+  "single_group_error_rate": 0.23902439024390243,
+  "mixed_group_count": 91,
+  "single_group_count": 177,
+  "worst_groups": [
+    {
+      "group": "main116",
+      "n_videos": 3,
+      "errors": 3,
+      "error_rate": 1.0,
+      "n_labels": 1,
+      "label_mix": "single"
+    },
+    {
+      "group": "main158",
+      "n_videos": 3,
+      "errors": 3,
+      "error_rate": 1.0,
+      "n_labels": 1,
+      "label_mix": "single"
+    },
+    {
+      "group": "main260",
+      "n_videos": 3,
+      "errors": 3,
+      "error_rate": 1.0,
+      "n_labels": 1,
+      "label_mix": "single"
+    },
+    {
+      "group": "main84",
+      "n_videos": 3,
+      "errors": 3,
+      "error_rate": 1.0,
+      "n_labels": 1,
+      "label_mix": "single"
+    },
+    {
+      "group": "main193",
+      "n_videos": 9,
+      "errors": 8,
+      "error_rate": 0.8888888888888888,
+      "n_labels": 2,
+      "label_mix": "mixed"
+    },
+    {
+      "group": "main77",
+      "n_videos": 9,
+      "errors": 8,
+      "error_rate": 0.8888888888888888,
+      "n_labels": 1,
+      "label_mix": "single"
+    },
+    {
+      "group": "main91",
+      "n_videos": 9,
+      "errors": 8,
+      "error_rate": 0.8888888888888888,
+      "n_labels": 1,
+      "label_mix": "single"
+    },
+    {
+      "group": "main114",
+      "n_videos": 6,
+      "errors": 5,
+      "error_rate": 0.8333333333333334,
+      "n_labels": 2,
+      "label_mix": "mixed"
+    },
+    {
+      "group": "main121",
+      "n_videos": 6,
+      "errors": 5,
+      "error_rate": 0.8333333333333334,
+      "n_labels": 1,
+      "label_mix": "single"
+    },
+    {
+      "group": "main122",
+      "n_videos": 6,
+      "errors": 5,
+      "error_rate": 0.8333333333333334,
+      "n_labels": 1,
+      "label_mix": "single"
+    }
+  ]
+}

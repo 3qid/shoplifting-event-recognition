@@ -1,0 +1,12 @@
+{
+  "experiment": "E1b",
+  "feature_file": "results/features/resnet50_32f_c77883d3ab85d0b2.npz",
+  "feature_path": "C:\\Users\\Hamda\\OneDrive\\Attachments\\Desktop\\recognition\\results\\features\\resnet50_32f_c77883d3ab85d0b2.npz",
+  "checkpoint": "C:\\Users\\Hamda\\OneDrive\\Attachments\\Desktop\\recognition\\experiments\\v2\\results\\models\\E1b\\fold_2_2.pt",
+  "transform": "diff",
+  "threshold": 0.5233333333333332,
+  "inner_oof_accuracy": 0.7318611987381703,
+  "cv_nested_accuracy_mean": 0.6992537245190252,
+  "cv_nested_f1_macro_mean": 0.6915603842159318,
+  "selection_rule": "best mean nested OOF macro-F1, then nested OOF accuracy; checkpoint chosen by inner-OOF training accuracy only"
+}

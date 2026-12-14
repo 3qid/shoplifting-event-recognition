@@ -1,0 +1,16 @@
+pair_id,video_a,video_b,label_a,label_b,split_a,split_b,source_group_a,source_group_b,component_a,component_b,cosine,same_source_group,cross_source_group,cross_split
+1,shoplifting/shoplifting/main134_Trim2.mp4,shoplifting/shoplifting/main182_Trim2.mp4,Shoplifting,Shoplifting,train,validation,main134,main182,main134,main134,0.9991087720285589,False,True,True
+2,normal/normal/main143_Trim3.mp4,normal/normal/main179_Trim3.mp4,Normal,Normal,train,train,main143,main179,main143,main143,0.9986154977384238,False,True,False
+3,normal/normal/main139_Trim1.mp4,normal/normal/main174_Trim1.mp4,Normal,Normal,train,train,main139,main174,main139,main139,0.9985949628231378,False,True,False
+4,normal/normal/main143_Trim2.mp4,normal/normal/main179_Trim2.mp4,Normal,Normal,train,train,main143,main179,main143,main143,0.9979967151030039,False,True,False
+5,shoplifting/shoplifting/main137_Trim1.mp4,shoplifting/shoplifting/main173_Trim1.mp4,Shoplifting,Shoplifting,train,train,main137,main173,main137,main137,0.9974929238526383,False,True,False
+6,normal/normal/main143_Trim1.mp4,normal/normal/main179_Trim1.mp4,Normal,Normal,train,train,main143,main179,main143,main143,0.9969905825871984,False,True,False
+7,normal/normal/main134_Trim1.mp4,normal/normal/main182_Trim.mp4,Normal,Normal,train,validation,main134,main182,main134,main134,0.9964780300610695,False,True,True
+8,shoplifting/shoplifting/main71_Trim1.mp4,shoplifting/shoplifting/main79_Trim1.mp4,Shoplifting,Shoplifting,train,train,main71,main79,main71,main71,0.9961464390794694,False,True,False
+9,normal/normal/main189_Trim1.mp4,shoplifting/shoplifting/main189_Trim2.mp4,Normal,Shoplifting,train,train,main189,main189,main189,main189,0.9940982559682638,True,False,False
+10,shoplifting/shoplifting/main141_Trim1.mp4,shoplifting/shoplifting/main176_Trim1.mp4,Shoplifting,Shoplifting,train,validation,main141,main176,main141,main141,0.9930746461407431,False,True,True
+11,normal/normal/main184_Trim2.mp4,normal/normal/main184_Trim4.mp4,Normal,Normal,train,train,main184,main184,main184,main184,0.992395283779643,True,False,False
+12,normal/normal/main83_Trim2.mp4,shoplifting/shoplifting/main83_Trim1.mp4,Normal,Shoplifting,validation,validation,main83,main83,main83,main83,0.9917367317723982,True,False,False
+13,normal/normal/main203_Trim3.mp4,shoplifting/shoplifting/main203_Trim2.mp4,Normal,Shoplifting,validation,validation,main203,main203,main203,main203,0.9915525144465336,True,False,False
+14,normal/normal/main111_Trim1.mp4,shoplifting/shoplifting/main111_Trim2.mp4,Normal,Shoplifting,validation,validation,main111,main111,main111,main111,0.9914274590062426,True,False,False
+15,normal/normal/main220_Trim2.mp4,shoplifting/shoplifting/main220_Trim3.mp4,Normal,Shoplifting,validation,validation,main220,main220,main220,main220,0.9900752684908657,True,False,False

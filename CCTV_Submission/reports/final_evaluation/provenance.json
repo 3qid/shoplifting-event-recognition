@@ -1,0 +1,122 @@
+{
+  "package": "final_evaluation",
+  "created_utc": "2026-11-04T07:10:12+00:00",
+  "package_type": "packaged_existing_phase5_test_result",
+  "new_model_scoring_performed": false,
+  "pristine_first_touch_test": false,
+  "test_previously_evaluated": true,
+  "test_previously_error_inspected": true,
+  "model_retrained": false,
+  "model_modified": false,
+  "existing_artifacts_modified": false,
+  "source_phase5": {
+    "created_utc": "2026-11-02T06:26:08+00:00",
+    "evaluation_type": "final held-out test",
+    "model_version": "baseline-linsvc_c0p0001-20261102T062122Z",
+    "selected_candidate": "linsvc_c0.0001",
+    "metrics_file": "reports/test_evaluation.json",
+    "predictions_file": "reports/test_predictions.csv",
+    "report_file": "reports/test_evaluation_report.md",
+    "integrity_checks_passed": 48
+  },
+  "phase6_error_inspection": {
+    "report_file": "reports/phase6_error_analysis.md",
+    "errors_file": "reports/test_error_analysis.csv",
+    "test_error_rows": 31,
+    "test_false_positives": 17,
+    "test_false_negatives": 14
+  },
+  "feature_manifest_note": "Phase 5 integrity records the frozen features_manifest.json hash. The public portable manifest has a different file hash but the same feature config hash and dataset counts.",
+  "script": {
+    "path": "reports/final_evaluation/run_final_evaluation.py",
+    "sha256": "285377cc33481ea049fe7d58c1a453fd78323c427f48c6bfbc15c37d6f25c6a1"
+  },
+  "source_files": {
+    "model_pipeline": {
+      "path": "models/baseline_pipeline.joblib",
+      "sha256": "cb7439e81b38b237c3c25bcfcf9ff7075c2d6c7568b0159c766e810d450daeb8",
+      "size_bytes": 34061
+    },
+    "model_metadata": {
+      "path": "models/model_metadata.json",
+      "sha256": "1f789b09e44734cedcdc018ed4f3a2f0a645c63da9fc1468a5bc9733ac38b0f2",
+      "size_bytes": 6008
+    },
+    "features_npz": {
+      "path": "data/processed/features.npz",
+      "sha256": "eae1f2cfa99b5a8276f25ff286af13a53e6269fc275095819c57ca2b7dab5753",
+      "size_bytes": 2939247
+    },
+    "labels_csv": {
+      "path": "data/annotations/labels.csv",
+      "sha256": "e61d4f036d0ecec9c8d421030d40a0b399a0d11ad9ff6ed9b14d2565e17449b4",
+      "size_bytes": 122517
+    },
+    "splits_json": {
+      "path": "data/processed/splits.json",
+      "sha256": "6e60d5400e0eed99a206acee90036fbc2a54790c79294986e7ffc92286cc7fbd",
+      "size_bytes": 54419
+    },
+    "frozen_feature_manifest": {
+      "path": "data/processed/features_manifest.json",
+      "sha256": "1604bdb137469d34a0ad5359b7179a3b93dfcf0d17918017304f62c4fb75cfe3",
+      "size_bytes": 3692
+    },
+    "public_feature_manifest": {
+      "path": "data/processed/features_manifest.public.json",
+      "sha256": "6a37e984882afac8a6757b3305c72f8b1c07e3509bd52f4de83d3c2ae39b6151",
+      "size_bytes": 3249
+    },
+    "phase5_evaluation_json": {
+      "path": "reports/test_evaluation.json",
+      "sha256": "0c70f0d9f13532f58772e8fa32adbaa6697668c7d0b097b967c850941ad04e41",
+      "size_bytes": 25310
+    },
+    "phase5_predictions_csv": {
+      "path": "reports/test_predictions.csv",
+      "sha256": "4ec02eea494526ec3e5823f3903f04855036be268c3451436fb6d0c43ab63119",
+      "size_bytes": 10841
+    },
+    "phase5_report_md": {
+      "path": "reports/test_evaluation_report.md",
+      "sha256": "238cc0e0fffa77bfeab56f1414c6e190a2d65b31e5cb4936a7d3252bb2fccfac",
+      "size_bytes": 3916
+    },
+    "phase5_per_class_csv": {
+      "path": "reports/test_per_class_metrics.csv",
+      "sha256": "024bc6bf10df1cc8ab0c752f67681d878aac79c376c28aa9e6c5d66d228b9285",
+      "size_bytes": 164
+    },
+    "phase5_comparison_csv": {
+      "path": "reports/test_vs_validation_metrics.csv",
+      "sha256": "7063c1896152a6f26dbed8219776fceb4167c1c5711ce1c98354b646f38d7663",
+      "size_bytes": 638
+    },
+    "phase5_confusion_png": {
+      "path": "reports/test_confusion_matrix.png",
+      "sha256": "1526ab0a726146220172d3a1f9156b51a06d59d3d6c0068a30d74f8a3b0b042c",
+      "size_bytes": 27693
+    },
+    "phase6_report_md": {
+      "path": "reports/phase6_error_analysis.md",
+      "sha256": "e023e975321071794dd00116573ce13b12c0eaf8450d7aa9032cf58dae440a59",
+      "size_bytes": 13217
+    },
+    "phase6_test_errors_csv": {
+      "path": "reports/test_error_analysis.csv",
+      "sha256": "7cb6db92db5c5b23e8d0f2f61bcb7a18b4aa4b09da09c243c6c843fe983b1d3a",
+      "size_bytes": 15179
+    }
+  },
+  "outputs": {
+    "metrics": "reports/final_evaluation/final_test_metrics.json",
+    "predictions": "reports/final_evaluation/final_test_predictions.csv",
+    "per_class": "reports/final_evaluation/final_test_per_class.csv",
+    "comparison": "reports/final_evaluation/final_test_vs_validation.csv",
+    "confusion_csv": "reports/final_evaluation/final_test_confusion_matrix.csv",
+    "confusion_png": "reports/final_evaluation/final_test_confusion_matrix.png",
+    "integrity": "reports/final_evaluation/integrity_checks.json",
+    "report": "reports/final_evaluation/report.md",
+    "console": "reports/final_evaluation/console_output.txt"
+  }
+}

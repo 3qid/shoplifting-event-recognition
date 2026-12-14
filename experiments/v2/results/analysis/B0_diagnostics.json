@@ -1,0 +1,97 @@
+{
+  "experiment": "B0",
+  "n_predictions": 2382,
+  "n_videos": 794,
+  "errors": 794,
+  "error_rate": 0.3333333333333333,
+  "false_positives": 390,
+  "false_negatives": 404,
+  "high_confidence_errors": 166,
+  "high_confidence_error_fraction": 0.20906801007556675,
+  "mixed_group_error_rate": 0.453125,
+  "single_group_error_rate": 0.22113821138211381,
+  "mixed_group_count": 91,
+  "single_group_count": 177,
+  "worst_groups": [
+    {
+      "group": "main124",
+      "n_videos": 6,
+      "errors": 6,
+      "error_rate": 1.0,
+      "n_labels": 1,
+      "label_mix": "single"
+    },
+    {
+      "group": "main99",
+      "n_videos": 6,
+      "errors": 6,
+      "error_rate": 1.0,
+      "n_labels": 1,
+      "label_mix": "single"
+    },
+    {
+      "group": "main116",
+      "n_videos": 3,
+      "errors": 3,
+      "error_rate": 1.0,
+      "n_labels": 1,
+      "label_mix": "single"
+    },
+    {
+      "group": "main137",
+      "n_videos": 3,
+      "errors": 3,
+      "error_rate": 1.0,
+      "n_labels": 1,
+      "label_mix": "single"
+    },
+    {
+      "group": "main149",
+      "n_videos": 3,
+      "errors": 3,
+      "error_rate": 1.0,
+      "n_labels": 1,
+      "label_mix": "single"
+    },
+    {
+      "group": "main151",
+      "n_videos": 3,
+      "errors": 3,
+      "error_rate": 1.0,
+      "n_labels": 1,
+      "label_mix": "single"
+    },
+    {
+      "group": "main160",
+      "n_videos": 3,
+      "errors": 3,
+      "error_rate": 1.0,
+      "n_labels": 1,
+      "label_mix": "single"
+    },
+    {
+      "group": "main164",
+      "n_videos": 3,
+      "errors": 3,
+      "error_rate": 1.0,
+      "n_labels": 1,
+      "label_mix": "single"
+    },
+    {
+      "group": "main234",
+      "n_videos": 3,
+      "errors": 3,
+      "error_rate": 1.0,
+      "n_labels": 1,
+      "label_mix": "single"
+    },
+    {
+      "group": "main90",
+      "n_videos": 3,
+      "errors": 3,
+      "error_rate": 1.0,
+      "n_labels": 1,
+      "label_mix": "single"
+    }
+  ]
+}

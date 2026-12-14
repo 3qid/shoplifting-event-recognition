@@ -1,0 +1,48 @@
+{
+  "features": "results/features/resnet50_32f_c77883d3ab85d0b2.npz",
+  "architecture": "gru",
+  "folds": [
+    {
+      "fold": 1,
+      "accuracy": 0.7185185185185186,
+      "f1_macro": 0.7166372072470173,
+      "balanced_accuracy": 0.7166372072470173,
+      "n": 135
+    },
+    {
+      "fold": 2,
+      "accuracy": 0.7647058823529411,
+      "f1_macro": 0.7595048629531388,
+      "balanced_accuracy": 0.7576285963382737,
+      "n": 136
+    },
+    {
+      "fold": 3,
+      "accuracy": 0.7686567164179104,
+      "f1_macro": 0.7639102017618642,
+      "balanced_accuracy": 0.7620705142600495,
+      "n": 134
+    },
+    {
+      "fold": 4,
+      "accuracy": 0.656934306569343,
+      "f1_macro": 0.6494637704828787,
+      "balanced_accuracy": 0.6493993993993994,
+      "n": 137
+    },
+    {
+      "fold": 5,
+      "accuracy": 0.7313432835820896,
+      "f1_macro": 0.7303822937625755,
+      "balanced_accuracy": 0.7318661576465304,
+      "n": 134
+    }
+  ],
+  "summary": {
+    "fold": "mean\u00b1std",
+    "accuracy": "0.7280\u00b10.0404",
+    "f1_macro": "0.7240\u00b10.0412",
+    "balanced_accuracy": "0.7235\u00b10.0406",
+    "n": 676
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "selection_seed": 42,
+  "shoplifting_rule": "class=Shoplifting, split=test, temporal_start_frame present in data/external/ucf_crime/inventory.csv",
+  "normal_rule": "random.Random(42).sample(sorted(150 Normal test filenames), 21) from data/external/ucf_crime/inventory.csv",
+  "unknown_split_videos_used": 0,
+  "selection_inspects_labels_only": true,
+  "selection_uses_model_predictions": false,
+  "temporal_annotation_source": "C:\\Users\\Hamda\\Downloads\\Temporal_Anomaly_Annotation_for_Testing_Videos.txt",
+  "n_shoplifting": 21,
+  "n_normal": 21,
+  "total": 42,
+  "manifest_csv": "selection_manifest.csv",
+  "manifest_csv_sha256": "69b05e0b50761e4512b826f0a609e710dcb8afda7299dc617c2456a747580057"
+}

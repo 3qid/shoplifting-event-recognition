@@ -1,0 +1,114 @@
+{
+  "phase": 3,
+  "created_utc": "2026-11-02T05:36:25+00:00",
+  "elapsed_seconds": 1.03,
+  "extraction_config": {
+    "cache_schema_version": 1,
+    "cache_version": 1,
+    "model": "resnet18",
+    "weights": "IMAGENET1K_V1",
+    "frames_per_video": 8,
+    "frame_size": 224,
+    "resize_size": 256,
+    "frame_sampling": "evenly spaced over decoded frame count",
+    "color_order": "RGB",
+    "normalisation_mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "normalisation_std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "pooling": "mean + standard deviation",
+    "feature_dim": 1024,
+    "torch_version": "2.12.0",
+    "torchvision_version": "0.27.0"
+  },
+  "config_hash": "f87b4d5d2873e9c5d6a3b27eb01b9cf845eea23301476791621b7b7faa4438c6",
+  "model_info": {
+    "weights_enum": "IMAGENET1K_V1",
+    "weights_url": "https://download.pytorch.org/models/resnet18-f37072fd.pth",
+    "raw_feature_dim": 512,
+    "feature_layer": "global average pool after layer4 (fc replaced with Identity)",
+    "official_transforms": "ImageClassification(\n    crop_size=[224]\n    resize_size=[256]\n    mean=[0.485, 0.456, 0.406]\n    std=[0.229, 0.224, 0.225]\n    interpolation=InterpolationMode.BILINEAR\n)",
+    "loaded_this_run": false
+  },
+  "device": "cpu",
+  "dataset": {
+    "labels_csv": "data/annotations/labels.csv",
+    "splits_json": "data/processed/splits.json",
+    "labels_sha256": "e61d4f036d0ecec9c8d421030d40a0b399a0d11ad9ff6ed9b14d2565e17449b4",
+    "n_expected": 794,
+    "n_successful": 794,
+    "n_failed": 0,
+    "per_split": {
+      "train": {
+        "videos": 562,
+        "class_counts": {
+          "Normal": 257,
+          "Shoplifting": 305
+        }
+      },
+      "validation": {
+        "videos": 114,
+        "class_counts": {
+          "Normal": 52,
+          "Shoplifting": 62
+        }
+      },
+      "test": {
+        "videos": 118,
+        "class_counts": {
+          "Normal": 54,
+          "Shoplifting": 64
+        }
+      }
+    }
+  },
+  "cache": {
+    "directory": "C:/Users/Hamda/OneDrive/Attachments/Desktop/recognition/data/processed/features",
+    "hits": 794,
+    "misses": 0,
+    "invalid": 0,
+    "extracted": 0,
+    "cache_written": 0,
+    "failed": 0
+  },
+  "feature_validation": {
+    "shape": [
+      794,
+      1024
+    ],
+    "dtype": "float32",
+    "all_finite": true,
+    "feature_dim": 1024,
+    "paths_unique": true,
+    "labels": {
+      "Normal": 363,
+      "Shoplifting": 431
+    },
+    "splits": {
+      "train": 562,
+      "test": 118,
+      "validation": 114
+    }
+  },
+  "failures": [],
+  "warnings": [
+    "Validation and test features are cached for later use; no test performance was computed.",
+    "Features are frame-based aggregates and do not explicitly model motion or time order.",
+    "Labels are the source-folder video-level labels, not independently verified annotations.",
+    "All features came from a valid cache, so pretrained weights were not reloaded."
+  ],
+  "test_set_locked": true,
+  "outputs": {
+    "features_npz": "C:/Users/Hamda/OneDrive/Attachments/Desktop/recognition/data/processed/features.npz",
+    "features_manifest": "C:/Users/Hamda/OneDrive/Attachments/Desktop/recognition/data/processed/features_manifest.json",
+    "features_index_csv": "C:/Users/Hamda/OneDrive/Attachments/Desktop/recognition/data/processed/features_index.csv",
+    "failures_csv": "C:/Users/Hamda/OneDrive/Attachments/Desktop/recognition/reports/feature_extraction_failures.csv",
+    "report_md": "C:/Users/Hamda/OneDrive/Attachments/Desktop/recognition/reports/feature_extraction_report.md"
+  }
+}

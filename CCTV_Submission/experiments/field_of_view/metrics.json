@@ -1,0 +1,408 @@
+{
+  "fov_config": {
+    "color_order": "RGB",
+    "config_version": 1,
+    "experiment": "field_of_view",
+    "feature_dim": 1024,
+    "frames_per_video": 8,
+    "interpolation": "bilinear",
+    "model": "resnet18",
+    "normalisation_mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "normalisation_std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "pad_fill_rgb": [
+      124,
+      116,
+      103
+    ],
+    "padding_mode": "constant",
+    "pooling": "mean + standard deviation",
+    "target_size": 224,
+    "transform": "aspect_preserving_letterbox",
+    "weights": "IMAGENET1K_V1"
+  },
+  "fov_config_hash": "c342c2ad4ed0fa68d722a3f7d6b5b76c36810416ccd212b4ad6bd4f3b4330d33",
+  "gate_passed": false,
+  "integrity": {
+    "all_passed": true,
+    "checks": [
+      {
+        "actual": "e61d4f036d0ecec9c8d421030d40a0b399a0d11ad9ff6ed9b14d2565e17449b4",
+        "check": "authoritative artifact unchanged: data/annotations/labels.csv",
+        "expected": "e61d4f036d0ecec9c8d421030d40a0b399a0d11ad9ff6ed9b14d2565e17449b4",
+        "passed": true
+      },
+      {
+        "actual": "eae1f2cfa99b5a8276f25ff286af13a53e6269fc275095819c57ca2b7dab5753",
+        "check": "authoritative artifact unchanged: data/processed/features.npz",
+        "expected": "eae1f2cfa99b5a8276f25ff286af13a53e6269fc275095819c57ca2b7dab5753",
+        "passed": true
+      },
+      {
+        "actual": "97d9f1d6768864083ad071dc0f134d6f15450e2aad9b21d134e79bda782b8612",
+        "check": "authoritative artifact unchanged: data/processed/features/train_validation_caches",
+        "expected": "97d9f1d6768864083ad071dc0f134d6f15450e2aad9b21d134e79bda782b8612",
+        "passed": true
+      },
+      {
+        "actual": "49632d021a2323bc2b5b6b5acc9425f784b2f017b9c3c65c995b795ebb4aa565",
+        "check": "authoritative artifact unchanged: data/processed/features_index.csv",
+        "expected": "49632d021a2323bc2b5b6b5acc9425f784b2f017b9c3c65c995b795ebb4aa565",
+        "passed": true
+      },
+      {
+        "actual": "1604bdb137469d34a0ad5359b7179a3b93dfcf0d17918017304f62c4fb75cfe3",
+        "check": "authoritative artifact unchanged: data/processed/features_manifest.json",
+        "expected": "1604bdb137469d34a0ad5359b7179a3b93dfcf0d17918017304f62c4fb75cfe3",
+        "passed": true
+      },
+      {
+        "actual": "6a37e984882afac8a6757b3305c72f8b1c07e3509bd52f4de83d3c2ae39b6151",
+        "check": "authoritative artifact unchanged: data/processed/features_manifest.public.json",
+        "expected": "6a37e984882afac8a6757b3305c72f8b1c07e3509bd52f4de83d3c2ae39b6151",
+        "passed": true
+      },
+      {
+        "actual": "6e60d5400e0eed99a206acee90036fbc2a54790c79294986e7ffc92286cc7fbd",
+        "check": "authoritative artifact unchanged: data/processed/splits.json",
+        "expected": "6e60d5400e0eed99a206acee90036fbc2a54790c79294986e7ffc92286cc7fbd",
+        "passed": true
+      },
+      {
+        "actual": "0f0a759bcbc4465174c4a293bdd4aa6307fc36e719500feb3987eed8dc3a34bc",
+        "check": "authoritative artifact unchanged: experiments/classifier_comparison",
+        "expected": "0f0a759bcbc4465174c4a293bdd4aa6307fc36e719500feb3987eed8dc3a34bc",
+        "passed": true
+      },
+      {
+        "actual": "d2ae7a7d8d787b9d430dce94bdaa6a5adb973bb584e5e93716dac0506f4a9260",
+        "check": "authoritative artifact unchanged: experiments/group_offset_validation",
+        "expected": "d2ae7a7d8d787b9d430dce94bdaa6a5adb973bb584e5e93716dac0506f4a9260",
+        "passed": true
+      },
+      {
+        "actual": "fda7aa3debebc58c71dee2e83a344f3aeaff6ea3d1f330005d2a5e094a8d72df",
+        "check": "authoritative artifact unchanged: experiments/sampling_16f",
+        "expected": "fda7aa3debebc58c71dee2e83a344f3aeaff6ea3d1f330005d2a5e094a8d72df",
+        "passed": true
+      },
+      {
+        "actual": "e34b59cb1b1bc0ef38ee38bee555f6ac50278f41ed155934c790b983cf973b9f",
+        "check": "authoritative artifact unchanged: experiments/source_identity_diagnostic",
+        "expected": "e34b59cb1b1bc0ef38ee38bee555f6ac50278f41ed155934c790b983cf973b9f",
+        "passed": true
+      },
+      {
+        "actual": "01b5774f51ac93aab6fead260cfb3feb7fbef9068b23b3b945bdb29d7e074530",
+        "check": "authoritative artifact unchanged: experiments/source_variance_projection",
+        "expected": "01b5774f51ac93aab6fead260cfb3feb7fbef9068b23b3b945bdb29d7e074530",
+        "passed": true
+      },
+      {
+        "actual": "cb7439e81b38b237c3c25bcfcf9ff7075c2d6c7568b0159c766e810d450daeb8",
+        "check": "authoritative artifact unchanged: models/baseline_pipeline.joblib",
+        "expected": "cb7439e81b38b237c3c25bcfcf9ff7075c2d6c7568b0159c766e810d450daeb8",
+        "passed": true
+      },
+      {
+        "actual": "1f789b09e44734cedcdc018ed4f3a2f0a645c63da9fc1468a5bc9733ac38b0f2",
+        "check": "authoritative artifact unchanged: models/model_metadata.json",
+        "expected": "1f789b09e44734cedcdc018ed4f3a2f0a645c63da9fc1468a5bc9733ac38b0f2",
+        "passed": true
+      },
+      {
+        "actual": "5526105b36d8173ba7aea9678f2105ebb66ef3f1e167c638518c446205955eb1",
+        "check": "authoritative artifact unchanged: reports/final_evaluation",
+        "expected": "5526105b36d8173ba7aea9678f2105ebb66ef3f1e167c638518c446205955eb1",
+        "passed": true
+      },
+      {
+        "actual": "4a49b8e8f7a036b3fae8fa1c6d01a413fdf1c5a9876c00bd8eaa443dc1d702d6",
+        "check": "authoritative artifact unchanged: reports/validation_predictions_selected.csv",
+        "expected": "4a49b8e8f7a036b3fae8fa1c6d01a413fdf1c5a9876c00bd8eaa443dc1d702d6",
+        "passed": true
+      },
+      {
+        "actual": "0ec4f8764454cf156e5220208fae3f1abf68f300885af34be189f1baaac835ed",
+        "check": "authoritative artifact unchanged: reports/validation_report.md",
+        "expected": "0ec4f8764454cf156e5220208fae3f1abf68f300885af34be189f1baaac835ed",
+        "passed": true
+      },
+      {
+        "actual": "a4377d4a8d8d4808478dacfea83a50d714a0fa95349ff59913582fe866a8f3f9",
+        "check": "authoritative artifact unchanged: reports/validation_results.json",
+        "expected": "a4377d4a8d8d4808478dacfea83a50d714a0fa95349ff59913582fe866a8f3f9",
+        "passed": true
+      },
+      {
+        "actual": 562,
+        "check": "train videos == 562",
+        "expected": 562,
+        "passed": true
+      },
+      {
+        "actual": 114,
+        "check": "validation videos == 114",
+        "expected": 114,
+        "passed": true
+      },
+      {
+        "actual": 0,
+        "check": "test videos opened",
+        "expected": 0,
+        "passed": true
+      },
+      {
+        "actual": 0,
+        "check": "test cache files loaded",
+        "expected": 0,
+        "passed": true
+      },
+      {
+        "actual": 0,
+        "check": "test predictions read",
+        "expected": 0,
+        "passed": true
+      },
+      {
+        "actual": 0,
+        "check": "test metrics read",
+        "expected": 0,
+        "passed": true
+      },
+      {
+        "actual": 0,
+        "check": "test error tables read",
+        "expected": 0,
+        "passed": true
+      },
+      {
+        "actual": 562,
+        "check": "FOV train rows == 562",
+        "expected": 562,
+        "passed": true
+      },
+      {
+        "actual": [
+          "train"
+        ],
+        "check": "FOV train only train split",
+        "expected": "train",
+        "passed": true
+      },
+      {
+        "actual": true,
+        "check": "FOV train finite",
+        "expected": true,
+        "passed": true
+      },
+      {
+        "actual": false,
+        "check": "validation features not extracted after gate failure",
+        "expected": false,
+        "passed": true
+      },
+      {
+        "actual": "72e2485eb3cab17ab1d13b224a270e8b796af29eab6bbfca6b36c9b7682eeacb",
+        "check": "protocol hash frozen",
+        "expected": "72e2485eb3cab17ab1d13b224a270e8b796af29eab6bbfca6b36c9b7682eeacb",
+        "passed": true
+      }
+    ]
+  },
+  "oof_baseline": {
+    "group_metrics": {
+      "group_balanced_accuracy": 0.7107533514269266,
+      "group_balanced_error_rate": 0.2892466485730734,
+      "group_error_rate_std": 0.34441673337718265,
+      "mixed_group_error_rate": 0.4057971014492754,
+      "mixed_group_videos": 276,
+      "n_error_free_groups": 94,
+      "n_error_groups": 99,
+      "n_groups": 193,
+      "n_mixed_label_groups": 66,
+      "n_pure_label_groups": 127,
+      "n_singleton_groups": 54,
+      "pure_group_error_rate": 0.1853146853146853,
+      "pure_group_videos": 286
+    },
+    "metrics": {
+      "accuracy": 0.7064056939501779,
+      "balanced_accuracy": 0.7068508005358168,
+      "confusion_matrix": [
+        [
+          183,
+          74
+        ],
+        [
+          91,
+          214
+        ]
+      ],
+      "f1_macro": 0.7055096654948028,
+      "f1_weighted": 0.7068970643934481,
+      "false_negative": 91,
+      "false_negative_rate": 0.2983606557377049,
+      "false_positive": 74,
+      "false_positive_rate": 0.28793774319066145,
+      "n_errors": 165,
+      "per_class": {
+        "Normal": {
+          "f1": 0.6892655367231638,
+          "precision": 0.6678832116788321,
+          "recall": 0.7120622568093385,
+          "support": 257
+        },
+        "Shoplifting": {
+          "f1": 0.7217537942664418,
+          "precision": 0.7430555555555556,
+          "recall": 0.7016393442622951,
+          "support": 305
+        }
+      },
+      "precision_macro": 0.7054693836171939,
+      "precision_weighted": 0.7086795904731393,
+      "recall_macro": 0.7068508005358168,
+      "recall_weighted": 0.7064056939501779,
+      "specificity": 0.7120622568093385,
+      "true_negative": 183,
+      "true_positive": 214
+    },
+    "model": "baseline"
+  },
+  "oof_bootstrap": [
+    {
+      "ci_high": 0.01357034702631761,
+      "ci_low": -0.05707329957374853,
+      "mean": -0.021971451136120174,
+      "metric": "delta_macro_f1",
+      "n_resamples": 10000,
+      "seed": 42
+    },
+    {
+      "ci_high": 0.01326994903882314,
+      "ci_low": -0.05771393142483755,
+      "mean": -0.02247483897048333,
+      "metric": "delta_balanced_accuracy",
+      "n_resamples": 10000,
+      "seed": 42
+    },
+    {
+      "ci_high": 0.061913294678838784,
+      "ci_low": -0.02489375154206763,
+      "mean": 0.018372656468459574,
+      "metric": "delta_group_balanced_error_rate",
+      "n_resamples": 10000,
+      "seed": 42
+    },
+    {
+      "ci_high": 32.0,
+      "ci_low": -8.0,
+      "mean": 12.0871,
+      "metric": "delta_errors",
+      "n_resamples": 10000,
+      "seed": 42
+    },
+    {
+      "ci_high": 26.0,
+      "ci_low": -7.0,
+      "mean": 8.9966,
+      "metric": "delta_false_positive",
+      "n_resamples": 10000,
+      "seed": 42
+    },
+    {
+      "ci_high": 20.0,
+      "ci_low": -14.0,
+      "mean": 3.0905,
+      "metric": "delta_false_negative",
+      "n_resamples": 10000,
+      "seed": 42
+    }
+  ],
+  "oof_candidate": {
+    "group_metrics": {
+      "group_balanced_accuracy": 0.6926597582037997,
+      "group_balanced_error_rate": 0.30734024179620034,
+      "group_error_rate_std": 0.36567538396925847,
+      "mixed_group_error_rate": 0.40942028985507245,
+      "mixed_group_videos": 276,
+      "n_error_free_groups": 97,
+      "n_error_groups": 96,
+      "n_groups": 193,
+      "n_mixed_label_groups": 66,
+      "n_pure_label_groups": 127,
+      "n_singleton_groups": 54,
+      "pure_group_error_rate": 0.22377622377622378,
+      "pure_group_videos": 286
+    },
+    "metrics": {
+      "accuracy": 0.6850533807829181,
+      "balanced_accuracy": 0.6844230401224725,
+      "confusion_matrix": [
+        [
+          174,
+          83
+        ],
+        [
+          94,
+          211
+        ]
+      ],
+      "f1_macro": 0.6836823276890054,
+      "f1_weighted": 0.6854609911621895,
+      "false_negative": 94,
+      "false_negative_rate": 0.3081967213114754,
+      "false_positive": 83,
+      "false_positive_rate": 0.3229571984435798,
+      "n_errors": 177,
+      "per_class": {
+        "Normal": {
+          "f1": 0.6628571428571428,
+          "precision": 0.6492537313432836,
+          "recall": 0.6770428015564203,
+          "support": 257
+        },
+        "Shoplifting": {
+          "f1": 0.7045075125208681,
+          "precision": 0.717687074829932,
+          "recall": 0.6918032786885245,
+          "support": 305
+        }
+      },
+      "precision_macro": 0.6834704030866078,
+      "precision_weighted": 0.686392823449027,
+      "recall_macro": 0.6844230401224725,
+      "recall_weighted": 0.6850533807829181,
+      "specificity": 0.6770428015564203,
+      "true_negative": 174,
+      "true_positive": 211
+    },
+    "model": "fov_letterbox"
+  },
+  "oof_delta": {
+    "accuracy": -0.02135231316725983,
+    "balanced_accuracy": -0.022427760413344378,
+    "false_negative": 3,
+    "false_positive": 9,
+    "group_balanced_error_rate": 0.018093593223126925,
+    "macro_f1": -0.021827337805797375,
+    "n_errors": 12
+  },
+  "protocol_sha256": "72e2485eb3cab17ab1d13b224a270e8b796af29eab6bbfca6b36c9b7682eeacb",
+  "test_isolation": {
+    "test_cache_files_loaded": 0,
+    "test_error_tables_read": 0,
+    "test_metrics_read": 0,
+    "test_predictions_read": 0,
+    "test_videos_opened": 0
+  },
+  "validation": null
+}

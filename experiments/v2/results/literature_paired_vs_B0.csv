@@ -1,0 +1,19 @@
+experiment,metric,mean_difference,std_difference,paired_t,paired_t_p,wilcoxon_p,caveat
+R1,accuracy,0.046749,0.05103,3.5481,0.003213,0.00351,15 folds from repeated group CV are not independent samples
+R1,f1_macro,0.068867,0.083994,3.1755,0.006741,0.000305,15 folds from repeated group CV are not independent samples
+R1,roc_auc,0.018449,0.021244,3.3635,0.004638,0.004272,15 folds from repeated group CV are not independent samples
+R2,accuracy,0.050483,0.045518,4.2954,0.00074,6.1e-05,15 folds from repeated group CV are not independent samples
+R2,f1_macro,0.072405,0.082513,3.3986,0.004325,6.1e-05,15 folds from repeated group CV are not independent samples
+R2,roc_auc,0.005784,0.023525,0.9522,0.35717,0.302795,15 folds from repeated group CV are not independent samples
+R3,accuracy,0.060372,0.066412,3.5207,0.003393,0.005772,15 folds from repeated group CV are not independent samples
+R3,f1_macro,0.083076,0.102406,3.1419,0.007206,0.001526,15 folds from repeated group CV are not independent samples
+R3,roc_auc,0.031171,0.031107,3.8809,0.001663,0.00061,15 folds from repeated group CV are not independent samples
+R4,accuracy,0.029508,0.042781,2.6714,0.018251,0.008775,15 folds from repeated group CV are not independent samples
+R4,f1_macro,0.052568,0.078647,2.5887,0.021444,0.00061,15 folds from repeated group CV are not independent samples
+R4,roc_auc,-0.002698,0.023143,-0.4515,0.658569,0.599487,15 folds from repeated group CV are not independent samples
+R5,accuracy,0.03196,0.044706,2.7687,0.015079,0.032767,15 folds from repeated group CV are not independent samples
+R5,f1_macro,0.054413,0.074618,2.8243,0.013519,0.008362,15 folds from repeated group CV are not independent samples
+R5,roc_auc,-0.009451,0.029239,-1.252,0.231098,0.389404,15 folds from repeated group CV are not independent samples
+R6,accuracy,0.063575,0.056422,4.364,0.000648,0.000801,15 folds from repeated group CV are not independent samples
+R6,f1_macro,0.083215,0.094238,3.42,0.004145,6.1e-05,15 folds from repeated group CV are not independent samples
+R6,roc_auc,0.030962,0.022754,5.27,0.000118,0.000305,15 folds from repeated group CV are not independent samples

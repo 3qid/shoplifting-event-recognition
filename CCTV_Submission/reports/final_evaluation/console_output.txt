@@ -1,0 +1,18 @@
+Final evaluation package
+  Status: packaged Phase 5 result; no model re-scoring
+  Integrity checks: 198/198 passed
+  Test videos: 118
+  Test groups: 35
+  Test class counts: {'Normal': 54, 'Shoplifting': 64}
+  Accuracy: 0.7373
+  Balanced accuracy: 0.7332
+  Macro precision: 0.7359
+  Macro recall: 0.7332
+  Macro F1: 0.7341
+  Weighted F1: 0.7365
+  FPR: 0.3148
+  FNR: 0.2188
+  Confusion matrix: [[37, 17], [14, 50]]
+  Predictions: reports/final_evaluation/final_test_predictions.csv
+  Report: reports/final_evaluation/report.md
+  Note: test was previously evaluated in Phase 5 and inspected in Phase 6.

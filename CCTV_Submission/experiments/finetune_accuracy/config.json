@@ -1,0 +1,69 @@
+{
+  "protocol_name": "finetune_accuracy_v1",
+  "seed": 42,
+  "data": {
+    "frames_per_video": 8,
+    "frame_size": 224,
+    "resize_size": 256
+  },
+  "model": {
+    "backbone": "resnet18",
+    "weights": "IMAGENET1K_V1",
+    "hidden_dim": 256,
+    "dropout": 0.3,
+    "pooling": "gated_attention"
+  },
+  "training": {
+    "epochs": 50,
+    "patience": 12,
+    "batch_size": 16,
+    "lr_backbone": 0.0001,
+    "lr_head": 0.001,
+    "weight_decay": 0.0001,
+    "label_smoothing": 0.1,
+    "augment": true,
+    "color_jitter": 0.15,
+    "random_erasing_prob": 0.25,
+    "frame_dropout": 0.08,
+    "warmup_epochs": 3,
+    "mixup_alpha": 0.2,
+    "class_weighted": true,
+    "tta": true,
+    "max_grad_norm": 1.0
+  },
+  "search": {
+    "configs": [
+      {
+        "name": "ft_r18_layer4_8f",
+        "frames_per_video": 8,
+        "unfreeze_layers": ["layer4"],
+        "lr_backbone": 0.0001,
+        "dropout": 0.3
+      },
+      {
+        "name": "ft_r18_all_8f",
+        "frames_per_video": 8,
+        "unfreeze_layers": ["layer2", "layer3", "layer4"],
+        "lr_backbone": 0.00005,
+        "dropout": 0.3
+      },
+      {
+        "name": "ft_r18_layer4_16f",
+        "frames_per_video": 16,
+        "unfreeze_layers": ["layer4"],
+        "lr_backbone": 0.0001,
+        "dropout": 0.3
+      }
+    ],
+    "gates": {
+      "min_validation_accuracy": 0.84,
+      "min_validation_macro_f1": 0.84,
+      "min_validation_balanced_accuracy": 0.84,
+      "max_validation_group_balanced_error": 0.16
+    }
+  },
+  "final": {
+    "seeds": [0, 1, 2],
+    "test_evaluation_enabled": true
+  }
+}

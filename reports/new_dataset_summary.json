@@ -1,0 +1,86 @@
+{
+  "generated_utc": "2026-11-24T14:53:07+00:00",
+  "existing_videos": 794,
+  "new_videos": 182,
+  "new_videos_by_class": {
+    "Normal": 90,
+    "Shoplifting": 92
+  },
+  "new_videos_by_format": {
+    ".mp4": 182
+  },
+  "new_videos_by_resolution": {
+    "1920x1080": 8,
+    "640x480": 174
+  },
+  "duration_seconds": {
+    "count": 182,
+    "min": 5.2333,
+    "median": 10.9334,
+    "mean": 11.1176,
+    "max": 20.6667
+  },
+  "folder_chains": {
+    "Dataset / Normal": 90,
+    "Dataset / Shoplifting": 92
+  },
+  "filename_patterns": {
+    "Normal (#).mp4": 90,
+    "Shoplifting (#).mp4": 92
+  },
+  "existing_source_groups": 268,
+  "existing_group_examples": [
+    "main100",
+    "main103",
+    "main104",
+    "main106",
+    "main107",
+    "main109",
+    "main111",
+    "main112",
+    "main113",
+    "main114",
+    "main115",
+    "main118",
+    "main119",
+    "main122",
+    "main123",
+    "main124",
+    "main126",
+    "main127",
+    "main129",
+    "main130"
+  ],
+  "overlap_method": {
+    "exact": "SHA-256 over full file bytes",
+    "near": "8 evenly spaced frames, 64-bit DCT pHash, Hamming distance",
+    "near_per_frame_max_bits": 10,
+    "near_min_matching_frames": 6,
+    "near_mean_max_bits": 8.0,
+    "phashed_existing_videos": 794,
+    "phashed_nonexact_new_videos": 182,
+    "phash_failures": []
+  },
+  "identical_new_videos": 0,
+  "near_identical_new_videos": 0,
+  "total_overlapping_new_videos": 0,
+  "overlap_by_existing_split_any_match": {},
+  "overlap_by_best_existing_split": {},
+  "identical_by_existing_split": {},
+  "near_by_existing_split": {},
+  "source_groups_with_overlap": [],
+  "genuinely_new_videos": 182,
+  "genuinely_new_by_class": {
+    "Normal": 90,
+    "Shoplifting": 92
+  },
+  "explicit_scene_or_camera_tokens_in_new_paths": 0,
+  "scene_assessment": "New paths expose only class folder and sequential class-prefixed filenames; no source-scene or camera identifier is present.",
+  "nearest_nonexact_candidate": {
+    "new_videos": 182,
+    "min_mean_hamming_bits": 15.875,
+    "median_min_mean_hamming_bits": 20.875,
+    "max_min_mean_hamming_bits": 24.25,
+    "new_videos_with_any_frame_within_10_bits": 1
+  }
+}

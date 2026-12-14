@@ -1,0 +1,99 @@
+{
+  "experiment": "E1c",
+  "spec": {
+    "feature": "resnet50_32f_c77883d3ab85d0b2.npz",
+    "transform": "center_diff",
+    "weighting": "balanced",
+    "notes": "concatenation of centered features and temporal differences"
+  },
+  "n_folds": 15,
+  "created_utc": "2026-11-24T22:19:28Z",
+  "half": {
+    "accuracy_mean": 0.6669735410272045,
+    "accuracy_std": 0.04055993221843106,
+    "balanced_accuracy_mean": 0.6643661056574516,
+    "balanced_accuracy_std": 0.039553193505794726,
+    "precision_macro_mean": 0.6682604704891116,
+    "precision_macro_std": 0.04154388371559508,
+    "recall_macro_mean": 0.6643661056574516,
+    "recall_macro_std": 0.039553193505794726,
+    "f1_macro_mean": 0.6628183968584994,
+    "f1_macro_std": 0.039919081828137463,
+    "roc_auc_mean": 0.7400701969411891,
+    "roc_auc_std": 0.049628871782981074,
+    "fpr_mean": 0.36498288912103305,
+    "fpr_std": 0.0799530689386912,
+    "fnr_mean": 0.30628489956406363,
+    "fnr_std": 0.08526894895356359,
+    "group_balanced_error_mean": 0.31067148870471756,
+    "group_balanced_error_std": 0.056053919875029716,
+    "pooled_confusion_matrix": [
+      [
+        692,
+        397
+      ],
+      [
+        396,
+        897
+      ]
+    ],
+    "pooled_true_negative": 692,
+    "pooled_false_positive": 397,
+    "pooled_false_negative": 396,
+    "pooled_true_positive": 897,
+    "threshold_mean": 0.4463333333333332
+  },
+  "nested": {
+    "accuracy_mean": 0.6745186517525098,
+    "accuracy_std": 0.03654681897975728,
+    "balanced_accuracy_mean": 0.6684551404786702,
+    "balanced_accuracy_std": 0.03735217575533735,
+    "precision_macro_mean": 0.6756329056370913,
+    "precision_macro_std": 0.03856662156770861,
+    "recall_macro_mean": 0.6684551404786702,
+    "recall_macro_std": 0.03735217575533735,
+    "f1_macro_mean": 0.6675325653609948,
+    "f1_macro_std": 0.03746461502775532,
+    "roc_auc_mean": 0.7400701969411891,
+    "roc_auc_std": 0.049628871782981074,
+    "fpr_mean": 0.3993619631593777,
+    "fpr_std": 0.0875220014846216,
+    "fnr_mean": 0.26372775588328207,
+    "fnr_std": 0.07442877644960383,
+    "group_balanced_error_mean": 0.29568016718261947,
+    "group_balanced_error_std": 0.04606497303040487,
+    "pooled_confusion_matrix": [
+      [
+        655,
+        434
+      ],
+      [
+        341,
+        952
+      ]
+    ],
+    "pooled_true_negative": 655,
+    "pooled_false_positive": 434,
+    "pooled_false_negative": 341,
+    "pooled_true_positive": 952,
+    "threshold_mean": 0.4463333333333332
+  },
+  "runtime_seconds": 2795.1731026000016,
+  "thresholds": [
+    0.3799999999999999,
+    0.4999999999999999,
+    0.3499999999999999,
+    0.4849999999999999,
+    0.3799999999999999,
+    0.4999999999999999,
+    0.4699999999999999,
+    0.3149999999999999,
+    0.4999999999999999,
+    0.4449999999999999,
+    0.5549999999999999,
+    0.5149999999999999,
+    0.5249999999999999,
+    0.3599999999999999,
+    0.4149999999999999
+  ]
+}

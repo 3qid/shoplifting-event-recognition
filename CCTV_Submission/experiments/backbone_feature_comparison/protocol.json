@@ -1,0 +1,195 @@
+{
+  "protocol_version": "1.0",
+  "experiment": "backbone_feature_comparison",
+  "stage": "accuracy_improvement_stage_2",
+  "created_utc": "2026-11-05T09:47:43+00:00",
+  "status": "proposed_not_run",
+  "scope": {
+    "purpose": "Test whether a stronger frozen ImageNet backbone improves the corrected training-only OOF baseline under identical data, frames, pooling, classifier, and metric controls.",
+    "split_scope": "Corrected training folds first; clean validation confirmation only if the OOF gate passes.",
+    "test_policy": "No test video, feature, prediction, metric, or error table may be selected, read, extracted, predicted, or scored.",
+    "validation_policy": "Clean validation is not used unless the pre-registered OOF gate passes."
+  },
+  "hypothesis": "Frozen ResNet-50 mean+std features will improve pooled OOF macro F1 by at least 0.005 over the corrected ResNet-18 baseline without increasing group-balanced error by more than 0.005.",
+  "single_change": {
+    "from": "torchvision resnet18 IMAGENET1K_V1",
+    "to": "torchvision resnet50 IMAGENET1K_V1",
+    "unchanged": [
+      "same eight frozen frame indices per video",
+      "Resize(256, bilinear)",
+      "CenterCrop(224)",
+      "ToTensor and ImageNet normalization",
+      "mean and standard-deviation pooling over eight frame embeddings",
+      "StandardScaler plus LinearSVC(C=0.0001, class_weight=None)",
+      "zero decision threshold",
+      "corrected group-aware folds",
+      "macro F1 and group-balanced error definitions"
+    ]
+  },
+  "baseline_reference": {
+    "source": "experiments/near_duplicate_rebaseline/corrected_oof_predictions.csv",
+    "train_videos": 562,
+    "corrected_components": 189,
+    "accuracy": 0.702847,
+    "balanced_accuracy": 0.701735,
+    "macro_f1": 0.701257,
+    "group_balanced_error": 0.300260,
+    "false_positive": 80,
+    "false_negative": 87,
+    "errors": 167
+  },
+  "data": {
+    "training_folds": "experiments/near_duplicate_rebaseline/corrected_folds.csv",
+    "training_videos": 562,
+    "training_components": 189,
+    "clean_validation_membership": "experiments/near_duplicate_rebaseline/clean_validation.csv",
+    "clean_validation_videos": 111,
+    "clean_validation_groups": 38,
+    "labels": "data/annotations/labels.csv",
+    "raw_videos": "normal/ and shoplifting/",
+    "excluded": "All test paths and any artifact derived from the test split."
+  },
+  "feature_extraction": {
+    "backbone": "resnet50",
+    "weights": "IMAGENET1K_V1",
+    "weights_url": "https://download.pytorch.org/models/resnet50-0676ba61.pth",
+    "raw_feature_dim": 2048,
+    "feature_layer": "global average pool after layer4; fc replaced with Identity",
+    "frames_per_video": 8,
+    "frame_indices": "Reuse the exact eight frame_indices stored in each frozen per-video baseline cache.",
+    "decode": "OpenCV video decode; BGR to RGB",
+    "transform": "Resize(256, bilinear); CenterCrop(224); ToTensor; ImageNet normalization",
+    "normalization_mean": [0.485, 0.456, 0.406],
+    "normalization_std": [0.229, 0.224, 0.225],
+    "pooling": "element-wise mean and element-wise standard deviation over eight frame embeddings",
+    "output_dim": 4096,
+    "dtype": "float32",
+    "cache_directory": "experiments/backbone_feature_comparison/features",
+    "cache_key": "video_path + sample_hash + size_bytes + frame_indices + backbone weights + config hash",
+    "protected_cache_writes": false
+  },
+  "classifier": {
+    "pipeline": "StandardScaler + LinearSVC",
+    "params": {
+      "C": 0.0001,
+      "class_weight": null,
+      "dual": "auto",
+      "fit_intercept": true,
+      "intercept_scaling": 1,
+      "loss": "squared_hinge",
+      "max_iter": 50000,
+      "multi_class": "ovr",
+      "penalty": "l2",
+      "random_state": 42,
+      "tol": 0.0001,
+      "verbose": 0
+    },
+    "threshold": 0.0,
+    "hyperparameter_search": false
+  },
+  "folds": {
+    "definition": "Corrected training-only group-aware folds",
+    "n_splits": 5,
+    "source": "experiments/near_duplicate_rebaseline/corrected_folds.csv",
+    "scaler_fit": "Training partition of each fold only",
+    "classifier_fit": "Training partition of each fold only"
+  },
+  "metrics": {
+    "primary": "pooled OOF macro F1",
+    "secondary": [
+      "balanced accuracy",
+      "accuracy",
+      "group-balanced error rate",
+      "false positives",
+      "false negatives",
+      "errors",
+      "per-fold macro F1"
+    ],
+    "group_balanced_error": "Mean of per-component error rates over the 189 corrected components.",
+    "bootstrap": {
+      "method": "paired group-clustered percentile bootstrap",
+      "unit": "component_id",
+      "resamples": 10000,
+      "seed": 42
+    }
+  },
+  "oof_gate": {
+    "macro_f1_min": 0.706257,
+    "macro_f1_baseline": 0.701257,
+    "macro_f1_required_gain": 0.005,
+    "group_balanced_error_max": 0.305260,
+    "group_balanced_error_baseline": 0.300260,
+    "group_balanced_error_max_increase": 0.005,
+    "action_if_failed": "Stop; do not extract validation features; write a negative report."
+  },
+  "validation_confirmation": {
+    "enabled_only_if": "oof_gate passed",
+    "fit_data": "All 562 corrected training videos",
+    "validation_data": "111 clean validation videos from 38 groups",
+    "macro_f1_baseline": 0.783626,
+    "macro_f1_min": 0.788626,
+    "group_balanced_error_baseline": 0.199561,
+    "group_balanced_error_max": 0.204561,
+    "bootstrap_requirement": "95% paired group-clustered CI for delta macro F1 not entirely below zero",
+    "action_after": "Report confirmation or failure; stop; do not evaluate test."
+  },
+  "test_isolation": {
+    "test_rows_selected": 0,
+    "test_rows_read": 0,
+    "test_videos_opened": 0,
+    "test_features_extracted": 0,
+    "test_predictions_read": 0,
+    "test_metrics_read": 0,
+    "test_error_tables_read": 0
+  },
+  "protected_artifacts": [
+    "data/annotations/labels.csv",
+    "data/processed/splits.json",
+    "data/processed/features.npz",
+    "data/processed/features_index.csv",
+    "data/processed/features_manifest.json",
+    "data/processed/features_manifest.public.json",
+    "models/baseline_pipeline.joblib",
+    "models/model_metadata.json",
+    "reports/validation_results.json",
+    "reports/validation_report.md",
+    "reports/validation_predictions_selected.csv",
+    "reports/final_evaluation"
+  ],
+  "outputs": [
+    "experiments/backbone_feature_comparison/run_experiment.py",
+    "experiments/backbone_feature_comparison/features/",
+    "experiments/backbone_feature_comparison/features_manifest.json",
+    "experiments/backbone_feature_comparison/oof_predictions.csv",
+    "experiments/backbone_feature_comparison/oof_metrics.json",
+    "experiments/backbone_feature_comparison/group_bootstrap_differences.csv",
+    "experiments/backbone_feature_comparison/validation_predictions.csv",
+    "experiments/backbone_feature_comparison/validation_metrics.json",
+    "experiments/backbone_feature_comparison/integrity_checks.json",
+    "experiments/backbone_feature_comparison/report.md"
+  ],
+  "dependencies": {
+    "no_installs": true,
+    "download_required": true,
+    "download_artifact": "resnet50-0676ba61.pth",
+    "download_url": "https://download.pytorch.org/models/resnet50-0676ba61.pth",
+    "download_approval_required": true,
+    "run_with": "python -B experiments/backbone_feature_comparison/run_experiment.py"
+  },
+  "integrity": {
+    "hash_before_and_after": true,
+    "compare_expected_hashes": true,
+    "abort_on_mismatch": true,
+    "no_overwrite_existing_files": true,
+    "no_git_commands": true,
+    "no_src_train_py": true
+  },
+  "limitations": [
+    "ResNet-50 is still an ImageNet-frozen backbone and may not remove source/scene identity.",
+    "The clean validation subset is a restricted confirmation set, not a new independent test set.",
+    "The dataset is small and source groups are filename-derived proxies.",
+    "The experiment does not evaluate or modify the locked test result.",
+    "A download is required; no download has occurred yet."
+  ],
+  "protocol_sha256": "170f6caf6a01cbe038884ea599af5521291f58247ad93b763885e305ea2c51ba"
+}

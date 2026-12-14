@@ -1,0 +1,34 @@
+video_path,true_label,predicted_label,confidence,probability_shoplifting,source_group,duration_s,frame_count,frame_brightness,mixed_label_group,hypothesis
+normal/normal/main112_Trim2.mp4,Normal,Shoplifting,0.9484,0.9484,main112,3.033333333333333,91,0.3576,main112,mixed-label recording group suggests visually similar scenes
+normal/normal/main152_Trim1.mp4,Normal,Shoplifting,0.9895,0.9895,main152,3.966666666666667,119,0.3916,,"possible occlusion, camera angle, or ambiguous behaviour"
+normal/normal/main152_Trim2.mp4,Normal,Shoplifting,0.8447,0.8447,main152,3.733333333333333,112,0.4388,,"possible occlusion, camera angle, or ambiguous behaviour"
+normal/normal/main194_Trim4.mp4,Normal,Shoplifting,0.7771,0.7771,main194,3.933333333333333,118,0.362,main194,mixed-label recording group suggests visually similar scenes
+normal/normal/main194_Trim6.mp4,Normal,Shoplifting,0.9833,0.9833,main194,3.7,111,0.3511,main194,mixed-label recording group suggests visually similar scenes
+normal/normal/main194_Trim7.mp4,Normal,Shoplifting,0.9076,0.9076,main194,3.6666666666666665,110,0.3474,main194,mixed-label recording group suggests visually similar scenes; low brightness may hide product interaction
+normal/normal/main206_Trim5.mp4,Normal,Shoplifting,0.979,0.979,main206,3.5,105,0.4499,main206,mixed-label recording group suggests visually similar scenes
+normal/normal/main206_Trim6.mp4,Normal,Shoplifting,0.9941,0.9941,main206,3.7,111,0.4257,main206,mixed-label recording group suggests visually similar scenes
+normal/normal/main272_Trim5.mp4,Normal,Shoplifting,0.9235,0.9235,main272,3.9,117,0.3088,main272,mixed-label recording group suggests visually similar scenes; low brightness may hide product interaction
+normal/normal/main278_Trim1.mp4,Normal,Shoplifting,0.9359,0.9359,main278,3.966666666666667,119,0.3893,main278,mixed-label recording group suggests visually similar scenes
+normal/normal/main279_Trim2.mp4,Normal,Shoplifting,0.9415,0.9415,main279,3.3666666666666667,101,0.3586,main279,mixed-label recording group suggests visually similar scenes
+normal/normal/main282_Trim1.mp4,Normal,Shoplifting,0.933,0.933,main282,3.8333333333333335,115,0.5196,main282,mixed-label recording group suggests visually similar scenes
+normal/normal/main282_Trim2.mp4,Normal,Shoplifting,0.9668,0.9668,main282,3.8333333333333335,115,0.48,main282,mixed-label recording group suggests visually similar scenes
+normal/normal/main282_Trim3.mp4,Normal,Shoplifting,0.9795,0.9795,main282,3.566666666666667,107,0.4973,main282,mixed-label recording group suggests visually similar scenes
+normal/normal/main282_Trim5.mp4,Normal,Shoplifting,0.9867,0.9867,main282,3.8666666666666663,116,0.4308,main282,mixed-label recording group suggests visually similar scenes
+normal/normal/main282_Trim8.mp4,Normal,Shoplifting,0.9883,0.9883,main282,3.8333333333333335,115,0.4545,main282,mixed-label recording group suggests visually similar scenes
+normal/normal/main284_Trim2.mp4,Normal,Shoplifting,0.9979,0.9979,main284,3.7666666666666666,113,0.4204,main284,mixed-label recording group suggests visually similar scenes
+normal/normal/main284_Trim7.mp4,Normal,Shoplifting,0.9961,0.9961,main284,3.933333333333333,118,0.4546,main284,mixed-label recording group suggests visually similar scenes
+normal/normal/main75_Trim1.mp4,Normal,Shoplifting,0.9889,0.9889,main75,3.2,96,0.4421,,"possible occlusion, camera angle, or ambiguous behaviour"
+normal/normal/main77_Trim2.mp4,Normal,Shoplifting,0.9801,0.9801,main77,3.966666666666667,119,0.3967,,"possible occlusion, camera angle, or ambiguous behaviour"
+normal/normal/main77_Trim3d.mp4,Normal,Shoplifting,0.9956,0.9956,main77,3.8333333333333335,115,0.3911,,"possible occlusion, camera angle, or ambiguous behaviour"
+shoplifting/shoplifting/main107_Trim1.mp4,Shoplifting,Normal,0.5405,0.4595,main107,3.933333333333333,118,0.3993,main107,low confidence suggests ambiguous appearance; mixed-label recording group suggests visually similar scenes
+shoplifting/shoplifting/main107_Trim3.mp4,Shoplifting,Normal,0.6222,0.3778,main107,3.966666666666667,119,0.4001,main107,low confidence suggests ambiguous appearance; mixed-label recording group suggests visually similar scenes
+shoplifting/shoplifting/main107_Trim5.mp4,Shoplifting,Normal,0.9293,0.0707,main107,3.966666666666667,119,0.4435,main107,mixed-label recording group suggests visually similar scenes
+shoplifting/shoplifting/main107_Trim6.mp4,Shoplifting,Normal,0.813,0.187,main107,3.933333333333333,118,0.4365,main107,mixed-label recording group suggests visually similar scenes
+shoplifting/shoplifting/main116_Trim1.mp4,Shoplifting,Normal,0.8445,0.1555,main116,3.0,90,0.4197,,"possible occlusion, camera angle, or ambiguous behaviour"
+shoplifting/shoplifting/main130_Trim2.mp4,Shoplifting,Normal,0.959,0.041,main130,3.933333333333333,118,0.3626,main130,mixed-label recording group suggests visually similar scenes
+shoplifting/shoplifting/main149_Trim1.mp4,Shoplifting,Normal,0.9104,0.0896,main149,4.0,120,0.4392,,"possible occlusion, camera angle, or ambiguous behaviour"
+shoplifting/shoplifting/main193_Trim2.mp4,Shoplifting,Normal,0.9442,0.0558,main193,3.8666666666666663,116,0.4536,main193,mixed-label recording group suggests visually similar scenes
+shoplifting/shoplifting/main206_Trim3.mp4,Shoplifting,Normal,0.8907,0.1093,main206,3.933333333333333,118,0.4544,main206,mixed-label recording group suggests visually similar scenes
+shoplifting/shoplifting/main206_Trim4.mp4,Shoplifting,Normal,0.8684,0.1316,main206,3.966666666666667,119,0.4372,main206,mixed-label recording group suggests visually similar scenes
+shoplifting/shoplifting/main272_Trim4.mp4,Shoplifting,Normal,0.9896,0.0104,main272,3.933333333333333,118,0.3659,main272,mixed-label recording group suggests visually similar scenes
+shoplifting/shoplifting/main279_Trim1.mp4,Shoplifting,Normal,0.6038,0.6038,main279,3.733333333333333,112,0.3252,main279,low confidence suggests ambiguous appearance; mixed-label recording group suggests visually similar scenes; low brightness may hide product interaction

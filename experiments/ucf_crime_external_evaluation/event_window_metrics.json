@@ -1,0 +1,23 @@
+{
+  "n_annotated_shoplifting_videos": 21,
+  "event_window_recall": 0.47619047619047616,
+  "mean_decision_score": -0.034301598993064515,
+  "median_decision_score": -0.12646051649041876,
+  "whole_video_recall_same_21": 0.09523809523809523,
+  "paired_outcomes": {
+    "both_correct": 2,
+    "event_only_correct": 8,
+    "whole_only_correct": 0,
+    "both_wrong": 11
+  },
+  "normal_event_windows_available": 0,
+  "metrics_not_computed": [
+    "accuracy",
+    "balanced_accuracy",
+    "macro F1",
+    "false positives",
+    "false positive rate"
+  ],
+  "reason": "Temporal annotations contain anomaly intervals for shoplifting test videos and -1 for all normal test videos; no annotated normal event windows exist, so a two-class event-window evaluation would require invented windows.",
+  "preprocessing_difference": "Same ResNet-18, transforms, pooling, scaler, classifier, threshold and 8-frame count as the frozen baseline; only the sampling interval changes from the full video to the annotated first event window."
+}

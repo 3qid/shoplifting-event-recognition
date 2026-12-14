@@ -1,0 +1,97 @@
+{
+  "experiment": "E1a",
+  "n_predictions": 2382,
+  "n_videos": 794,
+  "errors": 772,
+  "error_rate": 0.3240973971452561,
+  "false_positives": 426,
+  "false_negatives": 346,
+  "high_confidence_errors": 98,
+  "high_confidence_error_fraction": 0.12694300518134716,
+  "mixed_group_error_rate": 0.4105902777777778,
+  "single_group_error_rate": 0.24308943089430896,
+  "mixed_group_count": 91,
+  "single_group_count": 177,
+  "worst_groups": [
+    {
+      "group": "main124",
+      "n_videos": 6,
+      "errors": 6,
+      "error_rate": 1.0,
+      "n_labels": 1,
+      "label_mix": "single"
+    },
+    {
+      "group": "main154",
+      "n_videos": 6,
+      "errors": 6,
+      "error_rate": 1.0,
+      "n_labels": 2,
+      "label_mix": "mixed"
+    },
+    {
+      "group": "main165",
+      "n_videos": 6,
+      "errors": 6,
+      "error_rate": 1.0,
+      "n_labels": 1,
+      "label_mix": "single"
+    },
+    {
+      "group": "main294",
+      "n_videos": 6,
+      "errors": 6,
+      "error_rate": 1.0,
+      "n_labels": 1,
+      "label_mix": "single"
+    },
+    {
+      "group": "main118",
+      "n_videos": 3,
+      "errors": 3,
+      "error_rate": 1.0,
+      "n_labels": 1,
+      "label_mix": "single"
+    },
+    {
+      "group": "main120",
+      "n_videos": 3,
+      "errors": 3,
+      "error_rate": 1.0,
+      "n_labels": 1,
+      "label_mix": "single"
+    },
+    {
+      "group": "main128",
+      "n_videos": 3,
+      "errors": 3,
+      "error_rate": 1.0,
+      "n_labels": 1,
+      "label_mix": "single"
+    },
+    {
+      "group": "main158",
+      "n_videos": 3,
+      "errors": 3,
+      "error_rate": 1.0,
+      "n_labels": 1,
+      "label_mix": "single"
+    },
+    {
+      "group": "main333",
+      "n_videos": 3,
+      "errors": 3,
+      "error_rate": 1.0,
+      "n_labels": 1,
+      "label_mix": "single"
+    },
+    {
+      "group": "main84",
+      "n_videos": 3,
+      "errors": 3,
+      "error_rate": 1.0,
+      "n_labels": 1,
+      "label_mix": "single"
+    }
+  ]
+}

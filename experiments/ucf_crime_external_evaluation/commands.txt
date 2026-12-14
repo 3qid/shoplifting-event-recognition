@@ -1,0 +1,2 @@
+python -m py_compile "experiments\ucf_crime_external_evaluation\run_external_evaluation.py"
+python "experiments\ucf_crime_external_evaluation\run_external_evaluation.py"

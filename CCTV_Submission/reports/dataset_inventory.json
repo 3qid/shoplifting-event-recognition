@@ -1,0 +1,509 @@
+{
+  "report_version": 1,
+  "generated_utc": "2026-11-02T05:18:45+00:00",
+  "project_root": ".",
+  "dataset": {
+    "title": "Development of Dataset for Detection of Various Events",
+    "doi": "https://doi.org/10.5281/zenodo.10149996",
+    "label_source": "Zenodo_dataset",
+    "label_type": "video-level source-folder labels (not independently verified)"
+  },
+  "published_counts": {
+    "Normal": 360,
+    "Shoplifting": 460,
+    "Total": 790
+  },
+  "actual_counts": {
+    "Normal": 363,
+    "Shoplifting": 431,
+    "Total": 794
+  },
+  "difference_from_published": {
+    "Normal": 3,
+    "Shoplifting": -29,
+    "Total": 4
+  },
+  "file_inventory": {
+    "per_class": {
+      "Normal": {
+        "total_files": 363,
+        "by_extension": {
+          ".mp4": 363
+        }
+      },
+      "Shoplifting": {
+        "total_files": 437,
+        "by_extension": {
+          ".mp4": 431,
+          ".png": 6
+        }
+      }
+    },
+    "non_video_files": [
+      {
+        "path": "shoplifting/shoplifting/Picture1.png",
+        "extension": ".png",
+        "size_bytes": 508139
+      },
+      {
+        "path": "shoplifting/shoplifting/Picture2.png",
+        "extension": ".png",
+        "size_bytes": 594975
+      },
+      {
+        "path": "shoplifting/shoplifting/Picture3.png",
+        "extension": ".png",
+        "size_bytes": 532444
+      },
+      {
+        "path": "shoplifting/shoplifting/Picture4.png",
+        "extension": ".png",
+        "size_bytes": 519964
+      },
+      {
+        "path": "shoplifting/shoplifting/Picture5.png",
+        "extension": ".png",
+        "size_bytes": 479111
+      },
+      {
+        "path": "shoplifting/shoplifting/Picture6.png",
+        "extension": ".png",
+        "size_bytes": 493765
+      }
+    ]
+  },
+  "videos": {
+    "total": 794,
+    "readable": 794,
+    "unreadable": 0,
+    "unreadable_list": [],
+    "warnings": [],
+    "duration_s": {
+      "count": 794,
+      "min": 2.533333333333333,
+      "max": 21.051229098660983,
+      "mean": 3.8477975177565003,
+      "median": 3.9
+    },
+    "resolutions": [
+      {
+        "width": 640,
+        "height": 352,
+        "count": 794
+      }
+    ]
+  },
+  "groups": {
+    "definition": "main<ID> extracted from the clip filename",
+    "unique_groups": 268,
+    "video_count_distribution": {
+      "1": 68,
+      "2": 79,
+      "3": 40,
+      "4": 24,
+      "5": 28,
+      "6": 9,
+      "7": 9,
+      "8": 7,
+      "9": 2,
+      "10": 1,
+      "11": 1
+    },
+    "mixed_label_group_count": 91,
+    "videos_in_mixed_label_groups": 384,
+    "mixed_label_groups": {
+      "main100": {
+        "Normal": 2,
+        "Shoplifting": 2
+      },
+      "main106": {
+        "Normal": 1,
+        "Shoplifting": 2
+      },
+      "main107": {
+        "Normal": 2,
+        "Shoplifting": 4
+      },
+      "main109": {
+        "Normal": 1,
+        "Shoplifting": 1
+      },
+      "main111": {
+        "Normal": 2,
+        "Shoplifting": 3
+      },
+      "main112": {
+        "Normal": 1,
+        "Shoplifting": 3
+      },
+      "main113": {
+        "Normal": 1,
+        "Shoplifting": 2
+      },
+      "main114": {
+        "Normal": 1,
+        "Shoplifting": 1
+      },
+      "main115": {
+        "Normal": 1,
+        "Shoplifting": 2
+      },
+      "main126": {
+        "Normal": 1,
+        "Shoplifting": 3
+      },
+      "main127": {
+        "Normal": 2,
+        "Shoplifting": 1
+      },
+      "main129": {
+        "Normal": 1,
+        "Shoplifting": 1
+      },
+      "main130": {
+        "Normal": 1,
+        "Shoplifting": 1
+      },
+      "main132": {
+        "Normal": 2,
+        "Shoplifting": 3
+      },
+      "main134": {
+        "Normal": 1,
+        "Shoplifting": 1
+      },
+      "main144": {
+        "Normal": 4,
+        "Shoplifting": 1
+      },
+      "main145": {
+        "Normal": 5,
+        "Shoplifting": 2
+      },
+      "main148": {
+        "Normal": 1,
+        "Shoplifting": 1
+      },
+      "main150": {
+        "Normal": 2,
+        "Shoplifting": 1
+      },
+      "main154": {
+        "Normal": 1,
+        "Shoplifting": 1
+      },
+      "main155": {
+        "Normal": 1,
+        "Shoplifting": 1
+      },
+      "main156": {
+        "Normal": 1,
+        "Shoplifting": 1
+      },
+      "main166": {
+        "Normal": 1,
+        "Shoplifting": 1
+      },
+      "main169": {
+        "Normal": 2,
+        "Shoplifting": 1
+      },
+      "main177": {
+        "Normal": 1,
+        "Shoplifting": 1
+      },
+      "main181": {
+        "Normal": 1,
+        "Shoplifting": 1
+      },
+      "main182": {
+        "Normal": 1,
+        "Shoplifting": 1
+      },
+      "main183": {
+        "Normal": 6,
+        "Shoplifting": 2
+      },
+      "main184": {
+        "Normal": 9,
+        "Shoplifting": 1
+      },
+      "main185": {
+        "Normal": 2,
+        "Shoplifting": 2
+      },
+      "main186": {
+        "Normal": 4,
+        "Shoplifting": 1
+      },
+      "main187": {
+        "Normal": 1,
+        "Shoplifting": 1
+      },
+      "main188": {
+        "Normal": 3,
+        "Shoplifting": 2
+      },
+      "main189": {
+        "Normal": 4,
+        "Shoplifting": 1
+      },
+      "main191": {
+        "Normal": 4,
+        "Shoplifting": 1
+      },
+      "main192": {
+        "Normal": 4,
+        "Shoplifting": 2
+      },
+      "main193": {
+        "Normal": 2,
+        "Shoplifting": 1
+      },
+      "main194": {
+        "Normal": 6,
+        "Shoplifting": 2
+      },
+      "main195": {
+        "Normal": 3,
+        "Shoplifting": 3
+      },
+      "main196": {
+        "Normal": 6,
+        "Shoplifting": 2
+      },
+      "main197": {
+        "Normal": 5,
+        "Shoplifting": 3
+      },
+      "main198": {
+        "Normal": 3,
+        "Shoplifting": 2
+      },
+      "main199": {
+        "Normal": 3,
+        "Shoplifting": 2
+      },
+      "main200": {
+        "Normal": 3,
+        "Shoplifting": 2
+      },
+      "main201": {
+        "Normal": 1,
+        "Shoplifting": 3
+      },
+      "main202": {
+        "Normal": 4,
+        "Shoplifting": 3
+      },
+      "main203": {
+        "Normal": 5,
+        "Shoplifting": 4
+      },
+      "main204": {
+        "Normal": 3,
+        "Shoplifting": 2
+      },
+      "main206": {
+        "Normal": 4,
+        "Shoplifting": 4
+      },
+      "main207": {
+        "Normal": 1,
+        "Shoplifting": 2
+      },
+      "main208": {
+        "Normal": 3,
+        "Shoplifting": 3
+      },
+      "main219": {
+        "Normal": 3,
+        "Shoplifting": 3
+      },
+      "main220": {
+        "Normal": 1,
+        "Shoplifting": 5
+      },
+      "main222": {
+        "Normal": 1,
+        "Shoplifting": 3
+      },
+      "main223": {
+        "Normal": 3,
+        "Shoplifting": 1
+      },
+      "main226": {
+        "Normal": 2,
+        "Shoplifting": 2
+      },
+      "main229": {
+        "Normal": 1,
+        "Shoplifting": 1
+      },
+      "main231": {
+        "Normal": 1,
+        "Shoplifting": 1
+      },
+      "main233": {
+        "Normal": 1,
+        "Shoplifting": 1
+      },
+      "main236": {
+        "Normal": 1,
+        "Shoplifting": 2
+      },
+      "main238": {
+        "Normal": 2,
+        "Shoplifting": 2
+      },
+      "main240": {
+        "Normal": 1,
+        "Shoplifting": 3
+      },
+      "main241": {
+        "Normal": 1,
+        "Shoplifting": 3
+      },
+      "main245": {
+        "Normal": 1,
+        "Shoplifting": 4
+      },
+      "main246": {
+        "Normal": 3,
+        "Shoplifting": 1
+      },
+      "main249": {
+        "Normal": 2,
+        "Shoplifting": 4
+      },
+      "main254": {
+        "Normal": 1,
+        "Shoplifting": 1
+      },
+      "main257": {
+        "Normal": 1,
+        "Shoplifting": 1
+      },
+      "main258": {
+        "Normal": 2,
+        "Shoplifting": 3
+      },
+      "main259": {
+        "Normal": 1,
+        "Shoplifting": 2
+      },
+      "main261": {
+        "Normal": 1,
+        "Shoplifting": 1
+      },
+      "main262": {
+        "Normal": 1,
+        "Shoplifting": 1
+      },
+      "main263": {
+        "Normal": 1,
+        "Shoplifting": 1
+      },
+      "main264": {
+        "Normal": 2,
+        "Shoplifting": 1
+      },
+      "main270": {
+        "Normal": 1,
+        "Shoplifting": 2
+      },
+      "main271": {
+        "Normal": 1,
+        "Shoplifting": 1
+      },
+      "main272": {
+        "Normal": 3,
+        "Shoplifting": 2
+      },
+      "main273": {
+        "Normal": 3,
+        "Shoplifting": 3
+      },
+      "main276": {
+        "Normal": 2,
+        "Shoplifting": 1
+      },
+      "main278": {
+        "Normal": 1,
+        "Shoplifting": 1
+      },
+      "main279": {
+        "Normal": 2,
+        "Shoplifting": 2
+      },
+      "main282": {
+        "Normal": 5,
+        "Shoplifting": 6
+      },
+      "main283": {
+        "Normal": 3,
+        "Shoplifting": 4
+      },
+      "main284": {
+        "Normal": 2,
+        "Shoplifting": 6
+      },
+      "main285": {
+        "Normal": 1,
+        "Shoplifting": 2
+      },
+      "main286": {
+        "Normal": 2,
+        "Shoplifting": 7
+      },
+      "main287": {
+        "Normal": 2,
+        "Shoplifting": 3
+      },
+      "main83": {
+        "Normal": 1,
+        "Shoplifting": 1
+      },
+      "main85": {
+        "Normal": 1,
+        "Shoplifting": 2
+      },
+      "main93": {
+        "Normal": 1,
+        "Shoplifting": 1
+      },
+      "main96": {
+        "Normal": 1,
+        "Shoplifting": 3
+      }
+    }
+  },
+  "duplicates": {
+    "duplicate_basenames": {},
+    "same_size_groups": {
+      "1067023": [
+        "normal/normal/main264_Trim2.mp4",
+        "shoplifting/shoplifting/main338_Trim5.mp4"
+      ]
+    },
+    "exact_duplicates": [],
+    "sample_hash_groups": {}
+  },
+  "environment": {
+    "python": "3.13.13",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "packages": {
+      "numpy": "2.4.6",
+      "pandas": "3.0.3",
+      "scikit-learn": "1.8.0",
+      "opencv-python-headless": "4.14.0.94",
+      "torch": "2.12.0",
+      "torchvision": "0.27.0",
+      "pillow": "12.2.0",
+      "matplotlib": "3.10.9",
+      "streamlit": "1.66.1",
+      "pytest": "9.2.0"
+    },
+    "opencv_runtime": "4.14.0"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "ablation_clips": [
+    1,
+    2,
+    4,
+    6
+  ],
+  "config_hash": "95cc9292c098973d4683f842ba6dde5f5bee422303c7e8e2ff6b80a7d8a9901e",
+  "created_utc": "2026-11-05T13:03:48Z",
+  "cuda_available": false,
+  "default_clips": 4,
+  "device": "cpu",
+  "device_count": 0,
+  "frames_per_clip": 16,
+  "model": "MCG-NJU/videomae-base-finetuned-kinetics",
+  "numpy_version": "2.4.6",
+  "opencv_version": "unknown",
+  "output_dir": "C:\\Users\\Hamda\\OneDrive\\Attachments\\Desktop\\recognition\\experiments\\videomae_experiment",
+  "pandas_version": "3.0.3",
+  "patched_qkv_bias_layers": 12,
+  "platform": "Windows-11-10.0.26200-SP0",
+  "project_root": "C:\\Users\\Hamda\\OneDrive\\Attachments\\Desktop\\recognition",
+  "python_version": "3.13.13",
+  "revision": "main",
+  "sklearn_version": "1.8.0",
+  "test_set_evaluated": false,
+  "torch_version": "2.12.0",
+  "transformers_version": "5.10.2",
+  "validation_policy": "clean validation evaluated at most once, only after OOF gate passes"
+}

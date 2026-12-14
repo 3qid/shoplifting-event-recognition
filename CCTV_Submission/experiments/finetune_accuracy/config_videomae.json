@@ -1,0 +1,46 @@
+{
+  "protocol_name": "finetune_videomae_accuracy_v1",
+  "seed": 42,
+  "data": {
+    "frames_per_video": 16,
+    "frame_size": 224,
+    "resize_size": 256
+  },
+  "training": {
+    "epochs": 50,
+    "patience": 12,
+    "batch_size": 4,
+    "gradient_accumulation": 2,
+    "lr_backbone": 0.00001,
+    "lr_head": 0.0001,
+    "weight_decay": 0.0001,
+    "label_smoothing": 0.1,
+    "color_jitter": 0.12,
+    "random_erasing_prob": 0.2,
+    "warmup_epochs": 3,
+    "mixup_alpha": 0.1,
+    "class_weighted": true,
+    "max_grad_norm": 1.0,
+    "tta": true
+  },
+  "search": {
+    "configs": [
+      {
+        "name": "vmae_top4_16f",
+        "unfreeze_layers": 4,
+        "classifier_dropout": 0.1,
+        "lr_backbone": 0.00001
+      },
+      {
+        "name": "vmae_top6_16f",
+        "unfreeze_layers": 6,
+        "classifier_dropout": 0.1,
+        "lr_backbone": 0.00001
+      }
+    ]
+  },
+  "final": {
+    "seeds": [0, 1],
+    "test_evaluation_enabled": true
+  }
+}

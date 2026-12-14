@@ -1,0 +1,39 @@
+{
+  "R1": {
+    "feature": "resnet50_32f_c77883d3ab85d0b2.npz",
+    "head": "lstm",
+    "pooling": "attention",
+    "source": "Ansari & Singh 2023 single-stream style"
+  },
+  "R2": {
+    "feature": "inceptionv3_32f_8fefa6c96dc4e3d3.npz",
+    "head": "bilstm",
+    "pooling": "attention",
+    "source": "Muneer et al. 2023 InceptionV3 + BiLSTM style"
+  },
+  "R3": {
+    "feature": "resnet50_32f_c77883d3ab85d0b2.npz",
+    "motion_feature": "motion_resnet50_farneback_b908e38a1873f15b.npz",
+    "head": "lstm",
+    "pooling": "attention",
+    "source": "Ansari & Singh 2022 dual-stream style"
+  },
+  "R4": {
+    "feature": "resnet50_32f_c77883d3ab85d0b2.npz",
+    "head": "mean_linear",
+    "pooling": "mean",
+    "source": "Muneer et al. 2023 2D-CNN + linear baseline style"
+  },
+  "R5": {
+    "feature": "r2plus1d_16f_ebfe20243d368298.npz",
+    "head": "mean_mlp",
+    "pooling": "mean",
+    "source": "Muneer et al. 2023 3D-CNN baseline style"
+  },
+  "R6": {
+    "feature": "mobilenetv3_32f_0777f7208798619d.npz",
+    "head": "gru",
+    "pooling": "attention",
+    "source": "Kirichenko et al. 2022 CNN + GRU style"
+  }
+}

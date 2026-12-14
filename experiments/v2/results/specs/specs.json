@@ -1,0 +1,88 @@
+{
+  "B0": {
+    "feature": "resnet50_32f_c77883d3ab85d0b2.npz",
+    "transform": "raw",
+    "weighting": "balanced",
+    "notes": "baseline ResNet50-32f GRU with v1 augmentation, re-run under v2 folds"
+  },
+  "E1a": {
+    "feature": "resnet50_32f_c77883d3ab85d0b2.npz",
+    "transform": "center",
+    "weighting": "balanced",
+    "notes": "per-video temporal mean subtraction only"
+  },
+  "E1b": {
+    "feature": "resnet50_32f_c77883d3ab85d0b2.npz",
+    "transform": "diff",
+    "weighting": "balanced",
+    "notes": "adjacent temporal differences only"
+  },
+  "E1c": {
+    "feature": "resnet50_32f_c77883d3ab85d0b2.npz",
+    "transform": "center_diff",
+    "weighting": "balanced",
+    "notes": "concatenation of centered features and temporal differences"
+  },
+  "E2_videomae": {
+    "feature": "videomae_k4_v2.npz",
+    "transform": "raw",
+    "weighting": "balanced",
+    "notes": "VideoMAE Kinetics clip features with GRU head"
+  },
+  "E2_videomae_center": {
+    "feature": "videomae_k4_v2.npz",
+    "transform": "center",
+    "weighting": "balanced",
+    "notes": "VideoMAE clip features with per-video mean subtraction"
+  },
+  "E2_clip": {
+    "feature": "clip16_v2.npz",
+    "transform": "raw",
+    "weighting": "balanced",
+    "notes": "CLIP ViT-B/16 frame features with GRU head"
+  },
+  "E2_clip_center": {
+    "feature": "clip16_v2.npz",
+    "transform": "center",
+    "weighting": "balanced",
+    "notes": "CLIP frame features with per-video mean subtraction"
+  },
+  "E3_person": {
+    "feature": "person_clip16_v2.npz",
+    "transform": "raw",
+    "weighting": "balanced",
+    "notes": "YOLO person-crop CLIP frame features"
+  },
+  "E3_person_center": {
+    "feature": "person_clip16_v2.npz",
+    "transform": "center",
+    "weighting": "balanced",
+    "notes": "YOLO person-crop CLIP features, centered"
+  },
+  "E5_ensemble": {
+    "feature": "ensemble",
+    "transform": "ensemble",
+    "weighting": "n/a",
+    "members": [
+      "B0",
+      "E1a",
+      "E1b",
+      "E1c"
+    ],
+    "notes": "Probability average over completed members; fold threshold is the mean of member inner-OOF thresholds"
+  },
+  "E4_E1b_gb": {
+    "feature": "resnet50_32f_c77883d3ab85d0b2.npz",
+    "transform": "diff",
+    "weighting": "group_balanced",
+    "notes": "group-robust variant of E1b with group_balanced",
+    "base_experiment": "E1b"
+  },
+  "E4_E1b_gd": {
+    "feature": "resnet50_32f_c77883d3ab85d0b2.npz",
+    "transform": "diff",
+    "weighting": "groupdro",
+    "notes": "group-robust variant of E1b with groupdro",
+    "base_experiment": "E1b"
+  }
+}

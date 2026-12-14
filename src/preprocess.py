@@ -95,6 +95,11 @@ def json_safe(value):
     return value
 
 
+def _base_version(name: str) -> str:
+    """Return the public package version without a local CUDA build suffix."""
+    return metadata.version(name).split("+", 1)[0]
+
+
 def extraction_config() -> dict:
     return {
         "cache_schema_version": CACHE_SCHEMA_VERSION,
@@ -110,8 +115,8 @@ def extraction_config() -> dict:
         "normalisation_std": list(IMAGENET_STD),
         "pooling": "mean + standard deviation",
         "feature_dim": FEATURE_DIM,
-        "torch_version": metadata.version("torch"),
-        "torchvision_version": metadata.version("torchvision"),
+        "torch_version": _base_version("torch"),
+        "torchvision_version": _base_version("torchvision"),
     }
 
 

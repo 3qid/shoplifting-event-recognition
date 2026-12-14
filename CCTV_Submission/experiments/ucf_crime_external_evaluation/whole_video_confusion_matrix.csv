@@ -1,0 +1,3 @@
+true_label,predicted_Normal,predicted_Shoplifting
+Normal,9,12
+Shoplifting,19,2

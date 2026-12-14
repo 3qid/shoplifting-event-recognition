@@ -1,0 +1,120 @@
+{
+  "cache": {
+    "config_hash": "52f695ff6f8d040fd6ffb89760de1771624001354455f1c9f0da9790dea14cfc",
+    "directory": "experiments/temporal_difference/cache/train",
+    "files": 562,
+    "sha256": "11af6052f78a7b308ad08d7dbbb7b41acfa618b94baee7a7b6b69aa0f3b002e1"
+  },
+  "created_utc": "2026-11-04T18:30:08+00:00",
+  "dataset": {
+    "class_counts": {
+      "Normal": 257,
+      "Shoplifting": 305
+    },
+    "groups": 189,
+    "source_groups": 193,
+    "split": "train",
+    "videos": 562
+  },
+  "device": "cpu",
+  "experiment": "temporal_difference",
+  "feature_config": {
+    "adjacent_pairs": 7,
+    "candidate_dim": 1030,
+    "candidate_join": "concat(pooled_mean_std_1024, temporal_6)",
+    "config_version": 1,
+    "cosine": "dot(L2(frame_i), L2(frame_i+1)) for i=0..6",
+    "embedding_dim": 512,
+    "embedding_normalization": "per-frame L2",
+    "feature_layer": "global average pool after layer4 (fc replaced with Identity)",
+    "frame_sampling": "evenly_spaced_indices over decoded frame count, ascending",
+    "frame_size": 224,
+    "frame_source": "existing eight evenly spaced frames from the frozen Phase 3 cache",
+    "frames_per_video": 8,
+    "model": "resnet18",
+    "normalisation_mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "normalisation_std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "pooled_dim": 1024,
+    "resize_size": 256,
+    "slope": "ordinary least squares slope against adjacent-step index 0..6",
+    "statistics": [
+      "mean",
+      "std",
+      "min",
+      "max",
+      "median",
+      "slope"
+    ],
+    "std_ddof": 0,
+    "temporal_dim": 6,
+    "temporal_output_order": [
+      "cos_mean",
+      "cos_std",
+      "cos_min",
+      "cos_max",
+      "cos_median",
+      "cos_slope"
+    ],
+    "transform": "Resize(256, bilinear); CenterCrop(224); ToTensor; ImageNet Normalize",
+    "weights": "IMAGENET1K_V1"
+  },
+  "feature_config_hash": "52f695ff6f8d040fd6ffb89760de1771624001354455f1c9f0da9790dea14cfc",
+  "isolation": {
+    "test_cache_files_loaded": 0,
+    "test_error_tables_read": 0,
+    "test_metrics_read": 0,
+    "test_predictions_read": 0,
+    "test_videos_opened": 0,
+    "train_videos_opened": 562,
+    "validation_features_extracted": 0,
+    "validation_videos_opened": 0
+  },
+  "model_info": {
+    "device": "cpu",
+    "feature_layer": "global average pool after layer4 (fc replaced with Identity)",
+    "official_transforms": "ImageClassification(\n    crop_size=[224]\n    resize_size=[256]\n    mean=[0.485, 0.456, 0.406]\n    std=[0.229, 0.224, 0.225]\n    interpolation=InterpolationMode.BILINEAR\n)",
+    "probe_shape": [
+      1,
+      512
+    ],
+    "raw_feature_dim": 512,
+    "weights_enum": "IMAGENET1K_V1",
+    "weights_url": "https://download.pytorch.org/models/resnet18-f37072fd.pth"
+  },
+  "outputs": {
+    "frame_embeddings": {
+      "path": "experiments/temporal_difference/frame_embeddings_train.npz",
+      "sha256": "31c3d5ed95eaaefe79e60c2a5ccf0a6d4794e270f306889697af40f199e57ebc",
+      "shape": [
+        562,
+        8,
+        512
+      ]
+    },
+    "temporal_features": {
+      "path": "experiments/temporal_difference/temporal_features_train.npz",
+      "sha256": "ba99f08c0d6173d68fad80204fe5b029ddc7999be4c431765aba1966484260b7",
+      "shape": [
+        562,
+        1030
+      ]
+    }
+  },
+  "protocol_sha256": "61f5a9442f87bcb8e8d017f713fb151e4e965a99f8297e047f3eedd7299941f0",
+  "stage": "stage_1_extraction",
+  "verification": {
+    "cache_reused": 562,
+    "failures": [],
+    "frame_indices_matched_to_frozen_pooled_cache": 562,
+    "pooled_reconstruction_max_abs_diff": 9.5367431640625e-07,
+    "pooled_reconstruction_tolerance": 1e-05
+  }
+}

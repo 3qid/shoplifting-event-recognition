@@ -1,0 +1,1240 @@
+{
+  "phase": 4,
+  "created_utc": "2026-11-02T06:21:22+00:00",
+  "model_version": "baseline-linsvc_c0p0001-20261102T062122Z",
+  "selection": {
+    "primary_metric": "validation macro F1",
+    "tie_breakers": [
+      "lower false-positive rate (Normal predicted as Shoplifting)",
+      "higher balanced accuracy",
+      "earlier candidate order"
+    ],
+    "selected_candidate": "linsvc_c0.0001",
+    "selected_order": 10,
+    "selected_metrics": {
+      "accuracy": 0.7807017543859649,
+      "balanced_accuracy": 0.7844292803970223,
+      "precision_macro": 0.7825885978428351,
+      "recall_macro": 0.7844292803970223,
+      "f1_macro": 0.7805497805497805,
+      "precision_weighted": 0.7873057064850106,
+      "recall_weighted": 0.7807017543859649,
+      "f1_weighted": 0.7810563600037284,
+      "confusion_matrix": [
+        [
+          43,
+          9
+        ],
+        [
+          16,
+          46
+        ]
+      ],
+      "true_negative": 43,
+      "false_positive": 9,
+      "false_negative": 16,
+      "true_positive": 46,
+      "false_positive_rate": 0.17307692307692307,
+      "false_negative_rate": 0.25806451612903225,
+      "specificity": 0.8269230769230769,
+      "per_class": {
+        "Normal": {
+          "precision": 0.7288135593220338,
+          "recall": 0.8269230769230769,
+          "f1": 0.7747747747747747,
+          "support": 52,
+          "classification_report": {
+            "precision": 0.7288135593220338,
+            "recall": 0.8269230769230769,
+            "f1-score": 0.7747747747747747,
+            "support": 52.0
+          }
+        },
+        "Shoplifting": {
+          "precision": 0.8363636363636363,
+          "recall": 0.7419354838709677,
+          "f1": 0.7863247863247863,
+          "support": 62,
+          "classification_report": {
+            "precision": 0.8363636363636363,
+            "recall": 0.7419354838709677,
+            "f1-score": 0.7863247863247863,
+            "support": 62.0
+          }
+        }
+      }
+    },
+    "test_set_used": false,
+    "rationale": "Macro F1 balances precision and recall across both classes. The false-positive rate tie-breaker reflects the operational cost of flagging normal behaviour as shoplifting. Selection used only the 114-video validation split; no test metric was computed."
+  },
+  "data_check": {
+    "features_npz": "data/processed/features.npz",
+    "features_sha256": "eae1f2cfa99b5a8276f25ff286af13a53e6269fc275095819c57ca2b7dab5753",
+    "feature_config_hash": "f87b4d5d2873e9c5d6a3b27eb01b9cf845eea23301476791621b7b7faa4438c6",
+    "labels_csv": "data/annotations/labels.csv",
+    "labels_sha256": "e61d4f036d0ecec9c8d421030d40a0b399a0d11ad9ff6ed9b14d2565e17449b4",
+    "splits_json": "data/processed/splits.json",
+    "n_videos": 794,
+    "n_features": 1024,
+    "all_features_finite": true,
+    "paths_unique": true,
+    "labels_match_labels_csv": true,
+    "splits_match_splits_json": true,
+    "groups_match_labels_csv": true,
+    "class_counts": {
+      "Normal": 363,
+      "Shoplifting": 431
+    },
+    "split_counts": {
+      "train": 562,
+      "validation": 114,
+      "test": 118
+    },
+    "split_class_counts": {
+      "train": {
+        "Normal": 257,
+        "Shoplifting": 305
+      },
+      "validation": {
+        "Normal": 52,
+        "Shoplifting": 62
+      },
+      "test": {
+        "Normal": 54,
+        "Shoplifting": 64
+      }
+    },
+    "path_overlap": {
+      "train_vs_validation": 0,
+      "train_vs_test": 0,
+      "validation_vs_test": 0
+    },
+    "group_overlap": {
+      "train_vs_validation": 0,
+      "train_vs_test": 0,
+      "validation_vs_test": 0
+    },
+    "test_set_locked": true,
+    "test_rows_used_for_training_or_selection": 0,
+    "verified_utc": "2026-11-02T06:21:21+00:00"
+  },
+  "candidate_count": 16,
+  "random_seed": 42,
+  "package_versions": {
+    "scikit-learn": "1.8.0",
+    "numpy": "2.4.6",
+    "pandas": "3.0.3",
+    "joblib": "1.5.3",
+    "matplotlib": "3.10.9",
+    "torch": "2.12.0",
+    "torchvision": "0.27.0",
+    "pytest": "9.2.0"
+  },
+  "test_set_locked": true,
+  "test_metrics_computed": false,
+  "candidates": [
+    {
+      "name": "logreg_c0.0001",
+      "order": 0,
+      "family": "logistic_regression",
+      "score_type": "predict_proba",
+      "params": {
+        "C": 0.0001,
+        "class_weight": null,
+        "solver": "lbfgs",
+        "max_iter": 5000
+      },
+      "fit_seconds": 0.0181,
+      "warnings": [],
+      "metrics": {
+        "accuracy": 0.7368421052631579,
+        "balanced_accuracy": 0.7270471464019852,
+        "precision_macro": 0.7420634920634921,
+        "recall_macro": 0.7270471464019852,
+        "f1_macro": 0.728485233407431,
+        "precision_weighted": 0.7403230297967139,
+        "recall_weighted": 0.7368421052631579,
+        "f1_weighted": 0.7326636693352945,
+        "confusion_matrix": [
+          [
+            32,
+            20
+          ],
+          [
+            10,
+            52
+          ]
+        ],
+        "true_negative": 32,
+        "false_positive": 20,
+        "false_negative": 10,
+        "true_positive": 52,
+        "false_positive_rate": 0.38461538461538464,
+        "false_negative_rate": 0.16129032258064516,
+        "specificity": 0.6153846153846154,
+        "per_class": {
+          "Normal": {
+            "precision": 0.7619047619047619,
+            "recall": 0.6153846153846154,
+            "f1": 0.6808510638297872,
+            "support": 52,
+            "classification_report": {
+              "precision": 0.7619047619047619,
+              "recall": 0.6153846153846154,
+              "f1-score": 0.6808510638297872,
+              "support": 52.0
+            }
+          },
+          "Shoplifting": {
+            "precision": 0.7222222222222222,
+            "recall": 0.8387096774193549,
+            "f1": 0.7761194029850746,
+            "support": 62,
+            "classification_report": {
+              "precision": 0.7222222222222222,
+              "recall": 0.8387096774193549,
+              "f1-score": 0.7761194029850746,
+              "support": 62.0
+            }
+          }
+        }
+      },
+      "selected": false
+    },
+    {
+      "name": "logreg_c0.001",
+      "order": 1,
+      "family": "logistic_regression",
+      "score_type": "predict_proba",
+      "params": {
+        "C": 0.001,
+        "class_weight": null,
+        "solver": "lbfgs",
+        "max_iter": 5000
+      },
+      "fit_seconds": 0.0157,
+      "warnings": [],
+      "metrics": {
+        "accuracy": 0.7719298245614035,
+        "balanced_accuracy": 0.767059553349876,
+        "precision_macro": 0.771780303030303,
+        "recall_macro": 0.767059553349876,
+        "f1_macro": 0.7684375,
+        "precision_weighted": 0.7718633705475811,
+        "recall_weighted": 0.7719298245614035,
+        "f1_weighted": 0.7709320175438595,
+        "confusion_matrix": [
+          [
+            37,
+            15
+          ],
+          [
+            11,
+            51
+          ]
+        ],
+        "true_negative": 37,
+        "false_positive": 15,
+        "false_negative": 11,
+        "true_positive": 51,
+        "false_positive_rate": 0.28846153846153844,
+        "false_negative_rate": 0.1774193548387097,
+        "specificity": 0.7115384615384616,
+        "per_class": {
+          "Normal": {
+            "precision": 0.7708333333333334,
+            "recall": 0.7115384615384616,
+            "f1": 0.74,
+            "support": 52,
+            "classification_report": {
+              "precision": 0.7708333333333334,
+              "recall": 0.7115384615384616,
+              "f1-score": 0.74,
+              "support": 52.0
+            }
+          },
+          "Shoplifting": {
+            "precision": 0.7727272727272727,
+            "recall": 0.8225806451612904,
+            "f1": 0.796875,
+            "support": 62,
+            "classification_report": {
+              "precision": 0.7727272727272727,
+              "recall": 0.8225806451612904,
+              "f1-score": 0.796875,
+              "support": 62.0
+            }
+          }
+        }
+      },
+      "selected": false
+    },
+    {
+      "name": "logreg_c0.01",
+      "order": 2,
+      "family": "logistic_regression",
+      "score_type": "predict_proba",
+      "params": {
+        "C": 0.01,
+        "class_weight": null,
+        "solver": "lbfgs",
+        "max_iter": 5000
+      },
+      "fit_seconds": 0.0205,
+      "warnings": [],
+      "metrics": {
+        "accuracy": 0.7368421052631579,
+        "balanced_accuracy": 0.7316997518610422,
+        "precision_macro": 0.7357954545454546,
+        "recall_macro": 0.7316997518610422,
+        "f1_macro": 0.7328125,
+        "precision_weighted": 0.7363769271664008,
+        "recall_weighted": 0.7368421052631579,
+        "f1_weighted": 0.7356907894736843,
+        "confusion_matrix": [
+          [
+            35,
+            17
+          ],
+          [
+            13,
+            49
+          ]
+        ],
+        "true_negative": 35,
+        "false_positive": 17,
+        "false_negative": 13,
+        "true_positive": 49,
+        "false_positive_rate": 0.3269230769230769,
+        "false_negative_rate": 0.20967741935483872,
+        "specificity": 0.6730769230769231,
+        "per_class": {
+          "Normal": {
+            "precision": 0.7291666666666666,
+            "recall": 0.6730769230769231,
+            "f1": 0.7,
+            "support": 52,
+            "classification_report": {
+              "precision": 0.7291666666666666,
+              "recall": 0.6730769230769231,
+              "f1-score": 0.7,
+              "support": 52.0
+            }
+          },
+          "Shoplifting": {
+            "precision": 0.7424242424242424,
+            "recall": 0.7903225806451613,
+            "f1": 0.765625,
+            "support": 62,
+            "classification_report": {
+              "precision": 0.7424242424242424,
+              "recall": 0.7903225806451613,
+              "f1-score": 0.765625,
+              "support": 62.0
+            }
+          }
+        }
+      },
+      "selected": false
+    },
+    {
+      "name": "logreg_c0.1",
+      "order": 3,
+      "family": "logistic_regression",
+      "score_type": "predict_proba",
+      "params": {
+        "C": 0.1,
+        "class_weight": null,
+        "solver": "lbfgs",
+        "max_iter": 5000
+      },
+      "fit_seconds": 0.0256,
+      "warnings": [],
+      "metrics": {
+        "accuracy": 0.7017543859649122,
+        "balanced_accuracy": 0.6978908188585609,
+        "precision_macro": 0.6993750000000001,
+        "recall_macro": 0.6978908188585609,
+        "f1_macro": 0.6984126984126984,
+        "precision_weighted": 0.7010745614035088,
+        "recall_weighted": 0.7017543859649122,
+        "f1_weighted": 0.7011974380395432,
+        "confusion_matrix": [
+          [
+            34,
+            18
+          ],
+          [
+            16,
+            46
+          ]
+        ],
+        "true_negative": 34,
+        "false_positive": 18,
+        "false_negative": 16,
+        "true_positive": 46,
+        "false_positive_rate": 0.34615384615384615,
+        "false_negative_rate": 0.25806451612903225,
+        "specificity": 0.6538461538461539,
+        "per_class": {
+          "Normal": {
+            "precision": 0.68,
+            "recall": 0.6538461538461539,
+            "f1": 0.6666666666666666,
+            "support": 52,
+            "classification_report": {
+              "precision": 0.68,
+              "recall": 0.6538461538461539,
+              "f1-score": 0.6666666666666666,
+              "support": 52.0
+            }
+          },
+          "Shoplifting": {
+            "precision": 0.71875,
+            "recall": 0.7419354838709677,
+            "f1": 0.7301587301587301,
+            "support": 62,
+            "classification_report": {
+              "precision": 0.71875,
+              "recall": 0.7419354838709677,
+              "f1-score": 0.7301587301587301,
+              "support": 62.0
+            }
+          }
+        }
+      },
+      "selected": false
+    },
+    {
+      "name": "logreg_c1",
+      "order": 4,
+      "family": "logistic_regression",
+      "score_type": "predict_proba",
+      "params": {
+        "C": 1.0,
+        "class_weight": null,
+        "solver": "lbfgs",
+        "max_iter": 5000
+      },
+      "fit_seconds": 0.0281,
+      "warnings": [],
+      "metrics": {
+        "accuracy": 0.7017543859649122,
+        "balanced_accuracy": 0.6963399503722084,
+        "precision_macro": 0.6998106060606061,
+        "recall_macro": 0.6963399503722084,
+        "f1_macro": 0.6971875000000001,
+        "precision_weighted": 0.7008904837852207,
+        "recall_weighted": 0.7017543859649122,
+        "f1_weighted": 0.7004495614035087,
+        "confusion_matrix": [
+          [
+            33,
+            19
+          ],
+          [
+            15,
+            47
+          ]
+        ],
+        "true_negative": 33,
+        "false_positive": 19,
+        "false_negative": 15,
+        "true_positive": 47,
+        "false_positive_rate": 0.36538461538461536,
+        "false_negative_rate": 0.24193548387096775,
+        "specificity": 0.6346153846153846,
+        "per_class": {
+          "Normal": {
+            "precision": 0.6875,
+            "recall": 0.6346153846153846,
+            "f1": 0.66,
+            "support": 52,
+            "classification_report": {
+              "precision": 0.6875,
+              "recall": 0.6346153846153846,
+              "f1-score": 0.66,
+              "support": 52.0
+            }
+          },
+          "Shoplifting": {
+            "precision": 0.7121212121212122,
+            "recall": 0.7580645161290323,
+            "f1": 0.734375,
+            "support": 62,
+            "classification_report": {
+              "precision": 0.7121212121212122,
+              "recall": 0.7580645161290323,
+              "f1-score": 0.734375,
+              "support": 62.0
+            }
+          }
+        }
+      },
+      "selected": false
+    },
+    {
+      "name": "logreg_c10",
+      "order": 5,
+      "family": "logistic_regression",
+      "score_type": "predict_proba",
+      "params": {
+        "C": 10.0,
+        "class_weight": null,
+        "solver": "lbfgs",
+        "max_iter": 5000
+      },
+      "fit_seconds": 0.0249,
+      "warnings": [],
+      "metrics": {
+        "accuracy": 0.7105263157894737,
+        "balanced_accuracy": 0.7059553349875931,
+        "precision_macro": 0.7084772370486656,
+        "recall_macro": 0.7059553349875931,
+        "f1_macro": 0.706712403523817,
+        "precision_weighted": 0.7097579112616706,
+        "recall_weighted": 0.7105263157894737,
+        "f1_weighted": 0.7096461821897069,
+        "confusion_matrix": [
+          [
+            34,
+            18
+          ],
+          [
+            15,
+            47
+          ]
+        ],
+        "true_negative": 34,
+        "false_positive": 18,
+        "false_negative": 15,
+        "true_positive": 47,
+        "false_positive_rate": 0.34615384615384615,
+        "false_negative_rate": 0.24193548387096775,
+        "specificity": 0.6538461538461539,
+        "per_class": {
+          "Normal": {
+            "precision": 0.6938775510204082,
+            "recall": 0.6538461538461539,
+            "f1": 0.6732673267326733,
+            "support": 52,
+            "classification_report": {
+              "precision": 0.6938775510204082,
+              "recall": 0.6538461538461539,
+              "f1-score": 0.6732673267326733,
+              "support": 52.0
+            }
+          },
+          "Shoplifting": {
+            "precision": 0.7230769230769231,
+            "recall": 0.7580645161290323,
+            "f1": 0.7401574803149606,
+            "support": 62,
+            "classification_report": {
+              "precision": 0.7230769230769231,
+              "recall": 0.7580645161290323,
+              "f1-score": 0.7401574803149606,
+              "support": 62.0
+            }
+          }
+        }
+      },
+      "selected": false
+    },
+    {
+      "name": "logreg_balanced_c0.001",
+      "order": 6,
+      "family": "logistic_regression",
+      "score_type": "predict_proba",
+      "params": {
+        "C": 0.001,
+        "class_weight": "balanced",
+        "solver": "lbfgs",
+        "max_iter": 5000
+      },
+      "fit_seconds": 0.0174,
+      "warnings": [],
+      "metrics": {
+        "accuracy": 0.7719298245614035,
+        "balanced_accuracy": 0.7732630272952854,
+        "precision_macro": 0.771243842364532,
+        "recall_macro": 0.7732630272952854,
+        "f1_macro": 0.7712962962962964,
+        "precision_weighted": 0.7746737533488894,
+        "recall_weighted": 0.7719298245614035,
+        "f1_weighted": 0.7723521767381416,
+        "confusion_matrix": [
+          [
+            41,
+            11
+          ],
+          [
+            15,
+            47
+          ]
+        ],
+        "true_negative": 41,
+        "false_positive": 11,
+        "false_negative": 15,
+        "true_positive": 47,
+        "false_positive_rate": 0.21153846153846154,
+        "false_negative_rate": 0.24193548387096775,
+        "specificity": 0.7884615384615384,
+        "per_class": {
+          "Normal": {
+            "precision": 0.7321428571428571,
+            "recall": 0.7884615384615384,
+            "f1": 0.7592592592592593,
+            "support": 52,
+            "classification_report": {
+              "precision": 0.7321428571428571,
+              "recall": 0.7884615384615384,
+              "f1-score": 0.7592592592592593,
+              "support": 52.0
+            }
+          },
+          "Shoplifting": {
+            "precision": 0.8103448275862069,
+            "recall": 0.7580645161290323,
+            "f1": 0.7833333333333333,
+            "support": 62,
+            "classification_report": {
+              "precision": 0.8103448275862069,
+              "recall": 0.7580645161290323,
+              "f1-score": 0.7833333333333333,
+              "support": 62.0
+            }
+          }
+        }
+      },
+      "selected": false
+    },
+    {
+      "name": "logreg_balanced_c0.01",
+      "order": 7,
+      "family": "logistic_regression",
+      "score_type": "predict_proba",
+      "params": {
+        "C": 0.01,
+        "class_weight": "balanced",
+        "solver": "lbfgs",
+        "max_iter": 5000
+      },
+      "fit_seconds": 0.0208,
+      "warnings": [],
+      "metrics": {
+        "accuracy": 0.7543859649122807,
+        "balanced_accuracy": 0.7540322580645161,
+        "precision_macro": 0.7527777777777778,
+        "recall_macro": 0.7540322580645161,
+        "f1_macro": 0.753170429941231,
+        "precision_weighted": 0.7554580896686159,
+        "recall_weighted": 0.7543859649122807,
+        "f1_weighted": 0.7546898486550431,
+        "confusion_matrix": [
+          [
+            39,
+            13
+          ],
+          [
+            15,
+            47
+          ]
+        ],
+        "true_negative": 39,
+        "false_positive": 13,
+        "false_negative": 15,
+        "true_positive": 47,
+        "false_positive_rate": 0.25,
+        "false_negative_rate": 0.24193548387096775,
+        "specificity": 0.75,
+        "per_class": {
+          "Normal": {
+            "precision": 0.7222222222222222,
+            "recall": 0.75,
+            "f1": 0.7358490566037735,
+            "support": 52,
+            "classification_report": {
+              "precision": 0.7222222222222222,
+              "recall": 0.75,
+              "f1-score": 0.7358490566037735,
+              "support": 52.0
+            }
+          },
+          "Shoplifting": {
+            "precision": 0.7833333333333333,
+            "recall": 0.7580645161290323,
+            "f1": 0.7704918032786885,
+            "support": 62,
+            "classification_report": {
+              "precision": 0.7833333333333333,
+              "recall": 0.7580645161290323,
+              "f1-score": 0.7704918032786885,
+              "support": 62.0
+            }
+          }
+        }
+      },
+      "selected": false
+    },
+    {
+      "name": "logreg_balanced_c0.1",
+      "order": 8,
+      "family": "logistic_regression",
+      "score_type": "predict_proba",
+      "params": {
+        "C": 0.1,
+        "class_weight": "balanced",
+        "solver": "lbfgs",
+        "max_iter": 5000
+      },
+      "fit_seconds": 0.0273,
+      "warnings": [],
+      "metrics": {
+        "accuracy": 0.7105263157894737,
+        "balanced_accuracy": 0.7075062034739454,
+        "precision_macro": 0.7082166199813258,
+        "recall_macro": 0.7075062034739454,
+        "f1_macro": 0.7078058252427184,
+        "precision_weighted": 0.7101413664881157,
+        "recall_weighted": 0.7105263157894737,
+        "f1_weighted": 0.7102789984670413,
+        "confusion_matrix": [
+          [
+            35,
+            17
+          ],
+          [
+            16,
+            46
+          ]
+        ],
+        "true_negative": 35,
+        "false_positive": 17,
+        "false_negative": 16,
+        "true_positive": 46,
+        "false_positive_rate": 0.3269230769230769,
+        "false_negative_rate": 0.25806451612903225,
+        "specificity": 0.6730769230769231,
+        "per_class": {
+          "Normal": {
+            "precision": 0.6862745098039216,
+            "recall": 0.6730769230769231,
+            "f1": 0.6796116504854369,
+            "support": 52,
+            "classification_report": {
+              "precision": 0.6862745098039216,
+              "recall": 0.6730769230769231,
+              "f1-score": 0.6796116504854369,
+              "support": 52.0
+            }
+          },
+          "Shoplifting": {
+            "precision": 0.7301587301587301,
+            "recall": 0.7419354838709677,
+            "f1": 0.736,
+            "support": 62,
+            "classification_report": {
+              "precision": 0.7301587301587301,
+              "recall": 0.7419354838709677,
+              "f1-score": 0.736,
+              "support": 62.0
+            }
+          }
+        }
+      },
+      "selected": false
+    },
+    {
+      "name": "linsvc_c1e-05",
+      "order": 9,
+      "family": "linear_svm",
+      "score_type": "decision_function",
+      "params": {
+        "C": 1e-05,
+        "class_weight": null,
+        "max_iter": 50000,
+        "dual": "auto",
+        "tol": 0.0001
+      },
+      "fit_seconds": 0.0179,
+      "warnings": [],
+      "metrics": {
+        "accuracy": 0.7280701754385965,
+        "balanced_accuracy": 0.7375930521091811,
+        "precision_macro": 0.7432518259765004,
+        "recall_macro": 0.7375930521091811,
+        "f1_macro": 0.7275460642972786,
+        "precision_weighted": 0.7508426512454525,
+        "recall_weighted": 0.7280701754385965,
+        "f1_weighted": 0.7264978420146427,
+        "confusion_matrix": [
+          [
+            44,
+            8
+          ],
+          [
+            23,
+            39
+          ]
+        ],
+        "true_negative": 44,
+        "false_positive": 8,
+        "false_negative": 23,
+        "true_positive": 39,
+        "false_positive_rate": 0.15384615384615385,
+        "false_negative_rate": 0.3709677419354839,
+        "specificity": 0.8461538461538461,
+        "per_class": {
+          "Normal": {
+            "precision": 0.6567164179104478,
+            "recall": 0.8461538461538461,
+            "f1": 0.7394957983193278,
+            "support": 52,
+            "classification_report": {
+              "precision": 0.6567164179104478,
+              "recall": 0.8461538461538461,
+              "f1-score": 0.7394957983193278,
+              "support": 52.0
+            }
+          },
+          "Shoplifting": {
+            "precision": 0.8297872340425532,
+            "recall": 0.6290322580645161,
+            "f1": 0.7155963302752294,
+            "support": 62,
+            "classification_report": {
+              "precision": 0.8297872340425532,
+              "recall": 0.6290322580645161,
+              "f1-score": 0.7155963302752294,
+              "support": 62.0
+            }
+          }
+        }
+      },
+      "selected": false
+    },
+    {
+      "name": "linsvc_c0.0001",
+      "order": 10,
+      "family": "linear_svm",
+      "score_type": "decision_function",
+      "params": {
+        "C": 0.0001,
+        "class_weight": null,
+        "max_iter": 50000,
+        "dual": "auto",
+        "tol": 0.0001
+      },
+      "fit_seconds": 0.0182,
+      "warnings": [],
+      "metrics": {
+        "accuracy": 0.7807017543859649,
+        "balanced_accuracy": 0.7844292803970223,
+        "precision_macro": 0.7825885978428351,
+        "recall_macro": 0.7844292803970223,
+        "f1_macro": 0.7805497805497805,
+        "precision_weighted": 0.7873057064850106,
+        "recall_weighted": 0.7807017543859649,
+        "f1_weighted": 0.7810563600037284,
+        "confusion_matrix": [
+          [
+            43,
+            9
+          ],
+          [
+            16,
+            46
+          ]
+        ],
+        "true_negative": 43,
+        "false_positive": 9,
+        "false_negative": 16,
+        "true_positive": 46,
+        "false_positive_rate": 0.17307692307692307,
+        "false_negative_rate": 0.25806451612903225,
+        "specificity": 0.8269230769230769,
+        "per_class": {
+          "Normal": {
+            "precision": 0.7288135593220338,
+            "recall": 0.8269230769230769,
+            "f1": 0.7747747747747747,
+            "support": 52,
+            "classification_report": {
+              "precision": 0.7288135593220338,
+              "recall": 0.8269230769230769,
+              "f1-score": 0.7747747747747747,
+              "support": 52.0
+            }
+          },
+          "Shoplifting": {
+            "precision": 0.8363636363636363,
+            "recall": 0.7419354838709677,
+            "f1": 0.7863247863247863,
+            "support": 62,
+            "classification_report": {
+              "precision": 0.8363636363636363,
+              "recall": 0.7419354838709677,
+              "f1-score": 0.7863247863247863,
+              "support": 62.0
+            }
+          }
+        }
+      },
+      "selected": true
+    },
+    {
+      "name": "linsvc_c0.001",
+      "order": 11,
+      "family": "linear_svm",
+      "score_type": "decision_function",
+      "params": {
+        "C": 0.001,
+        "class_weight": null,
+        "max_iter": 50000,
+        "dual": "auto",
+        "tol": 0.0001
+      },
+      "fit_seconds": 0.0307,
+      "warnings": [],
+      "metrics": {
+        "accuracy": 0.7280701754385965,
+        "balanced_accuracy": 0.7267369727047146,
+        "precision_macro": 0.7261057841014538,
+        "recall_macro": 0.7267369727047146,
+        "f1_macro": 0.7263646922183508,
+        "precision_weighted": 0.7285612732728821,
+        "recall_weighted": 0.7280701754385965,
+        "f1_weighted": 0.7282596735741794,
+        "confusion_matrix": [
+          [
+            37,
+            15
+          ],
+          [
+            16,
+            46
+          ]
+        ],
+        "true_negative": 37,
+        "false_positive": 15,
+        "false_negative": 16,
+        "true_positive": 46,
+        "false_positive_rate": 0.28846153846153844,
+        "false_negative_rate": 0.25806451612903225,
+        "specificity": 0.7115384615384616,
+        "per_class": {
+          "Normal": {
+            "precision": 0.6981132075471698,
+            "recall": 0.7115384615384616,
+            "f1": 0.7047619047619048,
+            "support": 52,
+            "classification_report": {
+              "precision": 0.6981132075471698,
+              "recall": 0.7115384615384616,
+              "f1-score": 0.7047619047619048,
+              "support": 52.0
+            }
+          },
+          "Shoplifting": {
+            "precision": 0.7540983606557377,
+            "recall": 0.7419354838709677,
+            "f1": 0.7479674796747967,
+            "support": 62,
+            "classification_report": {
+              "precision": 0.7540983606557377,
+              "recall": 0.7419354838709677,
+              "f1-score": 0.7479674796747967,
+              "support": 62.0
+            }
+          }
+        }
+      },
+      "selected": false
+    },
+    {
+      "name": "linsvc_c0.01",
+      "order": 12,
+      "family": "linear_svm",
+      "score_type": "decision_function",
+      "params": {
+        "C": 0.01,
+        "class_weight": null,
+        "max_iter": 50000,
+        "dual": "auto",
+        "tol": 0.0001
+      },
+      "fit_seconds": 0.0633,
+      "warnings": [],
+      "metrics": {
+        "accuracy": 0.7105263157894737,
+        "balanced_accuracy": 0.7059553349875931,
+        "precision_macro": 0.7084772370486656,
+        "recall_macro": 0.7059553349875931,
+        "f1_macro": 0.706712403523817,
+        "precision_weighted": 0.7097579112616706,
+        "recall_weighted": 0.7105263157894737,
+        "f1_weighted": 0.7096461821897069,
+        "confusion_matrix": [
+          [
+            34,
+            18
+          ],
+          [
+            15,
+            47
+          ]
+        ],
+        "true_negative": 34,
+        "false_positive": 18,
+        "false_negative": 15,
+        "true_positive": 47,
+        "false_positive_rate": 0.34615384615384615,
+        "false_negative_rate": 0.24193548387096775,
+        "specificity": 0.6538461538461539,
+        "per_class": {
+          "Normal": {
+            "precision": 0.6938775510204082,
+            "recall": 0.6538461538461539,
+            "f1": 0.6732673267326733,
+            "support": 52,
+            "classification_report": {
+              "precision": 0.6938775510204082,
+              "recall": 0.6538461538461539,
+              "f1-score": 0.6732673267326733,
+              "support": 52.0
+            }
+          },
+          "Shoplifting": {
+            "precision": 0.7230769230769231,
+            "recall": 0.7580645161290323,
+            "f1": 0.7401574803149606,
+            "support": 62,
+            "classification_report": {
+              "precision": 0.7230769230769231,
+              "recall": 0.7580645161290323,
+              "f1-score": 0.7401574803149606,
+              "support": 62.0
+            }
+          }
+        }
+      },
+      "selected": false
+    },
+    {
+      "name": "linsvc_c0.1",
+      "order": 13,
+      "family": "linear_svm",
+      "score_type": "decision_function",
+      "params": {
+        "C": 0.1,
+        "class_weight": null,
+        "max_iter": 50000,
+        "dual": "auto",
+        "tol": 0.0001
+      },
+      "fit_seconds": 0.1044,
+      "warnings": [],
+      "metrics": {
+        "accuracy": 0.7105263157894737,
+        "balanced_accuracy": 0.7059553349875931,
+        "precision_macro": 0.7084772370486656,
+        "recall_macro": 0.7059553349875931,
+        "f1_macro": 0.706712403523817,
+        "precision_weighted": 0.7097579112616706,
+        "recall_weighted": 0.7105263157894737,
+        "f1_weighted": 0.7096461821897069,
+        "confusion_matrix": [
+          [
+            34,
+            18
+          ],
+          [
+            15,
+            47
+          ]
+        ],
+        "true_negative": 34,
+        "false_positive": 18,
+        "false_negative": 15,
+        "true_positive": 47,
+        "false_positive_rate": 0.34615384615384615,
+        "false_negative_rate": 0.24193548387096775,
+        "specificity": 0.6538461538461539,
+        "per_class": {
+          "Normal": {
+            "precision": 0.6938775510204082,
+            "recall": 0.6538461538461539,
+            "f1": 0.6732673267326733,
+            "support": 52,
+            "classification_report": {
+              "precision": 0.6938775510204082,
+              "recall": 0.6538461538461539,
+              "f1-score": 0.6732673267326733,
+              "support": 52.0
+            }
+          },
+          "Shoplifting": {
+            "precision": 0.7230769230769231,
+            "recall": 0.7580645161290323,
+            "f1": 0.7401574803149606,
+            "support": 62,
+            "classification_report": {
+              "precision": 0.7230769230769231,
+              "recall": 0.7580645161290323,
+              "f1-score": 0.7401574803149606,
+              "support": 62.0
+            }
+          }
+        }
+      },
+      "selected": false
+    },
+    {
+      "name": "linsvc_c1",
+      "order": 14,
+      "family": "linear_svm",
+      "score_type": "decision_function",
+      "params": {
+        "C": 1.0,
+        "class_weight": null,
+        "max_iter": 50000,
+        "dual": "auto",
+        "tol": 0.0001
+      },
+      "fit_seconds": 0.1296,
+      "warnings": [],
+      "metrics": {
+        "accuracy": 0.7192982456140351,
+        "balanced_accuracy": 0.7155707196029777,
+        "precision_macro": 0.7171875,
+        "recall_macro": 0.7155707196029777,
+        "f1_macro": 0.7161531279178338,
+        "precision_weighted": 0.7186951754385965,
+        "recall_weighted": 0.7192982456140351,
+        "f1_weighted": 0.7187740593313349,
+        "confusion_matrix": [
+          [
+            35,
+            17
+          ],
+          [
+            15,
+            47
+          ]
+        ],
+        "true_negative": 35,
+        "false_positive": 17,
+        "false_negative": 15,
+        "true_positive": 47,
+        "false_positive_rate": 0.3269230769230769,
+        "false_negative_rate": 0.24193548387096775,
+        "specificity": 0.6730769230769231,
+        "per_class": {
+          "Normal": {
+            "precision": 0.7,
+            "recall": 0.6730769230769231,
+            "f1": 0.6862745098039216,
+            "support": 52,
+            "classification_report": {
+              "precision": 0.7,
+              "recall": 0.6730769230769231,
+              "f1-score": 0.6862745098039216,
+              "support": 52.0
+            }
+          },
+          "Shoplifting": {
+            "precision": 0.734375,
+            "recall": 0.7580645161290323,
+            "f1": 0.746031746031746,
+            "support": 62,
+            "classification_report": {
+              "precision": 0.734375,
+              "recall": 0.7580645161290323,
+              "f1-score": 0.746031746031746,
+              "support": 62.0
+            }
+          }
+        }
+      },
+      "selected": false
+    },
+    {
+      "name": "linsvc_c10",
+      "order": 15,
+      "family": "linear_svm",
+      "score_type": "decision_function",
+      "params": {
+        "C": 10.0,
+        "class_weight": null,
+        "max_iter": 50000,
+        "dual": "auto",
+        "tol": 0.0001
+      },
+      "fit_seconds": 0.1386,
+      "warnings": [],
+      "metrics": {
+        "accuracy": 0.7192982456140351,
+        "balanced_accuracy": 0.7155707196029777,
+        "precision_macro": 0.7171875,
+        "recall_macro": 0.7155707196029777,
+        "f1_macro": 0.7161531279178338,
+        "precision_weighted": 0.7186951754385965,
+        "recall_weighted": 0.7192982456140351,
+        "f1_weighted": 0.7187740593313349,
+        "confusion_matrix": [
+          [
+            35,
+            17
+          ],
+          [
+            15,
+            47
+          ]
+        ],
+        "true_negative": 35,
+        "false_positive": 17,
+        "false_negative": 15,
+        "true_positive": 47,
+        "false_positive_rate": 0.3269230769230769,
+        "false_negative_rate": 0.24193548387096775,
+        "specificity": 0.6730769230769231,
+        "per_class": {
+          "Normal": {
+            "precision": 0.7,
+            "recall": 0.6730769230769231,
+            "f1": 0.6862745098039216,
+            "support": 52,
+            "classification_report": {
+              "precision": 0.7,
+              "recall": 0.6730769230769231,
+              "f1-score": 0.6862745098039216,
+              "support": 52.0
+            }
+          },
+          "Shoplifting": {
+            "precision": 0.734375,
+            "recall": 0.7580645161290323,
+            "f1": 0.746031746031746,
+            "support": 62,
+            "classification_report": {
+              "precision": 0.734375,
+              "recall": 0.7580645161290323,
+              "f1-score": 0.746031746031746,
+              "support": 62.0
+            }
+          }
+        }
+      },
+      "selected": false
+    }
+  ],
+  "caveats": [
+    "Model selection uses the validation split only; test performance is not computed in this phase.",
+    "The validation split has only 114 videos, so small metric differences may not be stable.",
+    "Features are frame-based aggregates; motion and temporal order are not modelled explicitly.",
+    "Labels are source-folder video-level labels, not independently verified annotations.",
+    "The linear probability/margin scores are not calibrated.",
+    "Default classification thresholds are used (0.5 for Logistic Regression, 0 for LinearSVC)."
+  ]
+}

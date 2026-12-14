@@ -1,0 +1,16 @@
+{
+  "n_videos": 21,
+  "frames_per_video": 8,
+  "videos_with_sampled_frame_in_event1": 14,
+  "videos_with_sampled_frame_in_event2_if_present": 2,
+  "event1_duration_sec_median": 5.033,
+  "event1_duration_sec_min": 2.033,
+  "event1_duration_sec_max": 90.033,
+  "event1_fraction_of_video_median": 0.06693,
+  "sampling_step_sec_median": 10.429,
+  "sampling_step_sec_max": 69.305,
+  "n_videos_event_missed": 7,
+  "missed_event_nearest_sample_gap_sec_median": 2.067,
+  "missed_event_nearest_sample_gap_sec_max": 22.467,
+  "interpretation": "A sampled frame inside the annotated interval does not prove the model sees the event; a miss means none of the eight whole-video frames falls inside that interval."
+}

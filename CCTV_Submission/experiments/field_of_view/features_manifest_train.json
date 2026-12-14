@@ -1,0 +1,79 @@
+{
+  "cache": {
+    "config_hash": "c342c2ad4ed0fa68d722a3f7d6b5b76c36810416ccd212b4ad6bd4f3b4330d33",
+    "directory": "experiments/field_of_view/cache/train",
+    "files": 562,
+    "sha256": "40783187e437082ccb22a150c68b0cf44b989ec9b6699d24dae0a33b48675d56"
+  },
+  "created_utc": "2026-11-04T07:34:27+00:00",
+  "dataset": {
+    "class_counts": {
+      "Normal": 257,
+      "Shoplifting": 305
+    },
+    "groups": 193,
+    "split": "train",
+    "videos": 562
+  },
+  "device": "cpu",
+  "experiment": "field_of_view",
+  "failures": [],
+  "fov_config": {
+    "color_order": "RGB",
+    "config_version": 1,
+    "experiment": "field_of_view",
+    "feature_dim": 1024,
+    "frames_per_video": 8,
+    "interpolation": "bilinear",
+    "model": "resnet18",
+    "normalisation_mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "normalisation_std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "pad_fill_rgb": [
+      124,
+      116,
+      103
+    ],
+    "padding_mode": "constant",
+    "pooling": "mean + standard deviation",
+    "target_size": 224,
+    "transform": "aspect_preserving_letterbox",
+    "weights": "IMAGENET1K_V1"
+  },
+  "fov_config_hash": "c342c2ad4ed0fa68d722a3f7d6b5b76c36810416ccd212b4ad6bd4f3b4330d33",
+  "model_info": {
+    "device": "cpu",
+    "feature_layer": "global average pool after layer4 (fc replaced with Identity)",
+    "official_transforms": "ImageClassification(\n    crop_size=[224]\n    resize_size=[256]\n    mean=[0.485, 0.456, 0.406]\n    std=[0.229, 0.224, 0.225]\n    interpolation=InterpolationMode.BILINEAR\n)",
+    "probe_shape": [
+      1,
+      512
+    ],
+    "raw_feature_dim": 512,
+    "weights_enum": "IMAGENET1K_V1",
+    "weights_url": "https://download.pytorch.org/models/resnet18-f37072fd.pth"
+  },
+  "output": {
+    "path": "experiments/field_of_view/features_fov_train.npz",
+    "sha256": "81e2c1adbb60c8f87fefe4d7771d8914679b0e335f66d30ff3e2cd1d646d72da",
+    "shape": [
+      562,
+      1024
+    ]
+  },
+  "protocol_sha256": "72e2485eb3cab17ab1d13b224a270e8b796af29eab6bbfca6b36c9b7682eeacb",
+  "test_isolation": {
+    "test_cache_files_loaded": 0,
+    "test_error_tables_read": 0,
+    "test_metrics_read": 0,
+    "test_predictions_read": 0,
+    "test_videos_opened": 0
+  }
+}
