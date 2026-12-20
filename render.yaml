@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: shoplifting-demo
+    runtime: python
+    plan: free
+    repo: https://github.com/3qid/shoplifting-event-recognition
+    buildCommand: pip install -r requirements.txt
+    startCommand: streamlit run src/demo_app.py --server.port $PORT --server.headless true
+    envVars:
+      - key: STREAMLIT_SERVER_HEADLESS
+        value: "true"
+      - key: STREAMLIT_SERVER_ENABLE_CORS
+        value: "false"
