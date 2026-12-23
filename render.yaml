@@ -4,9 +4,13 @@ services:
     runtime: python
     plan: free
     repo: https://github.com/3qid/shoplifting-event-recognition
-    buildCommand: pip install -r requirements.txt
+    branch: main
+    healthCheckPath: /_stcore/health
+    buildCommand: pip install --no-cache-dir -r requirements.txt
     startCommand: streamlit run src/demo_app.py --server.port $PORT --server.headless true
     envVars:
+      - key: PYTHON_VERSION
+        value: "3.13.5"
       - key: STREAMLIT_SERVER_HEADLESS
         value: "true"
       - key: STREAMLIT_SERVER_ENABLE_CORS
